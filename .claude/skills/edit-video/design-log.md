@@ -32,3 +32,11 @@ Baca sebelum design video baru. Tambah entri selepas setiap render. Jangan ulang
 - 3 B-roll dengan audio asal diselit (talaqi, teori saktah/naql, praktikal); muzik & SFX senyap semasa bacaan.
 - Palet neutral + emas mushaf #D7B46A; muzik "Ambient" Alexander Blu (CC BY); speed 1.1×; 3:20.
 - Final: HEVC hvc1 1080x1920, 92.7 MB, −15.0 LUFS.
+
+### TW1 — tone wow: cara top up & subscribe OG35 (2026-12-11)
+- Screen recording (tiada muka), funnel 3. Gaya TQ1: chip langkah 01–05, kad serif + italic emas, pill ✓, caption B/W satu baris atas pill gelap (UI app putih).
+- Hook #3 dipilih user: "Berjaya top up, barulah start subscribe" disalin ke 0–2.3 s (modal Verifying → flash putih → senarai pelan).
+- Speed 1.2×; 72 s → 40 s. Zoom kamera ke butang (OG35, Top Up, RM35, FPX, Valid until).
+- Privasi: nombor/ID/email/order ID diblur (OCR padat + tracking scroll, semak semula dengan OCR); klip galeri foto & skrin kunci (nama orang lain) dibuang.
+- Muzik "Lucky Acoustic" Jesse Keller (CC BY 3.0); SFX click/notification/chime. Openverse kena 429 masa edit.
+- Final: HEVC hvc1 1080x1920, 92.5 MB (strict-cbr — rakaman skrin terlalu mudah mampat untuk VBR), −14.2 LUFS, peak −1.5 dBFS.
