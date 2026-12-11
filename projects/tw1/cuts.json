@@ -1,0 +1,198 @@
+{
+ "speed": 1.2,
+ "total": 38.775,
+ "segments": [
+  {
+   "t": 0,
+   "dur": 0.733,
+   "a_in": 57.36,
+   "a_out": 58.24,
+   "v_in": 34.6,
+   "label": "HOOK a: Berjaya top up, (video: verifying payment)"
+  },
+  {
+   "t": 0.733,
+   "dur": 1.567,
+   "a_in": 58.24,
+   "a_out": 60.12,
+   "v_in": 58.24,
+   "label": "HOOK b: barulah start subscribe."
+  },
+  {
+   "t": 2.3,
+   "dur": 2.1,
+   "a_in": 0.0,
+   "a_out": 2.52,
+   "v_in": 0.0,
+   "label": "Top up, check dulu plan apa yang nak subscribe."
+  },
+  {
+   "t": 4.4,
+   "dur": 4.083,
+   "a_in": 3.06,
+   "a_out": 7.96,
+   "v_in": 3.06,
+   "label": "kalau yang latest, banyak guna yang OG 35 ni lah. Yang 250GB ni kan,"
+  },
+  {
+   "t": 8.483,
+   "dur": 0.65,
+   "a_in": 9.06,
+   "a_out": 9.84,
+   "v_in": 9.06,
+   "label": "kita plan nak,"
+  },
+  {
+   "t": 9.133,
+   "dur": 2.5,
+   "a_in": 11.26,
+   "a_out": 14.26,
+   "v_in": 11.26,
+   "label": "top up 35 ni kan, nak subscribe 35 ni."
+  },
+  {
+   "t": 11.633,
+   "dur": 0.817,
+   "a_in": 14.56,
+   "a_out": 15.54,
+   "v_in": 14.56,
+   "label": "caranya mudah je."
+  },
+  {
+   "t": 12.45,
+   "dur": 3.433,
+   "a_in": 15.8,
+   "a_out": 19.92,
+   "v_in": 15.8,
+   "label": "Pergi dekat top up, and then pilih 35."
+  },
+  {
+   "t": 15.883,
+   "dur": 1.833,
+   "a_in": 20.78,
+   "a_out": 22.98,
+   "v_in": 20.78,
+   "label": "pilih select payment method ni."
+  },
+  {
+   "t": 17.717,
+   "dur": 0.85,
+   "a_in": 23.46,
+   "a_out": 24.48,
+   "v_in": 23.46,
+   "label": "FPX bank lah."
+  },
+  {
+   "t": 18.567,
+   "dur": 0.817,
+   "a_in": 25.02,
+   "a_out": 26.0,
+   "v_in": 25.02,
+   "label": "direct ke bank terus."
+  },
+  {
+   "t": 19.383,
+   "dur": 1.567,
+   "a_in": 27.42,
+   "a_out": 29.3,
+   "v_in": 27.42,
+   "label": "Selepas pilih proceed to payment,"
+  },
+  {
+   "t": 20.95,
+   "dur": 1.033,
+   "a_in": 29.34,
+   "a_out": 30.58,
+   "v_in": 29.34,
+   "label": "pilih bank"
+  },
+  {
+   "t": 21.983,
+   "dur": 1.408,
+   "a_in": 32.57,
+   "a_out": 34.26,
+   "v_in": 32.57,
+   "label": "yang cik biasa guna."
+  },
+  {
+   "t": 23.392,
+   "dur": 1.533,
+   "a_in": 42.1,
+   "a_out": 43.94,
+   "v_in": 42.1,
+   "label": "untuk bagian subscribe, mudah je."
+  },
+  {
+   "t": 24.925,
+   "dur": 3.533,
+   "a_in": 44.14,
+   "a_out": 48.38,
+   "v_in": 44.14,
+   "label": "Lepas dah terima mesej berjaya,"
+  },
+  {
+   "t": 28.458,
+   "dur": 0.7,
+   "a_in": 51.32,
+   "a_out": 52.16,
+   "v_in": 51.32,
+   "label": "mesej telefon,"
+  },
+  {
+   "t": 29.158,
+   "dur": 1.317,
+   "a_in": 55.12,
+   "a_out": 56.7,
+   "v_in": 55.12,
+   "label": "ataupun dekat bagian email dah naik."
+  },
+  {
+   "t": 30.475,
+   "dur": 2.3,
+   "a_in": 57.36,
+   "a_out": 60.12,
+   "v_in": 57.36,
+   "label": "Berjaya top up, barulah start subscribe."
+  },
+  {
+   "t": 32.775,
+   "dur": 2.25,
+   "a_in": 60.8,
+   "a_out": 63.5,
+   "v_in": 60.8,
+   "label": "lepas tu baru akan naik notification dekat sini lah."
+  },
+  {
+   "t": 35.025,
+   "dur": 1.283,
+   "a_in": 63.84,
+   "a_out": 65.38,
+   "v_in": 63.84,
+   "label": "Valid until berapa dekat sini."
+  },
+  {
+   "t": 36.308,
+   "dur": 0.6,
+   "a_in": 65.72,
+   "a_out": 66.44,
+   "v_in": 65.72,
+   "label": "itu sahaja."
+  },
+  {
+   "t": 36.908,
+   "dur": 0.617,
+   "a_in": 66.44,
+   "a_out": 67.18,
+   "v_in": 66.44,
+   "label": "If ada soalan,"
+  },
+  {
+   "t": 37.525,
+   "dur": 1.25,
+   "a_in": 68.06,
+   "a_out": 69.56,
+   "v_in": 65.9,
+   "label": "boleh tanya detail dengan saya. (video: home, hide lock screen)"
+  }
+ ]
+}

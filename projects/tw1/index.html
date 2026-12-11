@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="ms" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>TW1 - Cara top up &amp; subscribe OG35</title>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family:"Inter"; src:url("assets/fonts/inter.woff2") format("woff2"); font-weight:100 900; }
+      @font-face { font-family:"Playfair Display"; src:url("assets/fonts/playfair.woff2") format("woff2"); font-weight:400 900; }
+      @font-face { font-family:"Playfair Display"; src:url("assets/fonts/playfair-italic.woff2") format("woff2"); font-weight:400 900; font-style:italic; }
+      :root { --glass: rgba(18,18,20,.72); --line: rgba(255,255,255,.14); --gold: #D7B46A; }
+      * { margin:0; padding:0; box-sizing:border-box; }
+      html, body { width:1080px; height:1920px; overflow:hidden; background:#101012; }
+      #root { position:relative; width:1080px; height:1920px; overflow:hidden; font-family:"Inter", sans-serif; }
+      #cam { position:absolute; left:0; top:-213px; width:1080px; height:2346px; z-index:1; }
+      #zoom { position:absolute; inset:0; }
+      #cam video { position:absolute; left:0; top:0; width:1080px; height:2346px; }
+      #flash { position:absolute; inset:0; z-index:5; background:#fff; opacity:0; pointer-events:none; }
+      #fx-glow { position:absolute; inset:0; z-index:2; pointer-events:none; opacity:0; mix-blend-mode:soft-light;
+        background:radial-gradient(ellipse at 50% 45%, rgba(255,214,150,.75) 0%, rgba(215,180,106,.25) 45%, rgba(215,180,106,0) 75%); }
+      #topshade { position:absolute; left:0; right:0; top:0; height:330px; z-index:3; pointer-events:none;
+        background:linear-gradient(180deg, rgba(0,0,0,.42) 0%, rgba(0,0,0,.18) 60%, rgba(0,0,0,0) 100%); }
+      .chip { position:absolute; left:50%; top:200px; transform:translateX(-50%); z-index:12; white-space:nowrap;
+        display:flex; align-items:center; gap:12px; padding:13px 26px 13px 18px; border-radius:999px;
+        background:var(--glass); border:1px solid var(--line); color:#fff; font-weight:600; font-size:28px; letter-spacing:.2px;
+        backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px); box-shadow:0 10px 30px rgba(0,0,0,.25); }
+      .chip .ic { width:14px; height:14px; border-radius:50%; background:var(--gold); box-shadow:0 0 0 4px rgba(215,180,106,.22); }
+      .card { position:absolute; left:50%; top:700px; transform:translateX(-50%); z-index:13; text-align:center; white-space:nowrap;
+        padding:26px 56px 30px; border-radius:26px; background:var(--glass); border:1px solid var(--line);
+        backdrop-filter:blur(16px); -webkit-backdrop-filter:blur(16px); box-shadow:0 24px 60px rgba(0,0,0,.35); }
+      .card .lab { color:var(--gold); font-weight:700; font-size:28px; letter-spacing:7px; margin-bottom:6px; }
+      .card .ttl { color:#fff; font-family:"Playfair Display", serif; font-weight:700; font-size:76px; line-height:1.05; }
+      .card .ttl i { display:inline-block; color:var(--gold); font-style:italic; font-weight:600; }
+      .card .dot { color:rgba(255,255,255,.55); }
+      .pill { position:absolute; left:64px; z-index:13; white-space:nowrap; display:flex; align-items:center; gap:14px;
+        padding:14px 24px; border-radius:16px; background:var(--glass); border:1px solid var(--line); color:#fff;
+        font-weight:600; font-size:30px; backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px); box-shadow:0 10px 30px rgba(0,0,0,.25); }
+      .pill .mk { font-size:24px; font-weight:800; width:34px; height:34px; border-radius:50%; display:flex; align-items:center; justify-content:center; }
+      .pill .mk.v { color:#101012; background:var(--gold); }
+      .pill .mk.x { color:#fff; background:rgba(255,255,255,.18); }
+      .cap { position:absolute; left:0; right:0; top:1300px; z-index:15; text-align:center; white-space:nowrap; }
+      .cap span { display:inline-block; padding:10px 24px 12px; border-radius:14px; background:rgba(10,10,12,.62);
+        color:#fff; font-weight:800; font-size:46px; letter-spacing:.2px; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="40.175" data-width="1080" data-height="1920">
+      <div id="cam"><div id="zoom">
+        <video id="talk" class="clip" data-start="0" data-duration="40.175" data-track-index="0" src="assets/video/talk.mp4" muted playsinline></video>
+      </div></div>
+      <div id="fx-glow" data-layout-ignore></div>
+      <div id="topshade" data-layout-ignore></div>
+      <div id="flash" data-layout-ignore></div>
+      <div class="chip clip" id="chip0" data-start="0.0" data-duration="2.3" data-track-index="8"><span class="ic"></span>Tip penting</div>
+      <div class="chip clip" id="chip1" data-start="2.3" data-duration="10.15" data-track-index="8"><span class="ic"></span>Cara subscribe OG35 · tone wow</div>
+      <div class="chip clip" id="chip2" data-start="12.45" data-duration="3.43" data-track-index="8"><span class="ic"></span>01 · Top up RM35</div>
+      <div class="chip clip" id="chip3" data-start="15.88" data-duration="5.07" data-track-index="8"><span class="ic"></span>02 · Bayar guna FPX</div>
+      <div class="chip clip" id="chip4" data-start="20.95" data-duration="3.98" data-track-index="8"><span class="ic"></span>03 · Pilih bank</div>
+      <div class="chip clip" id="chip5" data-start="24.93" data-duration="5.55" data-track-index="8"><span class="ic"></span>04 · Tunggu mesej berjaya</div>
+      <div class="chip clip" id="chip6" data-start="30.48" data-duration="6.42" data-track-index="8"><span class="ic"></span>05 · Baru subscribe</div>
+      <div class="chip clip" id="chip7" data-start="36.9" data-duration="3.275" data-track-index="8"><span class="ic"></span>Ada soalan? Tanya saya</div>
+      <div class="card clip" id="card0" data-start="0.05" data-duration="2.2" data-track-index="9"><div class="lab">TIP PENTING</div><div class="ttl">Top up dulu, <i>baru</i> subscribe</div></div>
+      <div class="card clip" id="card1" data-start="6.7" data-duration="1.75" data-track-index="9"><div class="lab">PALING RAMAI GUNA</div><div class="ttl">OG35 <span class="dot">·</span> <i>250GB</i></div></div>
+      <div class="card clip" id="card2" data-start="11.6" data-duration="0.85" data-track-index="9"><div class="lab">CARANYA</div><div class="ttl"><i>Mudah</i> je</div></div>
+      <div class="card clip" id="card3" data-start="36.95" data-duration="3.225" data-track-index="9"><div class="lab">ADA SOALAN?</div><div class="ttl">Tanya di <i>komen</i></div></div>
+      <div class="pill clip" id="pill0_0" data-start="9.2" data-duration="2.4" data-track-index="10" style="top:960px">Top up RM35</div>
+      <div class="pill clip" id="pill0_1" data-start="10.65" data-duration="0.95" data-track-index="10" style="top:1036px">Subscribe OG35</div>
+      <div class="pill clip" id="pill1_0" data-start="17.75" data-duration="1.6" data-track-index="10" style="top:960px">FPX · online banking<span class="mk v">✓</span></div>
+      <div class="pill clip" id="pill1_1" data-start="18.2" data-duration="1.15" data-track-index="10" style="top:1036px">Terus ke bank</div>
+      <div class="pill clip" id="pill2_0" data-start="27.2" data-duration="3.25" data-track-index="10" style="top:960px">Mesej berjaya<span class="mk v">✓</span></div>
+      <div class="pill clip" id="pill2_1" data-start="28.5" data-duration="1.95" data-track-index="10" style="top:1036px">Mesej telefon<span class="mk v">✓</span></div>
+      <div class="pill clip" id="pill2_2" data-start="29.4" data-duration="1.05" data-track-index="10" style="top:1112px">Email<span class="mk v">✓</span></div>
+      <div class="pill clip" id="pill3_0" data-start="30.55" data-duration="2.2" data-track-index="10" style="top:960px">1 · Top up dulu<span class="mk v">✓</span></div>
+      <div class="pill clip" id="pill3_1" data-start="31.35" data-duration="1.4" data-track-index="10" style="top:1036px">2 · Baru subscribe<span class="mk v">✓</span></div>
+      <div class="cap clip" id="cap0" data-start="0.033" data-duration="0.733" data-track-index="11"><span>Berjaya top up</span></div>
+      <div class="cap clip" id="cap1" data-start="0.766" data-duration="1.534" data-track-index="11"><span>barulah start subscribe</span></div>
+      <div class="cap clip" id="cap2" data-start="2.3" data-duration="0.4" data-track-index="11"><span>Top up</span></div>
+      <div class="cap clip" id="cap3" data-start="2.6" data-duration="1.217" data-track-index="11"><span>check dulu plan apa</span></div>
+      <div class="cap clip" id="cap4" data-start="3.817" data-duration="0.616" data-track-index="11"><span>yang nak subscribe</span></div>
+      <div class="cap clip" id="cap5" data-start="4.433" data-duration="0.584" data-track-index="11"><span>kalau yang latest</span></div>
+      <div class="cap clip" id="cap6" data-start="5.017" data-duration="0.566" data-track-index="11"><span>banyak guna yang</span></div>
+      <div class="cap clip" id="cap7" data-start="5.583" data-duration="1.084" data-track-index="11"><span>OG35 ni lah</span></div>
+      <div class="cap clip" id="cap8" data-start="6.667" data-duration="1.849" data-track-index="11"><span>Yang 250GB ni kan</span></div>
+      <div class="cap clip" id="cap9" data-start="8.516" data-duration="0.65" data-track-index="11"><span>kita plan nak</span></div>
+      <div class="cap clip" id="cap10" data-start="9.166" data-duration="1.484" data-track-index="11"><span>top up 35 ni kan</span></div>
+      <div class="cap clip" id="cap11" data-start="10.65" data-duration="1.016" data-track-index="11"><span>nak subscribe 35 ni</span></div>
+      <div class="cap clip" id="cap12" data-start="11.666" data-duration="0.817" data-track-index="11"><span>caranya mudah je</span></div>
+      <div class="cap clip" id="cap13" data-start="12.483" data-duration="1.634" data-track-index="11"><span>Pergi dekat top up</span></div>
+      <div class="cap clip" id="cap14" data-start="14.117" data-duration="1.766" data-track-index="11"><span>and then pilih 35</span></div>
+      <div class="cap clip" id="cap15" data-start="15.883" data-duration="1.867" data-track-index="11"><span>pilih select payment method ni</span></div>
+      <div class="cap clip" id="cap16" data-start="17.75" data-duration="0.85" data-track-index="11"><span>FPX bank lah</span></div>
+      <div class="cap clip" id="cap17" data-start="18.6" data-duration="0.783" data-track-index="11"><span>direct ke bank terus</span></div>
+      <div class="cap clip" id="cap18" data-start="19.383" data-duration="1.183" data-track-index="11"><span>Selepas pilih proceed</span></div>
+      <div class="cap clip" id="cap19" data-start="20.566" data-duration="0.417" data-track-index="11"><span>to payment</span></div>
+      <div class="cap clip" id="cap20" data-start="20.983" data-duration="1.192" data-track-index="11"><span>pilih bank yang</span></div>
+      <div class="cap clip" id="cap21" data-start="22.175" data-duration="1.25" data-track-index="11"><span>cik biasa guna</span></div>
+      <div class="cap clip" id="cap22" data-start="23.425" data-duration="1.05" data-track-index="11"><span>untuk bahagian subscribe</span></div>
+      <div class="cap clip" id="cap23" data-start="24.475" data-duration="0.483" data-track-index="11"><span>mudah je</span></div>
+      <div class="cap clip" id="cap24" data-start="24.958" data-duration="3.533" data-track-index="11"><span>Lepas dah terima mesej berjaya</span></div>
+      <div class="cap clip" id="cap25" data-start="28.491" data-duration="0.7" data-track-index="11"><span>mesej telefon</span></div>
+      <div class="cap clip" id="cap26" data-start="29.191" data-duration="0.617" data-track-index="11"><span>ataupun dekat bahagian</span></div>
+      <div class="cap clip" id="cap27" data-start="29.808" data-duration="0.7" data-track-index="11"><span>email dah naik</span></div>
+      <div class="cap clip" id="cap28" data-start="30.508" data-duration="0.734" data-track-index="11"><span>Berjaya top up</span></div>
+      <div class="cap clip" id="cap29" data-start="31.242" data-duration="1.566" data-track-index="11"><span>barulah start subscribe</span></div>
+      <div class="cap clip" id="cap30" data-start="32.808" data-duration="1.15" data-track-index="11"><span>lepas tu baru akan naik</span></div>
+      <div class="cap clip" id="cap31" data-start="33.958" data-duration="1.1" data-track-index="11"><span>notification dekat sini lah</span></div>
+      <div class="cap clip" id="cap32" data-start="35.058" data-duration="1.283" data-track-index="11"><span>Valid until berapa dekat sini</span></div>
+      <div class="cap clip" id="cap33" data-start="36.341" data-duration="0.584" data-track-index="11"><span>itu sahaja</span></div>
+      <div class="cap clip" id="cap34" data-start="36.925" data-duration="0.633" data-track-index="11"><span>If ada soalan</span></div>
+      <div class="cap clip" id="cap35" data-start="37.558" data-duration="1.684" data-track-index="11"><span>Boleh tanya detail dengan saya</span></div>
+      <audio id="voice" class="clip" data-start="0" data-duration="39.0" data-track-index="1" src="assets/video/voice.m4a" data-volume="1"></audio>
+      <audio id="music" class="clip" data-start="0" data-duration="40.175" data-media-start="15" data-track-index="2" src="assets/music/lucky-acoustic.mp3" data-volume="1" data-fade-out="1.2" data-automation="{&quot;version&quot;: 1, &quot;lanes&quot;: [{&quot;target&quot;: &quot;volume&quot;, &quot;points&quot;: [{&quot;t&quot;: 0, &quot;v&quot;: 0.0}, {&quot;t&quot;: 0.72, &quot;v&quot;: 0.0}, {&quot;t&quot;: 1.4, &quot;v&quot;: 0.11}, {&quot;t&quot;: 38.975, &quot;v&quot;: 0.11}, {&quot;t&quot;: 40.175, &quot;v&quot;: 0.0}]}]}"></audio>
+      <audio id="sfx-hook-whoosh" class="clip" data-start="0.0" data-duration="0.57" data-track-index="20" src="assets/sfx/whoosh-short.mp3" data-volume="0.18"></audio>
+      <audio id="sfx-hook-hit" class="clip" data-start="0.04" data-duration="2.1" data-track-index="21" src="assets/sfx/impact-bass-1.mp3" data-volume="0.24"></audio>
+      <audio id="sfx-hook-cut" class="clip" data-start="0.7" data-duration="0.57" data-track-index="22" src="assets/sfx/whoosh.mp3" data-volume="0.16"></audio>
+      <audio id="sfx-chip2" class="clip" data-start="12.45" data-duration="0.57" data-track-index="23" src="assets/sfx/whoosh-short.mp3" data-volume="0.15"></audio>
+      <audio id="sfx-chip3" class="clip" data-start="15.88" data-duration="0.57" data-track-index="24" src="assets/sfx/whoosh-short.mp3" data-volume="0.15"></audio>
+      <audio id="sfx-chip4" class="clip" data-start="20.95" data-duration="0.57" data-track-index="25" src="assets/sfx/whoosh-short.mp3" data-volume="0.15"></audio>
+      <audio id="sfx-chip5" class="clip" data-start="24.93" data-duration="0.57" data-track-index="26" src="assets/sfx/whoosh-short.mp3" data-volume="0.15"></audio>
+      <audio id="sfx-chip6" class="clip" data-start="30.48" data-duration="0.57" data-track-index="27" src="assets/sfx/whoosh-short.mp3" data-volume="0.15"></audio>
+      <audio id="sfx-chip7" class="clip" data-start="36.9" data-duration="0.57" data-track-index="28" src="assets/sfx/whoosh-short.mp3" data-volume="0.15"></audio>
+      <audio id="sfx-card1" class="clip" data-start="6.7" data-duration="0.72" data-track-index="29" src="assets/sfx/pop.mp3" data-volume="0.14"></audio>
+      <audio id="sfx-card2" class="clip" data-start="11.6" data-duration="0.72" data-track-index="30" src="assets/sfx/pop.mp3" data-volume="0.14"></audio>
+      <audio id="sfx-card3" class="clip" data-start="36.95" data-duration="0.72" data-track-index="31" src="assets/sfx/pop.mp3" data-volume="0.14"></audio>
+      <audio id="sfx-pill0_0" class="clip" data-start="9.2" data-duration="0.37" data-track-index="32" src="assets/sfx/click-soft.mp3" data-volume="0.3"></audio>
+      <audio id="sfx-pill0_1" class="clip" data-start="10.65" data-duration="0.37" data-track-index="33" src="assets/sfx/click-soft.mp3" data-volume="0.3"></audio>
+      <audio id="sfx-pill1_0" class="clip" data-start="17.75" data-duration="0.37" data-track-index="34" src="assets/sfx/click-soft.mp3" data-volume="0.3"></audio>
+      <audio id="sfx-pill1_1" class="clip" data-start="18.2" data-duration="0.37" data-track-index="35" src="assets/sfx/click-soft.mp3" data-volume="0.3"></audio>
+      <audio id="sfx-pill2_0" class="clip" data-start="27.2" data-duration="0.37" data-track-index="36" src="assets/sfx/click-soft.mp3" data-volume="0.3"></audio>
+      <audio id="sfx-pill2_1" class="clip" data-start="28.5" data-duration="0.37" data-track-index="37" src="assets/sfx/click-soft.mp3" data-volume="0.3"></audio>
+      <audio id="sfx-pill2_2" class="clip" data-start="29.4" data-duration="0.37" data-track-index="38" src="assets/sfx/click-soft.mp3" data-volume="0.3"></audio>
+      <audio id="sfx-pill3_0" class="clip" data-start="30.55" data-duration="0.37" data-track-index="39" src="assets/sfx/click-soft.mp3" data-volume="0.3"></audio>
+      <audio id="sfx-pill3_1" class="clip" data-start="31.35" data-duration="0.37" data-track-index="40" src="assets/sfx/click-soft.mp3" data-volume="0.3"></audio>
+      <audio id="sfx-tap12.55" class="clip" data-start="12.9" data-duration="0.3" data-track-index="41" src="assets/sfx/click.mp3" data-volume="0.18"></audio>
+      <audio id="sfx-tap13.9" class="clip" data-start="14.25" data-duration="0.3" data-track-index="42" src="assets/sfx/click.mp3" data-volume="0.18"></audio>
+      <audio id="sfx-tap16.25" class="clip" data-start="16.6" data-duration="0.3" data-track-index="43" src="assets/sfx/click.mp3" data-volume="0.18"></audio>
+      <audio id="sfx-notif" class="clip" data-start="27.15" data-duration="1.0" data-track-index="44" src="assets/sfx/notification.mp3" data-volume="0.22"></audio>
+      <audio id="sfx-lega" class="clip" data-start="30.5" data-duration="2.5" data-track-index="45" src="assets/sfx/chime.mp3" data-volume="0.16"></audio>
+      <audio id="sfx-end" class="clip" data-start="36.95" data-duration="1.5" data-track-index="46" src="assets/sfx/sparkle.mp3" data-volume="0.12"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      tl.set("#zoom", {transformOrigin:"540px 1273px"}, 0.0);
+      tl.fromTo("#zoom", {scale:1.2799999999999998}, {scale:1.16, duration:0.35, ease:"power3.out"}, 0);
+      tl.to("#zoom", {scale:1, duration:0.15, ease:"power2.inOut"}, 0.57);
+      tl.set("#zoom", {transformOrigin:"540px 1393px"}, 4.55);
+      tl.fromTo("#zoom", {scale:1}, {scale:1.26, duration:0.45, ease:"power2.inOut", immediateRender:false}, 4.55);
+      tl.to("#zoom", {scale:1, duration:0.35, ease:"power2.inOut"}, 8.05);
+      tl.set("#zoom", {transformOrigin:"840px 703px"}, 12.55);
+      tl.fromTo("#zoom", {scale:1}, {scale:1.2, duration:0.45, ease:"power2.inOut", immediateRender:false}, 12.55);
+      tl.to("#zoom", {scale:1, duration:0.35, ease:"power2.inOut"}, 13.05);
+      tl.set("#zoom", {transformOrigin:"880px 1093px"}, 13.9);
+      tl.fromTo("#zoom", {scale:1}, {scale:1.24, duration:0.45, ease:"power2.inOut", immediateRender:false}, 13.9);
+      tl.to("#zoom", {scale:1, duration:0.35, ease:"power2.inOut"}, 15.45);
+      tl.set("#zoom", {transformOrigin:"540px 1683px"}, 16.25);
+      tl.fromTo("#zoom", {scale:1}, {scale:1.18, duration:0.45, ease:"power2.inOut", immediateRender:false}, 16.25);
+      tl.to("#zoom", {scale:1, duration:0.35, ease:"power2.inOut"}, 17.3);
+      tl.set("#zoom", {transformOrigin:"300px 1213px"}, 35.05);
+      tl.fromTo("#zoom", {scale:1}, {scale:1.3, duration:0.45, ease:"power2.inOut", immediateRender:false}, 35.05);
+      tl.to("#zoom", {scale:1, duration:0.35, ease:"power2.inOut"}, 35.95);
+      tl.set("#zoom", {transformOrigin:"540px 1173px"}, 0.73);
+      tl.fromTo("#zoom", {scale:1}, {scale:1.05, duration:1.5, ease:"none", immediateRender:false}, 0.74);
+      tl.to("#zoom", {scale:1, duration:0.01}, 2.29);
+      tl.fromTo("#flash", {opacity:0.85}, {opacity:0, duration:0.12, ease:"none", immediateRender:false}, 0.72);
+      tl.fromTo("#fx-glow", {opacity:0}, {opacity:0.8, duration:0.4, ease:"sine.out", immediateRender:false}, 30.5).to("#fx-glow", {opacity:0, duration:1.2, ease:"sine.in"}, 31.6);
+      tl.fromTo("#chip0", {opacity:0, y:-14}, {opacity:1, y:0, duration:0.35, ease:"power3.out"}, 0.0);
+      tl.fromTo("#chip1", {opacity:0, y:-14}, {opacity:1, y:0, duration:0.35, ease:"power3.out"}, 2.3);
+      tl.fromTo("#chip2", {opacity:0, y:-14}, {opacity:1, y:0, duration:0.35, ease:"power3.out"}, 12.45);
+      tl.fromTo("#chip3", {opacity:0, y:-14}, {opacity:1, y:0, duration:0.35, ease:"power3.out"}, 15.88);
+      tl.fromTo("#chip4", {opacity:0, y:-14}, {opacity:1, y:0, duration:0.35, ease:"power3.out"}, 20.95);
+      tl.fromTo("#chip5", {opacity:0, y:-14}, {opacity:1, y:0, duration:0.35, ease:"power3.out"}, 24.93);
+      tl.fromTo("#chip6", {opacity:0, y:-14}, {opacity:1, y:0, duration:0.35, ease:"power3.out"}, 30.48);
+      tl.fromTo("#chip7", {opacity:0, y:-14}, {opacity:1, y:0, duration:0.35, ease:"power3.out"}, 36.9);
+      tl.fromTo("#card0", {opacity:0, y:30, scale:0.97}, {opacity:1, y:0, scale:1, duration:0.4, ease:"power3.out"}, 0.05);
+      tl.fromTo("#card0 i", {opacity:0, x:-10}, {opacity:1, x:0, duration:0.4, ease:"power2.out"}, 0.3);
+      tl.to("#card0", {opacity:0, y:-10, duration:0.25, ease:"power2.in"}, 2.0);
+      tl.fromTo("#card1", {opacity:0, y:30, scale:0.97}, {opacity:1, y:0, scale:1, duration:0.4, ease:"power3.out"}, 6.7);
+      tl.fromTo("#card1 i", {opacity:0, x:-10}, {opacity:1, x:0, duration:0.4, ease:"power2.out"}, 6.95);
+      tl.to("#card1", {opacity:0, y:-10, duration:0.25, ease:"power2.in"}, 8.2);
+      tl.fromTo("#card2", {opacity:0, y:30, scale:0.97}, {opacity:1, y:0, scale:1, duration:0.4, ease:"power3.out"}, 11.6);
+      tl.fromTo("#card2 i", {opacity:0, x:-10}, {opacity:1, x:0, duration:0.4, ease:"power2.out"}, 11.85);
+      tl.to("#card2", {opacity:0, y:-10, duration:0.25, ease:"power2.in"}, 12.2);
+      tl.fromTo("#card3", {opacity:0, y:30, scale:0.97}, {opacity:1, y:0, scale:1, duration:0.4, ease:"power3.out"}, 36.95);
+      tl.fromTo("#card3 i", {opacity:0, x:-10}, {opacity:1, x:0, duration:0.4, ease:"power2.out"}, 37.2);
+      tl.fromTo("#pill0_0", {opacity:0, x:-24}, {opacity:1, x:0, duration:0.3, ease:"power3.out"}, 9.2);
+      tl.to("#pill0_0", {opacity:0, duration:0.2}, 11.4);
+      tl.fromTo("#pill0_1", {opacity:0, x:-24}, {opacity:1, x:0, duration:0.3, ease:"power3.out"}, 10.65);
+      tl.to("#pill0_1", {opacity:0, duration:0.2}, 11.4);
+      tl.fromTo("#pill1_0", {opacity:0, x:-24}, {opacity:1, x:0, duration:0.3, ease:"power3.out"}, 17.75);
+      tl.to("#pill1_0", {opacity:0, duration:0.2}, 19.15);
+      tl.fromTo("#pill1_1", {opacity:0, x:-24}, {opacity:1, x:0, duration:0.3, ease:"power3.out"}, 18.2);
+      tl.to("#pill1_1", {opacity:0, duration:0.2}, 19.15);
+      tl.fromTo("#pill2_0", {opacity:0, x:-24}, {opacity:1, x:0, duration:0.3, ease:"power3.out"}, 27.2);
+      tl.to("#pill2_0", {opacity:0, duration:0.2}, 30.25);
+      tl.fromTo("#pill2_1", {opacity:0, x:-24}, {opacity:1, x:0, duration:0.3, ease:"power3.out"}, 28.5);
+      tl.to("#pill2_1", {opacity:0, duration:0.2}, 30.25);
+      tl.fromTo("#pill2_2", {opacity:0, x:-24}, {opacity:1, x:0, duration:0.3, ease:"power3.out"}, 29.4);
+      tl.to("#pill2_2", {opacity:0, duration:0.2}, 30.25);
+      tl.fromTo("#pill3_0", {opacity:0, x:-24}, {opacity:1, x:0, duration:0.3, ease:"power3.out"}, 30.55);
+      tl.to("#pill3_0", {opacity:0, duration:0.2}, 32.55);
+      tl.fromTo("#pill3_1", {opacity:0, x:-24}, {opacity:1, x:0, duration:0.3, ease:"power3.out"}, 31.35);
+      tl.to("#pill3_1", {opacity:0, duration:0.2}, 32.55);
+      tl.fromTo("#cap0", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 0.033);
+      tl.fromTo("#cap1", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 0.766);
+      tl.fromTo("#cap2", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 2.3);
+      tl.fromTo("#cap3", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 2.6);
+      tl.fromTo("#cap4", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 3.817);
+      tl.fromTo("#cap5", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 4.433);
+      tl.fromTo("#cap6", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 5.017);
+      tl.fromTo("#cap7", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 5.583);
+      tl.fromTo("#cap8", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 6.667);
+      tl.fromTo("#cap9", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 8.516);
+      tl.fromTo("#cap10", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 9.166);
+      tl.fromTo("#cap11", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 10.65);
+      tl.fromTo("#cap12", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 11.666);
+      tl.fromTo("#cap13", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 12.483);
+      tl.fromTo("#cap14", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 14.117);
+      tl.fromTo("#cap15", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 15.883);
+      tl.fromTo("#cap16", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 17.75);
+      tl.fromTo("#cap17", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 18.6);
+      tl.fromTo("#cap18", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 19.383);
+      tl.fromTo("#cap19", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 20.566);
+      tl.fromTo("#cap20", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 20.983);
+      tl.fromTo("#cap21", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 22.175);
+      tl.fromTo("#cap22", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 23.425);
+      tl.fromTo("#cap23", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 24.475);
+      tl.fromTo("#cap24", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 24.958);
+      tl.fromTo("#cap25", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 28.491);
+      tl.fromTo("#cap26", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 29.191);
+      tl.fromTo("#cap27", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 29.808);
+      tl.fromTo("#cap28", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 30.508);
+      tl.fromTo("#cap29", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 31.242);
+      tl.fromTo("#cap30", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 32.808);
+      tl.fromTo("#cap31", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 33.958);
+      tl.fromTo("#cap32", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 35.058);
+      tl.fromTo("#cap33", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 36.341);
+      tl.fromTo("#cap34", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 36.925);
+      tl.fromTo("#cap35", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 37.558);
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>
