@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="ms" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>SA1 - Sistem auto</title>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family:"Inter"; src:url("assets/fonts/inter.woff2") format("woff2"); font-weight:100 900; }
+      @font-face { font-family:"Playfair Display"; src:url("assets/fonts/playfair.woff2") format("woff2"); font-weight:400 900; }
+      @font-face { font-family:"Playfair Display"; src:url("assets/fonts/playfair-italic.woff2") format("woff2"); font-weight:400 900; font-style:italic; }
+      :root { --glass: rgba(18,18,20,.72); --line: rgba(255,255,255,.14); --gold: #D7B46A; }
+      * { margin:0; padding:0; box-sizing:border-box; }
+      html, body { width:1080px; height:1920px; overflow:hidden; background:#101012; }
+      #root { position:relative; width:1080px; height:1920px; overflow:hidden; font-family:"Inter", sans-serif; }
+      #cam { position:absolute; left:0; top:-27px; width:1080px; height:1974px; z-index:1; }
+      #zoom { position:absolute; inset:0; }
+      #cam video { position:absolute; left:0; top:0; width:1080px; height:1974px; }
+      #flash { position:absolute; inset:0; z-index:5; background:#fff; opacity:0; pointer-events:none; }
+      #fx-glow { position:absolute; inset:0; z-index:2; pointer-events:none; opacity:0; mix-blend-mode:soft-light;
+        background:radial-gradient(ellipse at 50% 45%, rgba(255,214,150,.75) 0%, rgba(215,180,106,.25) 45%, rgba(215,180,106,0) 75%); }
+      #topshade { position:absolute; left:0; right:0; top:0; height:330px; z-index:3; pointer-events:none;
+        background:linear-gradient(180deg, rgba(0,0,0,.42) 0%, rgba(0,0,0,.18) 60%, rgba(0,0,0,0) 100%); }
+      .chip { position:absolute; left:50%; top:200px; transform:translateX(-50%); z-index:12; white-space:nowrap;
+        display:flex; align-items:center; gap:12px; padding:13px 26px 13px 18px; border-radius:999px;
+        background:var(--glass); border:1px solid var(--line); color:#fff; font-weight:600; font-size:28px; letter-spacing:.2px;
+        backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px); box-shadow:0 10px 30px rgba(0,0,0,.25); }
+      .chip .ic { width:14px; height:14px; border-radius:50%; background:var(--gold); box-shadow:0 0 0 4px rgba(215,180,106,.22); }
+      .card { position:absolute; left:50%; top:700px; transform:translateX(-50%); z-index:13; text-align:center; white-space:nowrap;
+        padding:26px 56px 30px; border-radius:26px; background:var(--glass); border:1px solid var(--line);
+        backdrop-filter:blur(16px); -webkit-backdrop-filter:blur(16px); box-shadow:0 24px 60px rgba(0,0,0,.35); }
+      .card .lab { color:var(--gold); font-weight:700; font-size:28px; letter-spacing:7px; margin-bottom:6px; }
+      .card .ttl { color:#fff; font-family:"Playfair Display", serif; font-weight:700; font-size:76px; line-height:1.05; }
+      .card .ttl i { display:inline-block; color:var(--gold); font-style:italic; font-weight:600; }
+      .card .dot { color:rgba(255,255,255,.55); }
+      .pill { position:absolute; left:64px; z-index:13; white-space:nowrap; display:flex; align-items:center; gap:14px;
+        padding:14px 24px; border-radius:16px; background:var(--glass); border:1px solid var(--line); color:#fff;
+        font-weight:600; font-size:30px; backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px); box-shadow:0 10px 30px rgba(0,0,0,.25); }
+      .pill .mk { font-size:24px; font-weight:800; width:34px; height:34px; border-radius:50%; display:flex; align-items:center; justify-content:center; }
+      .pill .mk.v { color:#101012; background:var(--gold); }
+      .pill .mk.x { color:#fff; background:rgba(255,255,255,.18); }
+      .cap { position:absolute; left:0; right:0; top:1470px; z-index:15; text-align:center; white-space:nowrap; }
+      .cap span { display:inline-block; padding:10px 24px 12px; border-radius:14px; background:rgba(10,10,12,.62);
+        color:#fff; font-weight:800; font-size:46px; letter-spacing:.2px; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="46.258" data-width="1080" data-height="1920">
+      <div id="cam"><div id="zoom">
+        <video id="talk" class="clip" data-start="0" data-duration="46.258" data-track-index="0" src="assets/video/talk.mp4" muted playsinline></video>
+      </div></div>
+      <div id="fx-glow" data-layout-ignore></div>
+      <div id="topshade" data-layout-ignore></div>
+      <div id="flash" data-layout-ignore></div>
+      <div class="chip clip" id="chip0" data-start="0.0" data-duration="2.58" data-track-index="8"><span class="ic"></span>Tak payah risau</div>
+      <div class="chip clip" id="chip1" data-start="2.58" data-duration="3.17" data-track-index="8"><span class="ic"></span>Sistem auto · cara ia bantu kau</div>
+      <div class="chip clip" id="chip2" data-start="5.75" data-duration="6.53" data-track-index="8"><span class="ic"></span>01 · Group support</div>
+      <div class="chip clip" id="chip3" data-start="12.28" data-duration="8.6" data-track-index="8"><span class="ic"></span>02 · Tugasan harian</div>
+      <div class="chip clip" id="chip4" data-start="20.88" data-duration="15.13" data-track-index="8"><span class="ic"></span>03 · Fokus utama setiap hari</div>
+      <div class="chip clip" id="chip5" data-start="36.01" data-duration="7.97" data-track-index="8"><span class="ic"></span>04 · Pantau prospek</div>
+      <div class="chip clip" id="chip6" data-start="43.98" data-duration="2.278" data-track-index="8"><span class="ic"></span>Ada soalan? Tanya saya</div>
+      <div class="card clip" id="card0" data-start="0.05" data-duration="2.45" data-track-index="9"><div class="lab">TAK PAYAH RISAU</div><div class="ttl">Sistem yang <i>buat kerja</i></div></div>
+      <div class="card clip" id="card1" data-start="9.75" data-duration="1.85" data-track-index="9"><div class="lab">SUPPORT GROUP</div><div class="ttl">Income <i>4 angka</i> ke atas</div></div>
+      <div class="card clip" id="card2" data-start="17.55" data-duration="2.35" data-track-index="9"><div class="lab">TUGASAN</div><div class="ttl">Upload story <i>40 hari</i></div></div>
+      <div class="card clip" id="card3" data-start="33.5" data-duration="2.45" data-track-index="9"><div class="lab">TAK PAYAH RISAU</div><div class="ttl">Sistem <i>handle</i></div></div>
+      <div class="card clip" id="card4" data-start="44.0" data-duration="2.258" data-track-index="9"><div class="lab">ADA SOALAN?</div><div class="ttl">Tanya di <i>komen</i></div></div>
+      <div class="pill clip" id="pill0_0" data-start="6.4" data-duration="4.45" data-track-index="10" style="top:1100px">Group WhatsApp</div>
+      <div class="pill clip" id="pill0_1" data-start="7.3" data-duration="3.55" data-track-index="10" style="top:1176px">Channel Telegram</div>
+      <div class="pill clip" id="pill1_0" data-start="10.95" data-duration="1.3" data-track-index="10" style="top:1100px">Soalan dijawab cepat<span class="mk v">✓</span></div>
+      <div class="pill clip" id="pill2_0" data-start="14.1" data-duration="2.2" data-track-index="10" style="top:1100px">Ikut senarai tugasan<span class="mk v">✓</span></div>
+      <div class="pill clip" id="pill3_0" data-start="22.15" data-duration="4.25" data-track-index="10" style="top:760px">1 · Kongsi link webinar</div>
+      <div class="pill clip" id="pill3_1" data-start="24.3" data-duration="2.1" data-track-index="10" style="top:836px">Fokus setiap hari<span class="mk v">✓</span></div>
+      <div class="pill clip" id="pill4_0" data-start="26.9" data-duration="6.5" data-track-index="10" style="top:700px">2 · Follow up &amp; beli simkad</div>
+      <div class="pill clip" id="pill4_1" data-start="27.5" data-duration="5.9" data-track-index="10" style="top:776px">3 · Activate SIM card</div>
+      <div class="pill clip" id="pill4_2" data-start="28.1" data-duration="5.3" data-track-index="10" style="top:852px">4 · Training wajib attend</div>
+      <div class="pill clip" id="pill4_3" data-start="29.8" data-duration="3.6" data-track-index="10" style="top:928px">Sistem bantu handle<span class="mk v">✓</span></div>
+      <div class="pill clip" id="pill5_0" data-start="38.5" data-duration="5.45" data-track-index="10" style="top:640px">Berapa daftar<span class="mk v">✓</span></div>
+      <div class="pill clip" id="pill5_1" data-start="39.6" data-duration="4.35" data-track-index="10" style="top:716px">Berapa hadir<span class="mk v">✓</span></div>
+      <div class="pill clip" id="pill5_2" data-start="40.5" data-duration="3.45" data-track-index="10" style="top:792px">Berapa beli<span class="mk v">✓</span></div>
+      <div class="pill clip" id="pill5_3" data-start="42.1" data-duration="1.85" data-track-index="10" style="top:868px">Notification masuk apps<span class="mk v">✓</span></div>
+      <div class="cap clip" id="cap0" data-start="0.033" data-duration="0.517" data-track-index="11"><span>Tak payah risau</span></div>
+      <div class="cap clip" id="cap1" data-start="0.55" data-duration="1.433" data-track-index="11"><span>Sistem yang akan bantu</span></div>
+      <div class="cap clip" id="cap2" data-start="1.983" data-duration="0.6" data-track-index="11"><span>handle kat sini</span></div>
+      <div class="cap clip" id="cap3" data-start="2.583" data-duration="1.2" data-track-index="11"><span>Ni sistem auto yang</span></div>
+      <div class="cap clip" id="cap4" data-start="3.783" data-duration="0.617" data-track-index="11"><span>saya cakap tu</span></div>
+      <div class="cap clip" id="cap5" data-start="4.4" data-duration="1.383" data-track-index="11"><span>sistem tu of course</span></div>
+      <div class="cap clip" id="cap6" data-start="5.783" data-duration="2.234" data-track-index="11"><span>Group support ni mostly yang</span></div>
+      <div class="cap clip" id="cap7" data-start="8.017" data-duration="1.25" data-track-index="11"><span>tolong jawab soalan ni</span></div>
+      <div class="cap clip" id="cap8" data-start="9.267" data-duration="0.483" data-track-index="11"><span>geng-geng yang dah</span></div>
+      <div class="cap clip" id="cap9" data-start="9.75" data-duration="0.6" data-track-index="11"><span>dapat income 4</span></div>
+      <div class="cap clip" id="cap10" data-start="10.35" data-duration="0.55" data-track-index="11"><span>angka ke atas</span></div>
+      <div class="cap clip" id="cap11" data-start="10.9" data-duration="0.766" data-track-index="11"><span>apa-apa soalan dia orang</span></div>
+      <div class="cap clip" id="cap12" data-start="11.666" data-duration="0.617" data-track-index="11"><span>akan cepat jawab</span></div>
+      <div class="cap clip" id="cap13" data-start="12.283" data-duration="1.567" data-track-index="11"><span>kedua bab tugasan</span></div>
+      <div class="cap clip" id="cap14" data-start="13.85" data-duration="1.417" data-track-index="11"><span>tugasan ni apa semua-semua</span></div>
+      <div class="cap clip" id="cap15" data-start="15.267" data-duration="1.1" data-track-index="11"><span>cik boleh follow</span></div>
+      <div class="cap clip" id="cap16" data-start="16.367" data-duration="1.116" data-track-index="11"><span>Untuk upload story</span></div>
+      <div class="cap clip" id="cap17" data-start="17.483" data-duration="0.884" data-track-index="11"><span>untuk 40 hari</span></div>
+      <div class="cap clip" id="cap18" data-start="18.367" data-duration="0.6" data-track-index="11"><span>tekan apa semua</span></div>
+      <div class="cap clip" id="cap19" data-start="18.967" data-duration="0.566" data-track-index="11"><span>ada dalam ni</span></div>
+      <div class="cap clip" id="cap20" data-start="19.533" data-duration="2.6" data-track-index="11"><span>Facebook ke cuma yang penting</span></div>
+      <div class="cap clip" id="cap21" data-start="22.133" data-duration="1.009" data-track-index="11"><span>Bahan utamanya kat sini</span></div>
+      <div class="cap clip" id="cap22" data-start="23.142" data-duration="1.133" data-track-index="11"><span>Kita punya</span></div>
+      <div class="cap clip" id="cap23" data-start="24.275" data-duration="1.017" data-track-index="11"><span>Keutamaan setiap hari</span></div>
+      <div class="cap clip" id="cap24" data-start="25.292" data-duration="1.2" data-track-index="11"><span>Fokus on dekat sini</span></div>
+      <div class="cap clip" id="cap25" data-start="26.492" data-duration="1.383" data-track-index="11"><span>Yang nombor 2, 3,</span></div>
+      <div class="cap clip" id="cap26" data-start="27.875" data-duration="0.684" data-track-index="11"><span>4 ni</span></div>
+      <div class="cap clip" id="cap27" data-start="28.559" data-duration="1.666" data-track-index="11"><span>Mostly sistem yang akan handle</span></div>
+      <div class="cap clip" id="cap28" data-start="30.225" data-duration="1.583" data-track-index="11"><span>Tolong selesaikan</span></div>
+      <div class="cap clip" id="cap29" data-start="31.808" data-duration="1.65" data-track-index="11"><span>If ada urusan apa-apa</span></div>
+      <div class="cap clip" id="cap30" data-start="33.458" data-duration="0.517" data-track-index="11"><span>Tak payah risau</span></div>
+      <div class="cap clip" id="cap31" data-start="33.975" data-duration="1.433" data-track-index="11"><span>Sistem yang akan bantu</span></div>
+      <div class="cap clip" id="cap32" data-start="35.408" data-duration="0.633" data-track-index="11"><span>handle kat sini</span></div>
+      <div class="cap clip" id="cap33" data-start="36.041" data-duration="1.034" data-track-index="11"><span>Boleh monitor</span></div>
+      <div class="cap clip" id="cap34" data-start="37.075" data-duration="1.883" data-track-index="11"><span>Berapa orang yang akan daftar</span></div>
+      <div class="cap clip" id="cap35" data-start="38.958" data-duration="1.117" data-track-index="11"><span>Berapa orang yang akan hadir</span></div>
+      <div class="cap clip" id="cap36" data-start="40.075" data-duration="0.784" data-track-index="11"><span>berapa orang yang beli</span></div>
+      <div class="cap clip" id="cap37" data-start="40.859" data-duration="1.0" data-track-index="11"><span>Jangan risau ni semua</span></div>
+      <div class="cap clip" id="cap38" data-start="41.859" data-duration="0.75" data-track-index="11"><span>akan masuk notification</span></div>
+      <div class="cap clip" id="cap39" data-start="42.609" data-duration="2.716" data-track-index="11"><span>Dekat apps cik clear cik</span></div>
+      <audio id="voice" class="clip" data-start="0" data-duration="45.1" data-track-index="1" src="assets/video/voice.m4a" data-volume="1"></audio>
+      <audio id="music" class="clip" data-start="0" data-duration="46.258" data-media-start="14" data-track-index="2" src="assets/music/lofy.mp3" data-volume="1" data-fade-out="1.2" data-automation="{&quot;version&quot;: 1, &quot;lanes&quot;: [{&quot;target&quot;: &quot;volume&quot;, &quot;points&quot;: [{&quot;t&quot;: 0, &quot;v&quot;: 0.0}, {&quot;t&quot;: 0.3, &quot;v&quot;: 0.06}, {&quot;t&quot;: 2.5, &quot;v&quot;: 0.12}, {&quot;t&quot;: 45.058, &quot;v&quot;: 0.12}, {&quot;t&quot;: 46.258, &quot;v&quot;: 0.0}]}]}"></audio>
+      <audio id="sfx-hook-whoosh" class="clip" data-start="0.0" data-duration="1.2" data-track-index="20" src="assets/sfx/whoosh-cinematic.mp3" data-volume="0.14"></audio>
+      <audio id="sfx-hook-chime" class="clip" data-start="0.15" data-duration="2.5" data-track-index="21" src="assets/sfx/chime.mp3" data-volume="0.14"></audio>
+      <audio id="sfx-hook-cut" class="clip" data-start="2.45" data-duration="0.57" data-track-index="22" src="assets/sfx/whoosh.mp3" data-volume="0.15"></audio>
+      <audio id="sfx-chip2" class="clip" data-start="5.75" data-duration="0.57" data-track-index="23" src="assets/sfx/whoosh-short.mp3" data-volume="0.14"></audio>
+      <audio id="sfx-chip3" class="clip" data-start="12.28" data-duration="0.57" data-track-index="24" src="assets/sfx/whoosh-short.mp3" data-volume="0.14"></audio>
+      <audio id="sfx-chip4" class="clip" data-start="20.88" data-duration="0.57" data-track-index="25" src="assets/sfx/whoosh-short.mp3" data-volume="0.14"></audio>
+      <audio id="sfx-chip5" class="clip" data-start="36.01" data-duration="0.57" data-track-index="26" src="assets/sfx/whoosh-short.mp3" data-volume="0.14"></audio>
+      <audio id="sfx-chip6" class="clip" data-start="43.98" data-duration="0.57" data-track-index="27" src="assets/sfx/whoosh-short.mp3" data-volume="0.14"></audio>
+      <audio id="sfx-card1" class="clip" data-start="9.75" data-duration="0.72" data-track-index="28" src="assets/sfx/pop.mp3" data-volume="0.13"></audio>
+      <audio id="sfx-card2" class="clip" data-start="17.55" data-duration="0.72" data-track-index="29" src="assets/sfx/pop.mp3" data-volume="0.13"></audio>
+      <audio id="sfx-card3" class="clip" data-start="33.5" data-duration="0.72" data-track-index="30" src="assets/sfx/pop.mp3" data-volume="0.13"></audio>
+      <audio id="sfx-card4" class="clip" data-start="44.0" data-duration="0.72" data-track-index="31" src="assets/sfx/pop.mp3" data-volume="0.13"></audio>
+      <audio id="sfx-pill0_0" class="clip" data-start="6.4" data-duration="0.37" data-track-index="32" src="assets/sfx/click-soft.mp3" data-volume="0.28"></audio>
+      <audio id="sfx-pill0_1" class="clip" data-start="7.3" data-duration="0.37" data-track-index="33" src="assets/sfx/click-soft.mp3" data-volume="0.28"></audio>
+      <audio id="sfx-pill1_0" class="clip" data-start="10.95" data-duration="0.37" data-track-index="34" src="assets/sfx/click-soft.mp3" data-volume="0.28"></audio>
+      <audio id="sfx-pill2_0" class="clip" data-start="14.1" data-duration="0.37" data-track-index="35" src="assets/sfx/click-soft.mp3" data-volume="0.28"></audio>
+      <audio id="sfx-pill3_0" class="clip" data-start="22.15" data-duration="0.37" data-track-index="36" src="assets/sfx/click-soft.mp3" data-volume="0.28"></audio>
+      <audio id="sfx-pill3_1" class="clip" data-start="24.3" data-duration="0.37" data-track-index="37" src="assets/sfx/click-soft.mp3" data-volume="0.28"></audio>
+      <audio id="sfx-pill4_0" class="clip" data-start="26.9" data-duration="0.37" data-track-index="38" src="assets/sfx/click-soft.mp3" data-volume="0.28"></audio>
+      <audio id="sfx-pill4_1" class="clip" data-start="27.5" data-duration="0.37" data-track-index="39" src="assets/sfx/click-soft.mp3" data-volume="0.28"></audio>
+      <audio id="sfx-pill4_2" class="clip" data-start="28.1" data-duration="0.37" data-track-index="40" src="assets/sfx/click-soft.mp3" data-volume="0.28"></audio>
+      <audio id="sfx-pill4_3" class="clip" data-start="29.8" data-duration="0.37" data-track-index="41" src="assets/sfx/click-soft.mp3" data-volume="0.28"></audio>
+      <audio id="sfx-pill5_0" class="clip" data-start="38.5" data-duration="0.37" data-track-index="42" src="assets/sfx/click-soft.mp3" data-volume="0.28"></audio>
+      <audio id="sfx-pill5_1" class="clip" data-start="39.6" data-duration="0.37" data-track-index="43" src="assets/sfx/click-soft.mp3" data-volume="0.28"></audio>
+      <audio id="sfx-pill5_2" class="clip" data-start="40.5" data-duration="0.37" data-track-index="44" src="assets/sfx/click-soft.mp3" data-volume="0.28"></audio>
+      <audio id="sfx-pill5_3" class="clip" data-start="42.1" data-duration="0.37" data-track-index="45" src="assets/sfx/click-soft.mp3" data-volume="0.28"></audio>
+      <audio id="sfx-lega" class="clip" data-start="33.5" data-duration="2.5" data-track-index="46" src="assets/sfx/chime.mp3" data-volume="0.13"></audio>
+      <audio id="sfx-notif" class="clip" data-start="41.05" data-duration="1.0" data-track-index="47" src="assets/sfx/notification.mp3" data-volume="0.2"></audio>
+      <audio id="sfx-end" class="clip" data-start="44.0" data-duration="1.5" data-track-index="48" src="assets/sfx/sparkle.mp3" data-volume="0.12"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      tl.set("#zoom", {transformOrigin:"540px 747px"}, 0.0);
+      tl.fromTo("#zoom", {scale:1.2599999999999998}, {scale:1.14, duration:0.35, ease:"power3.out"}, 0);
+      tl.to("#zoom", {scale:1, duration:0.15, ease:"power2.inOut"}, 2.35);
+      tl.set("#zoom", {transformOrigin:"540px 667px"}, 5.85);
+      tl.fromTo("#zoom", {scale:1}, {scale:1.22, duration:0.45, ease:"power2.inOut", immediateRender:false}, 5.85);
+      tl.to("#zoom", {scale:1, duration:0.35, ease:"power2.inOut"}, 9.25);
+      tl.set("#zoom", {transformOrigin:"540px 927px"}, 12.4);
+      tl.fromTo("#zoom", {scale:1}, {scale:1.12, duration:0.45, ease:"power2.inOut", immediateRender:false}, 12.4);
+      tl.to("#zoom", {scale:1, duration:0.35, ease:"power2.inOut"}, 15.55);
+      tl.set("#zoom", {transformOrigin:"540px 1277px"}, 21.0);
+      tl.fromTo("#zoom", {scale:1}, {scale:1.18, duration:0.45, ease:"power2.inOut", immediateRender:false}, 21.0);
+      tl.to("#zoom", {scale:1, duration:0.35, ease:"power2.inOut"}, 22.7);
+      tl.set("#zoom", {transformOrigin:"540px 1277px"}, 26.55);
+      tl.fromTo("#zoom", {scale:1}, {scale:1.15, duration:0.45, ease:"power2.inOut", immediateRender:false}, 26.55);
+      tl.to("#zoom", {scale:1, duration:0.35, ease:"power2.inOut"}, 28.15);
+      tl.set("#zoom", {transformOrigin:"600px 1177px"}, 37.1);
+      tl.fromTo("#zoom", {scale:1}, {scale:1.2, duration:0.45, ease:"power2.inOut", immediateRender:false}, 37.1);
+      tl.to("#zoom", {scale:1, duration:0.35, ease:"power2.inOut"}, 40.6);
+      tl.fromTo("#fx-glow", {opacity:0}, {opacity:0.7, duration:0.5, ease:"sine.out", immediateRender:false}, 0.1).to("#fx-glow", {opacity:0, duration:1.2, ease:"sine.in"}, 1.4);
+      tl.fromTo("#fx-glow", {opacity:0}, {opacity:0.7, duration:0.5, ease:"sine.out", immediateRender:false}, 33.5).to("#fx-glow", {opacity:0, duration:1.2, ease:"sine.in"}, 34.8);
+      tl.fromTo("#chip0", {opacity:0, y:-14}, {opacity:1, y:0, duration:0.35, ease:"power3.out"}, 0.0);
+      tl.fromTo("#chip1", {opacity:0, y:-14}, {opacity:1, y:0, duration:0.35, ease:"power3.out"}, 2.58);
+      tl.fromTo("#chip2", {opacity:0, y:-14}, {opacity:1, y:0, duration:0.35, ease:"power3.out"}, 5.75);
+      tl.fromTo("#chip3", {opacity:0, y:-14}, {opacity:1, y:0, duration:0.35, ease:"power3.out"}, 12.28);
+      tl.fromTo("#chip4", {opacity:0, y:-14}, {opacity:1, y:0, duration:0.35, ease:"power3.out"}, 20.88);
+      tl.fromTo("#chip5", {opacity:0, y:-14}, {opacity:1, y:0, duration:0.35, ease:"power3.out"}, 36.01);
+      tl.fromTo("#chip6", {opacity:0, y:-14}, {opacity:1, y:0, duration:0.35, ease:"power3.out"}, 43.98);
+      tl.fromTo("#card0", {opacity:0, y:30, scale:0.97}, {opacity:1, y:0, scale:1, duration:0.4, ease:"power3.out"}, 0.05);
+      tl.fromTo("#card0 i", {opacity:0, x:-10}, {opacity:1, x:0, duration:0.4, ease:"power2.out"}, 0.3);
+      tl.to("#card0", {opacity:0, y:-10, duration:0.25, ease:"power2.in"}, 2.25);
+      tl.fromTo("#card1", {opacity:0, y:30, scale:0.97}, {opacity:1, y:0, scale:1, duration:0.4, ease:"power3.out"}, 9.75);
+      tl.fromTo("#card1 i", {opacity:0, x:-10}, {opacity:1, x:0, duration:0.4, ease:"power2.out"}, 10.0);
+      tl.to("#card1", {opacity:0, y:-10, duration:0.25, ease:"power2.in"}, 11.35);
+      tl.fromTo("#card2", {opacity:0, y:30, scale:0.97}, {opacity:1, y:0, scale:1, duration:0.4, ease:"power3.out"}, 17.55);
+      tl.fromTo("#card2 i", {opacity:0, x:-10}, {opacity:1, x:0, duration:0.4, ease:"power2.out"}, 17.8);
+      tl.to("#card2", {opacity:0, y:-10, duration:0.25, ease:"power2.in"}, 19.65);
+      tl.fromTo("#card3", {opacity:0, y:30, scale:0.97}, {opacity:1, y:0, scale:1, duration:0.4, ease:"power3.out"}, 33.5);
+      tl.fromTo("#card3 i", {opacity:0, x:-10}, {opacity:1, x:0, duration:0.4, ease:"power2.out"}, 33.75);
+      tl.to("#card3", {opacity:0, y:-10, duration:0.25, ease:"power2.in"}, 35.7);
+      tl.fromTo("#card4", {opacity:0, y:30, scale:0.97}, {opacity:1, y:0, scale:1, duration:0.4, ease:"power3.out"}, 44.0);
+      tl.fromTo("#card4 i", {opacity:0, x:-10}, {opacity:1, x:0, duration:0.4, ease:"power2.out"}, 44.25);
+      tl.fromTo("#pill0_0", {opacity:0, x:-24}, {opacity:1, x:0, duration:0.3, ease:"power3.out"}, 6.4);
+      tl.to("#pill0_0", {opacity:0, duration:0.2}, 10.65);
+      tl.fromTo("#pill0_1", {opacity:0, x:-24}, {opacity:1, x:0, duration:0.3, ease:"power3.out"}, 7.3);
+      tl.to("#pill0_1", {opacity:0, duration:0.2}, 10.65);
+      tl.fromTo("#pill1_0", {opacity:0, x:-24}, {opacity:1, x:0, duration:0.3, ease:"power3.out"}, 10.95);
+      tl.to("#pill1_0", {opacity:0, duration:0.2}, 12.05);
+      tl.fromTo("#pill2_0", {opacity:0, x:-24}, {opacity:1, x:0, duration:0.3, ease:"power3.out"}, 14.1);
+      tl.to("#pill2_0", {opacity:0, duration:0.2}, 16.1);
+      tl.fromTo("#pill3_0", {opacity:0, x:-24}, {opacity:1, x:0, duration:0.3, ease:"power3.out"}, 22.15);
+      tl.to("#pill3_0", {opacity:0, duration:0.2}, 26.2);
+      tl.fromTo("#pill3_1", {opacity:0, x:-24}, {opacity:1, x:0, duration:0.3, ease:"power3.out"}, 24.3);
+      tl.to("#pill3_1", {opacity:0, duration:0.2}, 26.2);
+      tl.fromTo("#pill4_0", {opacity:0, x:-24}, {opacity:1, x:0, duration:0.3, ease:"power3.out"}, 26.9);
+      tl.to("#pill4_0", {opacity:0, duration:0.2}, 33.2);
+      tl.fromTo("#pill4_1", {opacity:0, x:-24}, {opacity:1, x:0, duration:0.3, ease:"power3.out"}, 27.5);
+      tl.to("#pill4_1", {opacity:0, duration:0.2}, 33.2);
+      tl.fromTo("#pill4_2", {opacity:0, x:-24}, {opacity:1, x:0, duration:0.3, ease:"power3.out"}, 28.1);
+      tl.to("#pill4_2", {opacity:0, duration:0.2}, 33.2);
+      tl.fromTo("#pill4_3", {opacity:0, x:-24}, {opacity:1, x:0, duration:0.3, ease:"power3.out"}, 29.8);
+      tl.to("#pill4_3", {opacity:0, duration:0.2}, 33.2);
+      tl.fromTo("#pill5_0", {opacity:0, x:-24}, {opacity:1, x:0, duration:0.3, ease:"power3.out"}, 38.5);
+      tl.to("#pill5_0", {opacity:0, duration:0.2}, 43.75);
+      tl.fromTo("#pill5_1", {opacity:0, x:-24}, {opacity:1, x:0, duration:0.3, ease:"power3.out"}, 39.6);
+      tl.to("#pill5_1", {opacity:0, duration:0.2}, 43.75);
+      tl.fromTo("#pill5_2", {opacity:0, x:-24}, {opacity:1, x:0, duration:0.3, ease:"power3.out"}, 40.5);
+      tl.to("#pill5_2", {opacity:0, duration:0.2}, 43.75);
+      tl.fromTo("#pill5_3", {opacity:0, x:-24}, {opacity:1, x:0, duration:0.3, ease:"power3.out"}, 42.1);
+      tl.to("#pill5_3", {opacity:0, duration:0.2}, 43.75);
+      tl.fromTo("#cap0", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 0.033);
+      tl.fromTo("#cap1", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 0.55);
+      tl.fromTo("#cap2", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 1.983);
+      tl.fromTo("#cap3", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 2.583);
+      tl.fromTo("#cap4", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 3.783);
+      tl.fromTo("#cap5", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 4.4);
+      tl.fromTo("#cap6", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 5.783);
+      tl.fromTo("#cap7", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 8.017);
+      tl.fromTo("#cap8", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 9.267);
+      tl.fromTo("#cap9", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 9.75);
+      tl.fromTo("#cap10", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 10.35);
+      tl.fromTo("#cap11", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 10.9);
+      tl.fromTo("#cap12", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 11.666);
+      tl.fromTo("#cap13", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 12.283);
+      tl.fromTo("#cap14", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 13.85);
+      tl.fromTo("#cap15", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 15.267);
+      tl.fromTo("#cap16", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 16.367);
+      tl.fromTo("#cap17", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 17.483);
+      tl.fromTo("#cap18", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 18.367);
+      tl.fromTo("#cap19", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 18.967);
+      tl.fromTo("#cap20", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 19.533);
+      tl.fromTo("#cap21", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 22.133);
+      tl.fromTo("#cap22", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 23.142);
+      tl.fromTo("#cap23", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 24.275);
+      tl.fromTo("#cap24", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 25.292);
+      tl.fromTo("#cap25", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 26.492);
+      tl.fromTo("#cap26", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 27.875);
+      tl.fromTo("#cap27", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 28.559);
+      tl.fromTo("#cap28", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 30.225);
+      tl.fromTo("#cap29", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 31.808);
+      tl.fromTo("#cap30", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 33.458);
+      tl.fromTo("#cap31", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 33.975);
+      tl.fromTo("#cap32", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 35.408);
+      tl.fromTo("#cap33", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 36.041);
+      tl.fromTo("#cap34", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 37.075);
+      tl.fromTo("#cap35", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 38.958);
+      tl.fromTo("#cap36", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 40.075);
+      tl.fromTo("#cap37", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 40.859);
+      tl.fromTo("#cap38", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 41.859);
+      tl.fromTo("#cap39", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 42.609);
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>
