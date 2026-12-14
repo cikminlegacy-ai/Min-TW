@@ -48,3 +48,4 @@ Baca sebelum design video baru. Tambah entri selepas setiap render. Jangan ulang
 - Privasi: "Hi, Solehah" + ID TWE- diblur; potongan dialih supaya header scroll tak bocor.
 - Muzik "Lofy" macouno (CC BY 3.0), diguna semula dari AW1 (Openverse masih 429).
 - Final: HEVC hvc1 1080x1920, 93.0 MB (strict-cbr), −14.3 LUFS, peak −1.5 dBFS.
+- v2: stabilizer sendiri (tools/stab.py, LK + RANSAC affine, smoothing 10 frame, crop 1.12×) — vidstab gagal sebab ikut scroll skrin. Gegaran −61%. Final v2 93.1 MB.

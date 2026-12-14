@@ -27,3 +27,6 @@ Dropped: "Ok" opener, "yang mana", "Mostly yang akan bantu lah" (repeat of suppo
 | 44–46.3 | CTA | fade out | sparkle | — | kad "Tanya di komen", hold 1.4 s |
 
 Music: "Lofy" — macouno (Jamendo, CC BY 3.0) — Openverse still rate-limited (429), track reused from AW1 (different genre from TW1).
+
+## Stabilizer (v2)
+Handheld shake removed with `tools/stab.py` (LK feature tracking → RANSAC partial affine → Gaussian-smoothed trajectory, sigma 10 frames, fixed 1.12× crop). vidstab made it worse because it follows the scrolling web page. Jitter 2.95 → 1.15 px (−61%). Run on the blurred source before mktalk.py.
