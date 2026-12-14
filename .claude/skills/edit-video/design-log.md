@@ -40,3 +40,11 @@ Baca sebelum design video baru. Tambah entri selepas setiap render. Jangan ulang
 - Privasi: nombor/ID/email/order ID diblur (OCR padat + tracking scroll, semak semula dengan OCR); klip galeri foto & skrin kunci (nama orang lain) dibuang.
 - Muzik "Lucky Acoustic" Jesse Keller (CC BY 3.0); SFX click/notification/chime. Openverse kena 429 masa edit.
 - Final: HEVC hvc1 1080x1920, 92.5 MB (strict-cbr — rakaman skrin terlalu mudah mampat untuk VBR), −14.2 LUFS, peak −1.5 dBFS.
+
+### SA1 — Sistem auto: support group, tugasan & pantau prospek (2026-12-14)
+- Rakaman telefon ke skrin monitor (464x848, tiada muka), funnel 2 (consider lembut). Gaya TQ1: chip 01–04, kad serif + italic emas, pill ✓, caption B/W diangkat atas taskbar.
+- Hook #1 dipilih user: "Tak payah risau, sistem yang akan bantu handle kat sini" disalin ke 0–2.6 s (glow + whoosh + chime), mood lega.
+- Speed 1.2×; 69 s → 46 s. Upscale + hqdn3d + unsharp + grade hangat; 6 zoom kamera ke bahagian penting.
+- Privasi: "Hi, Solehah" + ID TWE- diblur; potongan dialih supaya header scroll tak bocor.
+- Muzik "Lofy" macouno (CC BY 3.0), diguna semula dari AW1 (Openverse masih 429).
+- Final: HEVC hvc1 1080x1920, 93.0 MB (strict-cbr), −14.3 LUFS, peak −1.5 dBFS.
