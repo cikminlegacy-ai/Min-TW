@@ -67,3 +67,9 @@ Baca sebelum design video baru. Tambah entri selepas setiap render. Jangan ulang
 - Privasi: grid video profil (muka), jalur kiri masa menu ☰, thumbnail Inspiration (creator lain) diblur; Control Center di hujung dipotong. OCR 5 fps video akhir: bersih.
 - Muzik "Lucky Acoustic" Jesse Keller (CC BY 3.0).
 - Final: HEVC hvc1 1080x1920, 93.1 MB (strict-cbr), −14.2 LUFS, peak −1.3 dBFS.
+
+## FL3 — Tutorial verify business account (SSM individu) + cek status · 2026-12-28
+- Funnel 3 (tutorial team). Dua rakaman skrin digabung (3:22 + 0:43 → 2:51), hook 3 "macam mana nak tukar… verify kepada business account" (cold open 0–3 s, zoom Personal account → Verify).
+- Gaya FL1/FL2: chip langkah 01–07, 32 gelang emas berlabel, kad tip (Alamat ikut SSM, Company website = email, Buang kod dalam kurungan, Approve 5–10 minit, Akaun Verified ✓), ⏩ 2–5× pada menaip/menunggu.
+- Privasi: sijil SSM, alamat, email, no. pendaftaran blur; gallery, app switcher, Inbox, Control Center dibuang/blur penuh. Senarai perkataan OCR peribadi disimpan di luar repo.
+- Muzik "Lucky Acoustic" (Jesse Keller, CC BY 3.0). Akhir: 1080x1920 HEVC, 92.7 MB, −13.9 LUFS. OCR 5 fps bersih.
