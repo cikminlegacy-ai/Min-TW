@@ -4,7 +4,7 @@ import json, subprocess, sys, tempfile
 VID, WAV = sys.argv[1], sys.argv[2]
 c = json.load(open("cuts.json")); tmp = tempfile.mkdtemp(); lst = []
 for i, s in enumerate(c["segments"]):
-    a = s["v_in"]; b = min(a + s["a_out"] - s["a_in"], c["vmax"]); f = f"{tmp}/s{i:02d}.mp4"; lst.append(f"file '{f}'"); ss = max(0, a - 1)
+    a = s["v_in"]; b = min(a + s["a_out"] - s["a_in"], c["vmax"], s.get("v_end") or 1e9); f = f"{tmp}/s{i:02d}.mp4"; lst.append(f"file '{f}'"); ss = max(0, a - 1)
     vf = (f"trim=start={a - ss}:end={b - ss},setpts=(PTS-STARTPTS)/{s['speed']},fps=30,split[m][g];"
           "[g]scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,boxblur=40:3,eq=brightness=-0.32:saturation=0.6[bg];"
           "[m]scale=886:1920:flags=lanczos,unsharp=5:5:0.8:5:5:0.0[fg];[bg][fg]overlay=97:0,tpad=stop_mode=clone:stop_duration=30")

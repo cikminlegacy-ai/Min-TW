@@ -20,18 +20,18 @@ CX, CY = 540, 800                                # where a zoom target is brough
 # ---------------- camera keyframes: (out_t, src_x, src_y, scale, label)  label "" = no ring
 H = [s["t"] for s in SEGS[:HOOKN]]
 CAMK = [(H[0], 272, 55, 1.6, "Tekan ☰"), (H[1], 118, 258, 1.55, "Business Suite"), (H[2], 50, 370, 1.6, "Get leads")]
-BK = [(1.1, 144, 312, 1.0, ""), (8.3, 272, 55, 1.6, "Tekan ☰ (kanan atas)"), (9.6, 118, 258, 1.55, "Business Suite"),
+BK = [(1.1, 144, 312, 1.0, ""), (8.3, 272, 55, 1.6, "Tekan ☰ (kanan atas)"), (9.05, 144, 312, 1.0, ""), (9.6, 118, 258, 1.55, "Business Suite"), (10.45, 144, 312, 1.0, ""),
       (12.6, 50, 370, 1.6, "Get leads"), (14.2, 144, 312, 1.0, ""), (17.9, 265, 50, 1.6, "Tekan +"), (23.0, 144, 312, 1.0, ""),
-      (24.4, 143, 154, 1.5, "Form name"), (36.7, 143, 245, 1.45, "Language"), (39.4, 110, 444, 1.45, "Malay (Malaysia)"),
+      (24.4, 143, 154, 1.5, "Form name"), (36.7, 143, 245, 1.45, "Language"), (37.3, 145, 321, 1.45, "Language"), (38.9, 146, 486, 1.45, "Malay (Malaysia)"), (40.0, 145, 321, 1.45, "Melayu ✓"),
       (41.0, 145, 573, 1.55, "Next"), (43.8, 135, 196, 1.5, "Purpose statement"), (63.3, 144, 300, 1.2, ""),
-      (71.0, 230, 241, 1.5, "Tick Name je"), (72.6, 230, 381, 1.5, "Tick Name je"), (74.9, 213, 560, 1.6, "Done"),
+      (66.0, 260, 393, 1.5, "Tick Name je"), (71.0, 260, 244, 1.5, "Tick Name je"), (73.0, 260, 381, 1.5, "Tick Name je"), (74.9, 213, 560, 1.6, "Done"),
       (75.7, 144, 312, 1.0, ""), (79.9, 145, 193, 1.5, "Registered address"), (84.9, 145, 240, 1.3, ""),
       (115.4, 144, 330, 1.3, ""), (116.3, 144, 346, 1.45, "Uploaded by"), (118.3, 150, 563, 1.55, "Pilih URL"),
       (120.2, 144, 312, 1.0, ""), (123.5, 143, 194, 1.5, "Link text"), (156.0, 145, 122, 1.4, ""),
       (158.3, 143, 216, 1.55, "URL"), (159.8, 144, 312, 1.0, ""), (193.6, 100, 285, 1.6, "Link webinar kau"),
       (213.0, 144, 312, 1.0, ""), (216.0, 145, 216, 1.5, "Paste dalam URL"), (218.2, 144, 312, 1.0, ""),
       (230.0, 142, 152, 1.5, "Headline"), (237.3, 144, 312, 1.0, ""), (249.0, 136, 193, 1.5, "Description"),
-      (254.6, 40, 228, 1.6, "+ Add"), (257.3, 141, 280, 1.5, "View website"), (259.0, 143, 212, 1.5, "Website URL"),
+      (254.6, 40, 228, 1.6, "+ Add"), (256.3, 141, 281, 1.5, "View website"), (259.0, 143, 212, 1.5, "Website URL"),
       (264.7, 143, 231, 1.5, "Website URL"), (268.3, 140, 193, 1.5, "Button text"), (276.4, 144, 312, 1.0, ""),
       (304.4, 185, 389, 1.6, "Confirm"), (306.7, 144, 312, 1.0, ""), (309.3, 50, 244, 1.6, "In review"),
       (314.5, 144, 312, 1.0, ""), (321.2, 144, 300, 1.1, "")]
@@ -130,7 +130,8 @@ for n, s in enumerate(SEGS):                     # fast-forward badge
         body.append(f'<div class="ff clip" id="ff{n}" data-start="{s["t"]}" data-duration="{s["dur"]}" data-track-index="6">⏩ {s["speed"]:g}×</div>')
         js.append(f'tl.fromTo("#ff{n}", {{opacity:0}}, {{opacity:1, duration:0.2}}, {s["t"]});')
 for n, (a, b, txt) in enumerate(CAP):
-    ry = ring_at(a); top = 1190 if ry and ry > 1250 else 1470
+    low = [ring_at(a)] + [place(k[1], k[2], k[3])[3] for k in CAMK if a <= k[0] + 0.4 <= b and k[4]]
+    top = 1190 if any(r_ and r_ > 1250 for r_ in low) else 1470
     if any(e[0] - 0.1 <= a <= e[1] for e in EX) and top == 1470: top = 1490
     body.append(f'<div class="cap clip" id="cap{n}" data-start="{a}" data-duration="{round(b - a, 3)}" data-track-index="11" style="top:{top}px"><span>{html.escape(txt)}</span></div>')
     js.append(f'tl.fromTo("#cap{n}", {{opacity:0, y:6}}, {{opacity:1, y:0, duration:0.12, ease:"power1.out"}}, {a});')
