@@ -49,3 +49,12 @@ Baca sebelum design video baru. Tambah entri selepas setiap render. Jangan ulang
 - Muzik "Lofy" macouno (CC BY 3.0), diguna semula dari AW1 (Openverse masih 429).
 - Final: HEVC hvc1 1080x1920, 93.0 MB (strict-cbr), −14.3 LUFS, peak −1.5 dBFS.
 - v2: stabilizer sendiri (tools/stab.py, LK + RANSAC affine, smoothing 10 frame, crop 1.12×) — vidstab gagal sebab ikut scroll skrin. Gegaran −61%. Final v2 93.1 MB.
+
+### FL1 — Tutorial setup Lead Form untuk LIVE (2026-12-28)
+- Rakaman skrin TikTok (288x624, tiada muka sendiri), funnel 3 (tutorial team). Gaya TQ1: chip 01–08, kad serif + italic emas, pill "Contoh:", caption B/W.
+- Hook #2 dipilih user: "Tekan garis 3… business suite… pilih get leads" disalin ke 0–2.7 s, kad "3 tekan je → Get leads".
+- Speed per segmen: bercakap 1.2×, menaip/cari senyap 2–5× (badge ⏩, muzik naik). 327 s → 176 s.
+- Zoom + gelang emas + label pada setiap function yang disebut (31 callout); koordinat diukur pada frame bergrid ikut masa tepat sebab skrin banyak scroll.
+- Privasi: grid thumbnail profil (muka), email (OCR + kotak tetap di ruangan address masa laju 4×), toast Google Keep "Signed in as" (kotak tinggi sebab ia naik dari bawah). Pengajaran: OCR video akhir pada 5 fps sebelum hantar — semakan pertama tangkap 2 kebocoran.
+- Muzik "Lucky Acoustic" Jesse Keller (CC BY 3.0).
+- Final: HEVC hvc1 1080x1920, 92.6 MB (strict-cbr), −14.2 LUFS, peak −1.5 dBFS.
