@@ -130,7 +130,7 @@ for n, s in enumerate(SEGS):                     # fast-forward badge
         body.append(f'<div class="ff clip" id="ff{n}" data-start="{s["t"]}" data-duration="{s["dur"]}" data-track-index="6">⏩ {s["speed"]:g}×</div>')
         js.append(f'tl.fromTo("#ff{n}", {{opacity:0}}, {{opacity:1, duration:0.2}}, {s["t"]});')
 for n, (a, b, txt) in enumerate(CAP):
-    ry = ring_at(a); top = 1190 if ry and ry > 1330 else 1470
+    ry = ring_at(a); top = 1190 if ry and ry > 1250 else 1470
     if any(e[0] - 0.1 <= a <= e[1] for e in EX) and top == 1470: top = 1490
     body.append(f'<div class="cap clip" id="cap{n}" data-start="{a}" data-duration="{round(b - a, 3)}" data-track-index="11" style="top:{top}px"><span>{html.escape(txt)}</span></div>')
     js.append(f'tl.fromTo("#cap{n}", {{opacity:0, y:6}}, {{opacity:1, y:0, duration:0.12, ease:"power1.out"}}, {a});')
