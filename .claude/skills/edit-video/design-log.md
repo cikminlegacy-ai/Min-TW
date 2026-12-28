@@ -58,3 +58,12 @@ Baca sebelum design video baru. Tambah entri selepas setiap render. Jangan ulang
 - Privasi: grid thumbnail profil (muka), email (OCR + kotak tetap di ruangan address masa laju 4×), toast Google Keep "Signed in as" (kotak tinggi sebab ia naik dari bawah). Pengajaran: OCR video akhir pada 5 fps sebelum hantar — semakan pertama tangkap 2 kebocoran.
 - Muzik "Lucky Acoustic" Jesse Keller (CC BY 3.0).
 - Final: HEVC hvc1 1080x1920, 92.6 MB (strict-cbr), −14.2 LUFS, peak −1.5 dBFS.
+
+### FL2 — Tutorial Services+ (beg oren) & pin form semasa LIVE (2026-12-28)
+- Sambungan FL1. Rakaman skrin TikTok 288x624, funnel 3 (team). Gaya FL1/TQ1: chip 01–07, pill "Contoh:", kad serif, caption B/W.
+- Hook #2 dipilih user: "Tekan TikTok Studio · bahagian service · kita set up form" (0–3.4 s), kad "3 tekan → Services+". Kamera hook snap 0.15 s, gelang muncul 0.1 s (shot < 1 s).
+- Speed 1.2× bercakap, 2–5× senyap (ulang jalan, typo menaip, "satu form je"). 176 s → 104 s.
+- 33 callout zoom + gelang emas (lebih banyak dari FL1, ikut permintaan). Pengajaran: skrin bertukar lewat/awal dari suara — ukur masa pada strip 4 fps, bukan ikut perkataan.
+- Privasi: grid video profil (muka), jalur kiri masa menu ☰, thumbnail Inspiration (creator lain) diblur; Control Center di hujung dipotong. OCR 5 fps video akhir: bersih.
+- Muzik "Lucky Acoustic" Jesse Keller (CC BY 3.0).
+- Final: HEVC hvc1 1080x1920, 93.1 MB (strict-cbr), −14.2 LUFS, peak −1.3 dBFS.
