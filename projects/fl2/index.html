@@ -1,0 +1,521 @@
+<!doctype html>
+<html lang="ms" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>FL2 - Tutorial Services+ & pin form semasa LIVE</title>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      @font-face { font-family:"Inter"; src:url("assets/fonts/inter.woff2") format("woff2"); font-weight:100 900; }
+      @font-face { font-family:"Playfair Display"; src:url("assets/fonts/playfair.woff2") format("woff2"); font-weight:400 900; }
+      @font-face { font-family:"Playfair Display"; src:url("assets/fonts/playfair-italic.woff2") format("woff2"); font-weight:400 900; font-style:italic; }
+      :root { --glass: rgba(18,18,20,.74); --line: rgba(255,255,255,.14); --gold: #D7B46A; }
+      * { margin:0; padding:0; box-sizing:border-box; }
+      html, body { width:1080px; height:1920px; overflow:hidden; background:#101012; }
+      #root { position:relative; width:1080px; height:1920px; overflow:hidden; font-family:"Inter", sans-serif; }
+      #cam { position:absolute; inset:0; z-index:1; overflow:hidden; }
+      #zoom { position:absolute; left:0; top:0; width:1080px; height:1920px; transform-origin:0 0; }
+      #zoom video { position:absolute; left:0; top:0; width:1080px; height:1920px; }
+      #flash { position:absolute; inset:0; z-index:5; background:#fff; opacity:0; pointer-events:none; }
+      #topshade { position:absolute; left:0; right:0; top:0; height:330px; z-index:3; pointer-events:none;
+        background:linear-gradient(180deg, rgba(0,0,0,.45) 0%, rgba(0,0,0,.18) 60%, rgba(0,0,0,0) 100%); }
+      .ring { position:absolute; z-index:6; border-radius:50%; border:6px solid var(--gold); background:rgba(215,180,106,.10); }
+      .tag { position:absolute; z-index:7; transform:translateX(-50%); white-space:nowrap; padding:12px 22px; border-radius:14px;
+        background:var(--gold); color:#101012; font-weight:800; font-size:34px; box-shadow:0 10px 30px rgba(0,0,0,.35); }
+      .chip { position:absolute; left:50%; top:200px; transform:translateX(-50%); z-index:12; white-space:nowrap;
+        display:flex; align-items:center; gap:12px; padding:13px 26px 13px 18px; border-radius:999px;
+        background:var(--glass); border:1px solid var(--line); color:#fff; font-weight:600; font-size:30px; letter-spacing:.2px;
+        backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px); box-shadow:0 10px 30px rgba(0,0,0,.25); }
+      .chip .ic { width:14px; height:14px; border-radius:50%; background:var(--gold); box-shadow:0 0 0 4px rgba(215,180,106,.22); }
+      .ff { position:absolute; right:48px; top:290px; z-index:12; padding:8px 18px; border-radius:12px; background:rgba(10,10,12,.7);
+        border:1px solid var(--line); color:#fff; font-weight:700; font-size:28px; }
+      .card { position:absolute; left:50%; top:1130px; transform:translateX(-50%); z-index:13; text-align:center; white-space:nowrap;
+        padding:26px 52px 30px; border-radius:26px; background:var(--glass); border:1px solid var(--line);
+        backdrop-filter:blur(16px); -webkit-backdrop-filter:blur(16px); box-shadow:0 24px 60px rgba(0,0,0,.35); }
+      .card .lab { color:var(--gold); font-weight:700; font-size:28px; letter-spacing:7px; margin-bottom:6px; }
+      .card .ttl { color:#fff; font-family:"Playfair Display", serif; font-weight:700; font-size:74px; line-height:1.05; }
+      .card.md .ttl { font-size:62px; }
+      .card.sm { top:1150px; }
+      .card.sm .ttl { font-family:"Inter", sans-serif; font-weight:700; font-size:40px; }
+      .card .ttl i { display:inline-block; color:var(--gold); font-style:italic; font-weight:600; }
+      .card.sm .ttl i { font-style:normal; font-weight:800; }
+      .ex { position:absolute; left:50%; top:1390px; transform:translateX(-50%); z-index:13; white-space:nowrap; padding:12px 22px;
+        border-radius:14px; background:var(--glass); border:1px solid rgba(215,180,106,.6); color:#fff; font-weight:700; font-size:30px; }
+      .cap { position:absolute; left:0; right:0; z-index:15; text-align:center; white-space:nowrap; }
+      .cap span { display:inline-block; padding:10px 24px 12px; border-radius:14px; background:rgba(10,10,12,.66);
+        color:#fff; font-weight:800; font-size:46px; letter-spacing:.2px; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="103.633" data-width="1080" data-height="1920">
+      <div id="cam"><div id="zoom">
+        <video id="talk" class="clip" data-start="0" data-duration="103.633" data-track-index="0" src="assets/video/talk.mp4" muted playsinline></video>
+      </div></div>
+      <div id="topshade" data-layout-ignore></div>
+      <div id="flash" data-layout-ignore></div>
+      <div class="ring clip" id="ring0" data-start="0.1" data-duration="1.467" data-track-index="7" style="left:470px; top:730px; width:140px; height:140px"></div>
+      <div class="tag clip" id="ring0t" data-start="0.15" data-duration="1.417" data-track-index="7" style="top:892px; left:540px">Tekan TikTok Studio</div>
+      <div class="ring clip" id="ring1" data-start="1.667" data-duration="0.567" data-track-index="7" style="left:307px; top:730px; width:140px; height:140px"></div>
+      <div class="tag clip" id="ring1t" data-start="1.717" data-duration="0.517" data-track-index="7" style="top:892px; left:377px">Service+</div>
+      <div class="ring clip" id="ring2" data-start="2.333" data-duration="1.1" data-track-index="7" style="left:470px; top:1047px; width:140px; height:140px"></div>
+      <div class="tag clip" id="ring2t" data-start="2.383" data-duration="1.05" data-track-index="7" style="top:1209px; left:540px">Customized contact form</div>
+      <div class="ring clip" id="ring4" data-start="5.783" data-duration="0.859" data-track-index="7" style="left:470px; top:730px; width:140px; height:140px"></div>
+      <div class="tag clip" id="ring4t" data-start="5.833" data-duration="0.809" data-track-index="7" style="top:892px; left:540px">Business Suite</div>
+      <div class="ring clip" id="ring6" data-start="8.2" data-duration="0.983" data-track-index="7" style="left:449px; top:730px; width:140px; height:140px"></div>
+      <div class="tag clip" id="ring6t" data-start="8.25" data-duration="0.933" data-track-index="7" style="top:892px; left:519px">Get leads</div>
+      <div class="ring clip" id="ring8" data-start="10.2" data-duration="0.317" data-track-index="7" style="left:381px; top:595px; width:140px; height:140px"></div>
+      <div class="tag clip" id="ring8t" data-start="10.25" data-duration="0.267" data-track-index="7" style="top:757px; left:451px">Lead forms</div>
+      <div class="ring clip" id="ring9" data-start="10.867" data-duration="3.283" data-track-index="7" style="left:366px; top:730px; width:140px; height:140px"></div>
+      <div class="tag clip" id="ring9t" data-start="10.917" data-duration="3.233" data-track-index="7" style="top:892px; left:436px">Approved ✓</div>
+      <div class="ring clip" id="ring11" data-start="17.337" data-duration="0.35" data-track-index="7" style="left:470px; top:730px; width:140px; height:140px"></div>
+      <div class="tag clip" id="ring11t" data-start="17.387" data-duration="0.3" data-track-index="7" style="top:892px; left:540px">TikTok Studio</div>
+      <div class="ring clip" id="ring13" data-start="19.1" data-duration="0.673" data-track-index="7" style="left:307px; top:730px; width:140px; height:140px"></div>
+      <div class="tag clip" id="ring13t" data-start="19.15" data-duration="0.623" data-track-index="7" style="top:892px; left:377px">Service+</div>
+      <div class="ring clip" id="ring15" data-start="20.583" data-duration="3.95" data-track-index="7" style="left:470px; top:622px; width:140px; height:140px"></div>
+      <div class="tag clip" id="ring15t" data-start="20.633" data-duration="3.9" data-track-index="7" style="top:784px; left:540px">Your services</div>
+      <div class="ring clip" id="ring16" data-start="24.883" data-duration="0.65" data-track-index="7" style="left:470px; top:730px; width:140px; height:140px"></div>
+      <div class="tag clip" id="ring16t" data-start="24.933" data-duration="0.6" data-track-index="7" style="top:892px; left:540px">Service sedia ada</div>
+      <div class="ring clip" id="ring17" data-start="25.883" data-duration="1.4" data-track-index="7" style="left:470px; top:1609px; width:140px; height:140px"></div>
+      <div class="tag clip" id="ring17t" data-start="25.933" data-duration="1.35" data-track-index="7" style="top:1517px; left:540px">+ Add</div>
+      <div class="ring clip" id="ring18" data-start="27.633" data-duration="1.734" data-track-index="7" style="left:470px; top:1047px; width:140px; height:140px"></div>
+      <div class="tag clip" id="ring18t" data-start="27.683" data-duration="1.684" data-track-index="7" style="top:1209px; left:540px">Customized contact form</div>
+      <div class="ring clip" id="ring19" data-start="29.717" data-duration="0.816" data-track-index="7" style="left:470px; top:730px; width:140px; height:140px"></div>
+      <div class="tag clip" id="ring19t" data-start="29.767" data-duration="0.766" data-track-index="7" style="top:892px; left:540px">Title</div>
+      <div class="ring clip" id="ring20" data-start="30.883" data-duration="4.25" data-track-index="7" style="left:470px; top:730px; width:140px; height:140px"></div>
+      <div class="tag clip" id="ring20t" data-start="30.933" data-duration="4.2" data-track-index="7" style="top:892px; left:540px">Namakan</div>
+      <div class="ring clip" id="ring21" data-start="35.483" data-duration="2.084" data-track-index="7" style="left:470px; top:730px; width:140px; height:140px"></div>
+      <div class="tag clip" id="ring21t" data-start="35.533" data-duration="2.034" data-track-index="7" style="top:892px; left:540px">Tajuk saya</div>
+      <div class="ring clip" id="ring22" data-start="37.917" data-duration="0.983" data-track-index="7" style="left:470px; top:1161px; width:140px; height:140px"></div>
+      <div class="tag clip" id="ring22t" data-start="37.967" data-duration="0.933" data-track-index="7" style="top:1069px; left:540px">Edit</div>
+      <div class="ring clip" id="ring23" data-start="39.25" data-duration="2.333" data-track-index="7" style="left:470px; top:730px; width:140px; height:140px"></div>
+      <div class="tag clip" id="ring23t" data-start="39.3" data-duration="2.283" data-track-index="7" style="top:892px; left:540px">Title</div>
+      <div class="ring clip" id="ring24" data-start="41.933" data-duration="1.817" data-track-index="7" style="left:470px; top:876px; width:140px; height:140px"></div>
+      <div class="tag clip" id="ring24t" data-start="41.983" data-duration="1.767" data-track-index="7" style="top:1038px; left:540px">Description</div>
+      <div class="ring clip" id="ring25" data-start="44.1" data-duration="2.46" data-track-index="7" style="left:470px; top:730px; width:140px; height:140px"></div>
+      <div class="tag clip" id="ring25t" data-start="44.15" data-duration="2.41" data-track-index="7" style="top:892px; left:540px">Copy ayat siap-siap</div>
+      <div class="ring clip" id="ring27" data-start="49.55" data-duration="3.067" data-track-index="7" style="left:470px; top:1047px; width:140px; height:140px"></div>
+      <div class="tag clip" id="ring27t" data-start="49.6" data-duration="3.017" data-track-index="7" style="top:1209px; left:540px">Customized contact form</div>
+      <div class="ring clip" id="ring28" data-start="52.967" data-duration="10.673" data-track-index="7" style="left:470px; top:730px; width:140px; height:140px"></div>
+      <div class="tag clip" id="ring28t" data-start="53.017" data-duration="10.623" data-track-index="7" style="top:892px; left:540px">Taip tajuk baru</div>
+      <div class="ring clip" id="ring30" data-start="64.733" data-duration="4.734" data-track-index="7" style="left:414px; top:730px; width:140px; height:140px"></div>
+      <div class="tag clip" id="ring30t" data-start="64.783" data-duration="4.684" data-track-index="7" style="top:892px; left:484px">Pilih form approve</div>
+      <div class="ring clip" id="ring32" data-start="70.817" data-duration="0.574" data-track-index="7" style="left:470px; top:730px; width:140px; height:140px"></div>
+      <div class="tag clip" id="ring32t" data-start="70.867" data-duration="0.524" data-track-index="7" style="top:892px; left:540px">Add form</div>
+      <div class="ring clip" id="ring34" data-start="75.217" data-duration="2.483" data-track-index="7" style="left:470px; top:730px; width:140px; height:140px"></div>
+      <div class="tag clip" id="ring34t" data-start="75.267" data-duration="2.433" data-track-index="7" style="top:892px; left:540px">Title</div>
+      <div class="ring clip" id="ring35" data-start="78.05" data-duration="0.4" data-track-index="7" style="left:470px; top:730px; width:140px; height:140px"></div>
+      <div class="tag clip" id="ring35t" data-start="78.1" data-duration="0.35" data-track-index="7" style="top:892px; left:540px">Form</div>
+      <div class="ring clip" id="ring36" data-start="78.8" data-duration="2.723" data-track-index="7" style="left:468px; top:730px; width:140px; height:140px"></div>
+      <div class="tag clip" id="ring36t" data-start="78.85" data-duration="2.673" data-track-index="7" style="top:892px; left:538px">Pilih yang atas sekali</div>
+      <div class="ring clip" id="ring38" data-start="82.517" data-duration="1.233" data-track-index="7" style="left:470px; top:730px; width:140px; height:140px"></div>
+      <div class="tag clip" id="ring38t" data-start="82.567" data-duration="1.183" data-track-index="7" style="top:892px; left:540px">Edit description</div>
+      <div class="ring clip" id="ring40" data-start="87.177" data-duration="0.94" data-track-index="7" style="left:470px; top:1668px; width:140px; height:140px"></div>
+      <div class="tag clip" id="ring40t" data-start="87.227" data-duration="0.89" data-track-index="7" style="top:1576px; left:540px">Save</div>
+      <div class="ring clip" id="ring42" data-start="90.133" data-duration="1.934" data-track-index="7" style="left:470px; top:881px; width:140px; height:140px"></div>
+      <div class="tag clip" id="ring42t" data-start="90.183" data-duration="1.884" data-track-index="7" style="top:1043px; left:540px">Pinned cards</div>
+      <div class="ring clip" id="ring43" data-start="92.417" data-duration="1.15" data-track-index="7" style="left:470px; top:730px; width:140px; height:140px"></div>
+      <div class="tag clip" id="ring43t" data-start="92.467" data-duration="1.1" data-track-index="7" style="top:892px; left:540px">Contact form dipin</div>
+      <div class="ring clip" id="ring44" data-start="93.917" data-duration="0.441" data-track-index="7" style="left:668px; top:730px; width:140px; height:140px"></div>
+      <div class="tag clip" id="ring44t" data-start="93.967" data-duration="0.391" data-track-index="7" style="top:892px; left:738px">Edit ✎</div>
+      <div class="ring clip" id="ring46" data-start="96.0" data-duration="5.533" data-track-index="7" style="left:470px; top:730px; width:140px; height:140px"></div>
+      <div class="tag clip" id="ring46t" data-start="96.05" data-duration="5.483" data-track-index="7" style="top:892px; left:540px">Adjust ayat</div>
+      <div class="chip clip" id="chip0" data-start="0.0" data-duration="3.433" data-track-index="8"><span class="ic"></span>Services+ · 3 tekan je</div>
+      <div class="chip clip" id="chip1" data-start="3.433" data-duration="10.717" data-track-index="8"><span class="ic"></span>01 · Semak form dah approve</div>
+      <div class="chip clip" id="chip2" data-start="14.15" data-duration="10.217" data-track-index="8"><span class="ic"></span>02 · TikTok Studio → Service+</div>
+      <div class="chip clip" id="chip3" data-start="24.367" data-duration="6.697" data-track-index="8"><span class="ic"></span>03 · Add → Contact form</div>
+      <div class="chip clip" id="chip4" data-start="31.064" data-duration="17.523" data-track-index="8"><span class="ic"></span>04 · Title &amp; description</div>
+      <div class="chip clip" id="chip5" data-start="48.587" data-duration="25.756" data-track-index="8"><span class="ic"></span>05 · Buat baru &amp; pilih form</div>
+      <div class="chip clip" id="chip6" data-start="74.343" data-duration="16.434" data-track-index="8"><span class="ic"></span>06 · Edit, pilih form &amp; Save</div>
+      <div class="chip clip" id="chip7" data-start="90.777" data-duration="12.856" data-track-index="8"><span class="ic"></span>07 · Pin card semasa LIVE</div>
+      <div class="card clip " id="card0" data-start="0.05" data-duration="2.933" data-track-index="9"><div class="lab">TUTORIAL LIVE</div><div class="ttl">3 tekan → <i>Services+</i></div></div>
+      <div class="card clip " id="card1" data-start="11.617" data-duration="2.416" data-track-index="9"><div class="lab">SYARAT</div><div class="ttl">Form mesti <i>approve</i> dulu</div></div>
+      <div class="card clip " id="card2" data-start="43.75" data-duration="2.75" data-track-index="9"><div class="lab">TIP</div><div class="ttl">Copy ayat <i>siap-siap</i></div></div>
+      <div class="card clip md" id="card3" data-start="97.093" data-duration="6.54" data-track-index="9"><div class="lab">HASILNYA</div><div class="ttl">Form di-<i>pin</i> semasa LIVE</div></div>
+      <div class="ex clip" id="ex0" data-start="35.133" data-duration="4.214" data-track-index="10">Contoh: FREE SPECIAL SESI TERDEKAT ANDA</div>
+      <div class="ex clip" id="ex1" data-start="41.583" data-duration="4.917" data-track-index="10">Contoh: LOCK FREE SESI TERDEKAT · PENERANGAN AFFILIATE TELCO</div>
+      <div class="ex clip" id="ex2" data-start="53.887" data-duration="10.073" data-track-index="10">Contoh: FREE SESI SPECIAL PERCUMA</div>
+      <div class="ex clip" id="ex3" data-start="95.65" data-duration="5.8" data-track-index="10">Contoh: PILIH FREE SPECIAL SESI TERDEKAT &amp; TEMBUS RUMAH HIJAU</div>
+      <div class="ff clip" id="ff7" data-start="16.1667" data-duration="1.7" data-track-index="6">⏩ 3×</div>
+      <div class="ff clip" id="ff24" data-start="46.5333" data-duration="2.0667" data-track-index="6">⏩ 3×</div>
+      <div class="ff clip" id="ff26" data-start="53.5667" data-duration="1.1333" data-track-index="6">⏩ 3×</div>
+      <div class="ff clip" id="ff28" data-start="58.5" data-duration="5.4667" data-track-index="6">⏩ 5×</div>
+      <div class="ff clip" id="ff30" data-start="69.4667" data-duration="1.0" data-track-index="6">⏩ 4×</div>
+      <div class="ff clip" id="ff32" data-start="71.3667" data-duration="2.9667" data-track-index="6">⏩ 5×</div>
+      <div class="ff clip" id="ff38" data-start="86.1" data-duration="0.9" data-track-index="6">⏩ 3×</div>
+      <div class="cap clip" id="cap0" data-start="0.0" data-duration="1.567" data-track-index="11" style="top:1470px"><span>Tekan TikTok Studio</span></div>
+      <div class="cap clip" id="cap1" data-start="1.567" data-duration="0.666" data-track-index="11" style="top:1470px"><span>Bahagian Service</span></div>
+      <div class="cap clip" id="cap2" data-start="2.233" data-duration="1.2" data-track-index="11" style="top:1470px"><span>Kita set up form</span></div>
+      <div class="cap clip" id="cap3" data-start="3.433" data-duration="1.017" data-track-index="11" style="top:1470px"><span>Form yang dah approve</span></div>
+      <div class="cap clip" id="cap4" data-start="4.45" data-duration="1.233" data-track-index="11" style="top:1470px"><span>Pergi dekat</span></div>
+      <div class="cap clip" id="cap5" data-start="5.817" data-duration="0.533" data-track-index="11" style="top:1470px"><span>Profile</span></div>
+      <div class="cap clip" id="cap6" data-start="6.35" data-duration="1.35" data-track-index="11" style="top:1470px"><span>Tekan segitiga atas tu balik</span></div>
+      <div class="cap clip" id="cap7" data-start="7.7" data-duration="2.033" data-track-index="11" style="top:1470px"><span>Business Suite and then</span></div>
+      <div class="cap clip" id="cap8" data-start="9.733" data-duration="1.767" data-track-index="11" style="top:1470px"><span>Pergi kat Get Leads</span></div>
+      <div class="cap clip" id="cap9" data-start="11.5" data-duration="1.1" data-track-index="11" style="top:1470px"><span>Tekan dekat Lead form</span></div>
+      <div class="cap clip" id="cap10" data-start="12.6" data-duration="1.567" data-track-index="11" style="top:1470px"><span>Tengok dah approve kan okay</span></div>
+      <div class="cap clip" id="cap11" data-start="14.167" data-duration="0.616" data-track-index="11" style="top:1470px"><span>Lepas tu sekarang</span></div>
+      <div class="cap clip" id="cap12" data-start="14.783" data-duration="0.884" data-track-index="11" style="top:1470px"><span>Kita pergi dekat</span></div>
+      <div class="cap clip" id="cap13" data-start="15.667" data-duration="1.0" data-track-index="11" style="top:1470px"><span>TikTok Studio</span></div>
+      <div class="cap clip" id="cap14" data-start="17.867" data-duration="1.966" data-track-index="11" style="top:1470px"><span>Tekan TikTok Studio</span></div>
+      <div class="cap clip" id="cap15" data-start="19.833" data-duration="1.117" data-track-index="11" style="top:1470px"><span>Lepas tu pergi dekat</span></div>
+      <div class="cap clip" id="cap16" data-start="20.95" data-duration="0.883" data-track-index="11" style="top:1470px"><span>Bahagian Service</span></div>
+      <div class="cap clip" id="cap17" data-start="21.833" data-duration="1.1" data-track-index="11" style="top:1470px"><span>Bahagian Service kat sini lah</span></div>
+      <div class="cap clip" id="cap18" data-start="22.933" data-duration="1.434" data-track-index="11" style="top:1470px"><span>Kita set up form okay</span></div>
+      <div class="cap clip" id="cap19" data-start="24.367" data-duration="1.05" data-track-index="11" style="top:1470px"><span>Kalau daripada awal contohlah</span></div>
+      <div class="cap clip" id="cap20" data-start="25.417" data-duration="1.383" data-track-index="11" style="top:1190px"><span>Tekan your Service ni</span></div>
+      <div class="cap clip" id="cap21" data-start="26.8" data-duration="1.55" data-track-index="11" style="top:1190px"><span>Tekan Add kan</span></div>
+      <div class="cap clip" id="cap22" data-start="28.35" data-duration="1.483" data-track-index="11" style="top:1470px"><span>Lepas tu pilih Customized</span></div>
+      <div class="cap clip" id="cap23" data-start="29.833" data-duration="1.234" data-track-index="11" style="top:1470px"><span>Contact form</span></div>
+      <div class="cap clip" id="cap24" data-start="31.067" data-duration="2.2" data-track-index="11" style="top:1470px"><span>Lepas tu kita namakan lah</span></div>
+      <div class="cap clip" id="cap25" data-start="33.367" data-duration="1.083" data-track-index="11" style="top:1470px"><span>Kalau orang tekan ni</span></div>
+      <div class="cap clip" id="cap26" data-start="34.45" data-duration="1.267" data-track-index="11" style="top:1470px"><span>Orang nampak apa kan</span></div>
+      <div class="cap clip" id="cap27" data-start="35.717" data-duration="1.25" data-track-index="11" style="top:1490px"><span>Macam saya sebelum ni</span></div>
+      <div class="cap clip" id="cap28" data-start="36.967" data-duration="2.6" data-track-index="11" style="top:1490px"><span>Free special sesi terdekat</span></div>
+      <div class="cap clip" id="cap29" data-start="39.6" data-duration="0.65" data-track-index="11" style="top:1470px"><span>Lepas tu apa lagi</span></div>
+      <div class="cap clip" id="cap30" data-start="40.25" data-duration="1.733" data-track-index="11" style="top:1470px"><span>Free special sesi terdekat</span></div>
+      <div class="cap clip" id="cap31" data-start="41.983" data-duration="1.267" data-track-index="11" style="top:1490px"><span>Dengan lock Free sesi</span></div>
+      <div class="cap clip" id="cap32" data-start="43.25" data-duration="1.433" data-track-index="11" style="top:1490px"><span>Contohnya kita copy</span></div>
+      <div class="cap clip" id="cap33" data-start="44.683" data-duration="0.5" data-track-index="11" style="top:1490px"><span>Siap-siap lah</span></div>
+      <div class="cap clip" id="cap34" data-start="45.183" data-duration="1.834" data-track-index="11" style="top:1490px"><span>Ayat asal dari sini kan</span></div>
+      <div class="cap clip" id="cap35" data-start="48.6" data-duration="0.7" data-track-index="11" style="top:1470px"><span>Kita buat yang</span></div>
+      <div class="cap clip" id="cap36" data-start="49.3" data-duration="0.633" data-track-index="11" style="top:1470px"><span>Baru contoh lah</span></div>
+      <div class="cap clip" id="cap37" data-start="49.933" data-duration="1.95" data-track-index="11" style="top:1470px"><span>Add lepas tu tekan</span></div>
+      <div class="cap clip" id="cap38" data-start="51.883" data-duration="2.184" data-track-index="11" style="top:1470px"><span>Customized Contact form</span></div>
+      <div class="cap clip" id="cap39" data-start="54.7" data-duration="4.05" data-track-index="11" style="top:1490px"><span>Kat sini buat free sesi</span></div>
+      <div class="cap clip" id="cap40" data-start="64.067" data-duration="0.966" data-track-index="11" style="top:1470px"><span>Done lepas tu</span></div>
+      <div class="cap clip" id="cap41" data-start="65.033" data-duration="1.817" data-track-index="11" style="top:1470px"><span>Form ni kita Add kan</span></div>
+      <div class="cap clip" id="cap42" data-start="66.85" data-duration="1.217" data-track-index="11" style="top:1470px"><span>Add yang affiliate telekom ni</span></div>
+      <div class="cap clip" id="cap43" data-start="68.067" data-duration="1.9" data-track-index="11" style="top:1470px"><span>Tekan ni kan contoh</span></div>
+      <div class="cap clip" id="cap44" data-start="70.467" data-duration="1.4" data-track-index="11" style="top:1470px"><span>Tekan pilih yang atas ni</span></div>
+      <div class="cap clip" id="cap45" data-start="74.333" data-duration="0.75" data-track-index="11" style="top:1470px"><span>Kalau edit ni</span></div>
+      <div class="cap clip" id="cap46" data-start="75.083" data-duration="0.9" data-track-index="11" style="top:1470px"><span>Kalau ni start daripada awal</span></div>
+      <div class="cap clip" id="cap47" data-start="75.983" data-duration="0.4" data-track-index="11" style="top:1470px"><span>Ok</span></div>
+      <div class="cap clip" id="cap48" data-start="76.133" data-duration="1.617" data-track-index="11" style="top:1470px"><span>Ni Title buat tajuk ni</span></div>
+      <div class="cap clip" id="cap49" data-start="77.75" data-duration="0.567" data-track-index="11" style="top:1470px"><span>Lepas tu yang</span></div>
+      <div class="cap clip" id="cap50" data-start="78.317" data-duration="0.883" data-track-index="11" style="top:1470px"><span>Form ni kan</span></div>
+      <div class="cap clip" id="cap51" data-start="79.2" data-duration="1.183" data-track-index="11" style="top:1470px"><span>Pilih yang atas sekali</span></div>
+      <div class="cap clip" id="cap52" data-start="80.383" data-duration="1.317" data-track-index="11" style="top:1470px"><span>Yang dah approve tadi</span></div>
+      <div class="cap clip" id="cap53" data-start="81.7" data-duration="2.217" data-track-index="11" style="top:1470px"><span>And then edit kat Description</span></div>
+      <div class="cap clip" id="cap54" data-start="83.917" data-duration="0.533" data-track-index="11" style="top:1470px"><span>Nak bagi sama dengan</span></div>
+      <div class="cap clip" id="cap55" data-start="84.45" data-duration="0.7" data-track-index="11" style="top:1470px"><span>Saya pun takde masalah</span></div>
+      <div class="cap clip" id="cap56" data-start="85.15" data-duration="1.45" data-track-index="11" style="top:1470px"><span>Okay tu sahaja</span></div>
+      <div class="cap clip" id="cap57" data-start="87.0" data-duration="1.217" data-track-index="11" style="top:1190px"><span>Nak bagi orang tekan</span></div>
+      <div class="cap clip" id="cap58" data-start="88.217" data-duration="0.816" data-track-index="11" style="top:1470px"><span>Lepas tu tekan Save lah</span></div>
+      <div class="cap clip" id="cap59" data-start="89.033" data-duration="1.734" data-track-index="11" style="top:1470px"><span>Okay lepas tekan Save</span></div>
+      <div class="cap clip" id="cap60" data-start="90.767" data-duration="1.166" data-track-index="11" style="top:1470px"><span>Satu lagi kena buat dekat</span></div>
+      <div class="cap clip" id="cap61" data-start="91.933" data-duration="0.8" data-track-index="11" style="top:1470px"><span>Bahagian LIVE tools ni</span></div>
+      <div class="cap clip" id="cap62" data-start="92.733" data-duration="1.084" data-track-index="11" style="top:1470px"><span>Yang pin card ni okay</span></div>
+      <div class="cap clip" id="cap63" data-start="93.817" data-duration="0.933" data-track-index="11" style="top:1470px"><span>Pin card ni</span></div>
+      <div class="cap clip" id="cap64" data-start="95.117" data-duration="1.7" data-track-index="11" style="top:1470px"><span>Tekan edit kat sini okay</span></div>
+      <div class="cap clip" id="cap65" data-start="97.1" data-duration="1.333" data-track-index="11" style="top:1490px"><span>Tuan puan ni adjust nak</span></div>
+      <div class="cap clip" id="cap66" data-start="98.433" data-duration="0.95" data-track-index="11" style="top:1490px"><span>Bagi sama dengan saya pun</span></div>
+      <div class="cap clip" id="cap67" data-start="99.383" data-duration="1.417" data-track-index="11" style="top:1490px"><span>Lagi cantik lah itu sahaja</span></div>
+      <div class="cap clip" id="cap68" data-start="100.8" data-duration="1.733" data-track-index="11" style="top:1490px"><span>Cuba buat eh</span></div>
+      <audio id="voice" class="clip" data-start="0" data-duration="102.1" data-track-index="1" src="assets/video/voice.m4a" data-volume="1"></audio>
+      <audio id="music0" class="clip" data-start="0.0" data-duration="103.633" data-track-index="2" src="assets/music/lucky-acoustic.mp3" data-volume="1" data-fade-in="0" data-fade-out="1.2" data-automation="{&quot;version&quot;: 1, &quot;lanes&quot;: [{&quot;target&quot;: &quot;volume&quot;, &quot;points&quot;: [{&quot;t&quot;: 0, &quot;v&quot;: 0.0}, {&quot;t&quot;: 0.3, &quot;v&quot;: 0.07}, {&quot;t&quot;: 16.217, &quot;v&quot;: 0.07}, {&quot;t&quot;: 16.567, &quot;v&quot;: 0.16}, {&quot;t&quot;: 17.517, &quot;v&quot;: 0.16}, {&quot;t&quot;: 17.867, &quot;v&quot;: 0.07}, {&quot;t&quot;: 46.583, &quot;v&quot;: 0.07}, {&quot;t&quot;: 46.933, &quot;v&quot;: 0.16}, {&quot;t&quot;: 48.25, &quot;v&quot;: 0.16}, {&quot;t&quot;: 48.6, &quot;v&quot;: 0.07}, {&quot;t&quot;: 58.55, &quot;v&quot;: 0.07}, {&quot;t&quot;: 58.9, &quot;v&quot;: 0.16}, {&quot;t&quot;: 63.617, &quot;v&quot;: 0.16}, {&quot;t&quot;: 63.967, &quot;v&quot;: 0.07}, {&quot;t&quot;: 71.417, &quot;v&quot;: 0.07}, {&quot;t&quot;: 71.767, &quot;v&quot;: 0.16}, {&quot;t&quot;: 73.983, &quot;v&quot;: 0.16}, {&quot;t&quot;: 74.333, &quot;v&quot;: 0.07}, {&quot;t&quot;: 102.433, &quot;v&quot;: 0.09}, {&quot;t&quot;: 103.633, &quot;v&quot;: 0.0}]}]}"></audio>
+      <audio id="sfx-hook" class="clip" data-start="0.0" data-duration="1.2" data-track-index="20" src="assets/sfx/whoosh-cinematic.mp3" data-volume="0.13"></audio>
+      <audio id="sfx-hook-ping" class="clip" data-start="2.533" data-duration="2.5" data-track-index="21" src="assets/sfx/chime.mp3" data-volume="0.12"></audio>
+      <audio id="sfx-intro" class="clip" data-start="3.433" data-duration="0.57" data-track-index="22" src="assets/sfx/whoosh.mp3" data-volume="0.15"></audio>
+      <audio id="sfx-chip2" class="clip" data-start="14.15" data-duration="0.57" data-track-index="23" src="assets/sfx/whoosh-short.mp3" data-volume="0.14"></audio>
+      <audio id="sfx-chip3" class="clip" data-start="24.367" data-duration="0.57" data-track-index="24" src="assets/sfx/whoosh-short.mp3" data-volume="0.14"></audio>
+      <audio id="sfx-chip4" class="clip" data-start="31.064" data-duration="0.57" data-track-index="25" src="assets/sfx/whoosh-short.mp3" data-volume="0.14"></audio>
+      <audio id="sfx-chip5" class="clip" data-start="48.587" data-duration="0.57" data-track-index="26" src="assets/sfx/whoosh-short.mp3" data-volume="0.14"></audio>
+      <audio id="sfx-chip6" class="clip" data-start="74.343" data-duration="0.57" data-track-index="27" src="assets/sfx/whoosh-short.mp3" data-volume="0.14"></audio>
+      <audio id="sfx-chip7" class="clip" data-start="90.777" data-duration="0.57" data-track-index="28" src="assets/sfx/whoosh-short.mp3" data-volume="0.14"></audio>
+      <audio id="sfx-card1" class="clip" data-start="11.617" data-duration="0.72" data-track-index="29" src="assets/sfx/pop.mp3" data-volume="0.13"></audio>
+      <audio id="sfx-card2" class="clip" data-start="43.75" data-duration="0.72" data-track-index="30" src="assets/sfx/pop.mp3" data-volume="0.13"></audio>
+      <audio id="sfx-card3" class="clip" data-start="97.093" data-duration="0.72" data-track-index="31" src="assets/sfx/pop.mp3" data-volume="0.13"></audio>
+      <audio id="sfx-ring0" class="clip" data-start="0.35" data-duration="0.37" data-track-index="32" src="assets/sfx/click-soft.mp3" data-volume="0.3"></audio>
+      <audio id="sfx-ring1" class="clip" data-start="1.917" data-duration="0.37" data-track-index="33" src="assets/sfx/click-soft.mp3" data-volume="0.3"></audio>
+      <audio id="sfx-ring2" class="clip" data-start="2.583" data-duration="0.37" data-track-index="34" src="assets/sfx/click-soft.mp3" data-volume="0.3"></audio>
+      <audio id="sfx-ring4" class="clip" data-start="5.783" data-duration="0.37" data-track-index="35" src="assets/sfx/click-soft.mp3" data-volume="0.3"></audio>
+      <audio id="sfx-ring6" class="clip" data-start="8.2" data-duration="0.37" data-track-index="36" src="assets/sfx/click-soft.mp3" data-volume="0.3"></audio>
+      <audio id="sfx-ring8" class="clip" data-start="10.2" data-duration="0.37" data-track-index="37" src="assets/sfx/click-soft.mp3" data-volume="0.3"></audio>
+      <audio id="sfx-ring9" class="clip" data-start="10.867" data-duration="0.37" data-track-index="38" src="assets/sfx/click-soft.mp3" data-volume="0.3"></audio>
+      <audio id="sfx-ring11" class="clip" data-start="17.337" data-duration="0.37" data-track-index="39" src="assets/sfx/click-soft.mp3" data-volume="0.3"></audio>
+      <audio id="sfx-ring13" class="clip" data-start="19.1" data-duration="0.37" data-track-index="40" src="assets/sfx/click-soft.mp3" data-volume="0.3"></audio>
+      <audio id="sfx-ring15" class="clip" data-start="20.583" data-duration="0.37" data-track-index="41" src="assets/sfx/click-soft.mp3" data-volume="0.3"></audio>
+      <audio id="sfx-ring16" class="clip" data-start="24.883" data-duration="0.37" data-track-index="42" src="assets/sfx/click-soft.mp3" data-volume="0.3"></audio>
+      <audio id="sfx-ring17" class="clip" data-start="25.883" data-duration="0.37" data-track-index="43" src="assets/sfx/click-soft.mp3" data-volume="0.3"></audio>
+      <audio id="sfx-ring18" class="clip" data-start="27.633" data-duration="0.37" data-track-index="44" src="assets/sfx/click-soft.mp3" data-volume="0.3"></audio>
+      <audio id="sfx-ring19" class="clip" data-start="29.717" data-duration="0.37" data-track-index="45" src="assets/sfx/click-soft.mp3" data-volume="0.3"></audio>
+      <audio id="sfx-ring20" class="clip" data-start="30.883" data-duration="0.37" data-track-index="46" src="assets/sfx/click-soft.mp3" data-volume="0.3"></audio>
+      <audio id="sfx-ring21" class="clip" data-start="35.483" data-duration="0.37" data-track-index="47" src="assets/sfx/click-soft.mp3" data-volume="0.3"></audio>
+      <audio id="sfx-ring22" class="clip" data-start="37.917" data-duration="0.37" data-track-index="48" src="assets/sfx/click-soft.mp3" data-volume="0.3"></audio>
+      <audio id="sfx-ring23" class="clip" data-start="39.25" data-duration="0.37" data-track-index="49" src="assets/sfx/click-soft.mp3" data-volume="0.3"></audio>
+      <audio id="sfx-ring24" class="clip" data-start="41.933" data-duration="0.37" data-track-index="50" src="assets/sfx/click-soft.mp3" data-volume="0.3"></audio>
+      <audio id="sfx-ring25" class="clip" data-start="44.1" data-duration="0.37" data-track-index="51" src="assets/sfx/click-soft.mp3" data-volume="0.3"></audio>
+      <audio id="sfx-ring27" class="clip" data-start="49.55" data-duration="0.37" data-track-index="52" src="assets/sfx/click-soft.mp3" data-volume="0.3"></audio>
+      <audio id="sfx-ring28" class="clip" data-start="52.967" data-duration="0.37" data-track-index="53" src="assets/sfx/click-soft.mp3" data-volume="0.3"></audio>
+      <audio id="sfx-ring30" class="clip" data-start="64.733" data-duration="0.37" data-track-index="54" src="assets/sfx/click-soft.mp3" data-volume="0.3"></audio>
+      <audio id="sfx-ring32" class="clip" data-start="70.817" data-duration="0.37" data-track-index="55" src="assets/sfx/click-soft.mp3" data-volume="0.3"></audio>
+      <audio id="sfx-ring34" class="clip" data-start="75.217" data-duration="0.37" data-track-index="56" src="assets/sfx/click-soft.mp3" data-volume="0.3"></audio>
+      <audio id="sfx-ring35" class="clip" data-start="78.05" data-duration="0.37" data-track-index="57" src="assets/sfx/click-soft.mp3" data-volume="0.3"></audio>
+      <audio id="sfx-ring36" class="clip" data-start="78.8" data-duration="0.37" data-track-index="58" src="assets/sfx/click-soft.mp3" data-volume="0.3"></audio>
+      <audio id="sfx-ring38" class="clip" data-start="82.517" data-duration="0.37" data-track-index="59" src="assets/sfx/click-soft.mp3" data-volume="0.3"></audio>
+      <audio id="sfx-ring40" class="clip" data-start="87.177" data-duration="0.37" data-track-index="60" src="assets/sfx/click-soft.mp3" data-volume="0.3"></audio>
+      <audio id="sfx-ring42" class="clip" data-start="90.133" data-duration="0.37" data-track-index="61" src="assets/sfx/click-soft.mp3" data-volume="0.3"></audio>
+      <audio id="sfx-ring43" class="clip" data-start="92.417" data-duration="0.37" data-track-index="62" src="assets/sfx/click-soft.mp3" data-volume="0.3"></audio>
+      <audio id="sfx-ring44" class="clip" data-start="93.917" data-duration="0.37" data-track-index="63" src="assets/sfx/click-soft.mp3" data-volume="0.3"></audio>
+      <audio id="sfx-ring46" class="clip" data-start="96.0" data-duration="0.37" data-track-index="64" src="assets/sfx/click-soft.mp3" data-volume="0.3"></audio>
+      <audio id="sfx-end" class="clip" data-start="97.093" data-duration="1.5" data-track-index="65" src="assets/sfx/sparkle.mp3" data-volume="0.12"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+      tl.set("#zoom", {x:-181.3, y:-627.7, scale:1.6}, 0);
+      tl.to("#zoom", {x:0, y:-775.4, scale:1.6, duration:0.15, ease:"power2.inOut"}, 1.567);
+      tl.to("#zoom", {x:-191.6, y:-960.0, scale:1.5, duration:0.15, ease:"power2.inOut"}, 2.233);
+      tl.to("#zoom", {x:0, y:0, scale:1.0, duration:0.15, ease:"power2.inOut"}, 3.433);
+      tl.to("#zoom", {x:-173.0, y:-430.5, scale:1.55, duration:0.5, ease:"power2.inOut"}, 5.433);
+      tl.to("#zoom", {x:0, y:0, scale:1.0, duration:0.5, ease:"power2.inOut"}, 6.642);
+      tl.to("#zoom", {x:0, y:-701.5, scale:1.6, duration:0.5, ease:"power2.inOut"}, 7.85);
+      tl.to("#zoom", {x:0, y:0, scale:1.0, duration:0.5, ease:"power2.inOut"}, 9.183);
+      tl.to("#zoom", {x:0, y:0, scale:1.6, duration:0.5, ease:"power2.inOut"}, 9.85);
+      tl.to("#zoom", {x:0, y:-406.2, scale:1.6, duration:0.5, ease:"power2.inOut"}, 10.517);
+      tl.to("#zoom", {x:0, y:0, scale:1.0, duration:0.5, ease:"power2.inOut"}, 14.15);
+      tl.to("#zoom", {x:-181.3, y:-627.7, scale:1.6, duration:0.5, ease:"power2.inOut"}, 16.987);
+      tl.to("#zoom", {x:0, y:0, scale:1.0, duration:0.5, ease:"power2.inOut"}, 17.687);
+      tl.to("#zoom", {x:0, y:-775.4, scale:1.6, duration:0.5, ease:"power2.inOut"}, 18.75);
+      tl.to("#zoom", {x:0, y:0, scale:1.0, duration:0.5, ease:"power2.inOut"}, 19.773);
+      tl.to("#zoom", {x:-103.9, y:0, scale:1.5, duration:0.5, ease:"power2.inOut"}, 20.233);
+      tl.to("#zoom", {x:-270.0, y:-275.4, scale:1.5, duration:0.5, ease:"power2.inOut"}, 24.533);
+      tl.to("#zoom", {x:-225.6, y:-1152.0, scale:1.6, duration:0.5, ease:"power2.inOut"}, 25.533);
+      tl.to("#zoom", {x:-191.6, y:-960.0, scale:1.5, duration:0.5, ease:"power2.inOut"}, 27.283);
+      tl.to("#zoom", {x:-274.6, y:-7.7, scale:1.5, duration:0.5, ease:"power2.inOut"}, 29.367);
+      tl.to("#zoom", {x:-220.3, y:-177.8, scale:1.4, duration:0.5, ease:"power2.inOut"}, 30.533);
+      tl.to("#zoom", {x:-270.0, y:-275.4, scale:1.5, duration:0.5, ease:"power2.inOut"}, 35.133);
+      tl.to("#zoom", {x:-324.0, y:-1152.0, scale:1.6, duration:0.5, ease:"power2.inOut"}, 37.567);
+      tl.to("#zoom", {x:-274.6, y:-35.4, scale:1.5, duration:0.5, ease:"power2.inOut"}, 38.9);
+      tl.to("#zoom", {x:-274.6, y:-960.0, scale:1.5, duration:0.5, ease:"power2.inOut"}, 41.583);
+      tl.to("#zoom", {x:-220.3, y:-212.3, scale:1.4, duration:0.5, ease:"power2.inOut"}, 43.75);
+      tl.to("#zoom", {x:0, y:0, scale:1.0, duration:0.5, ease:"power2.inOut"}, 46.56);
+      tl.to("#zoom", {x:-191.6, y:-960.0, scale:1.5, duration:0.5, ease:"power2.inOut"}, 49.2);
+      tl.to("#zoom", {x:-220.3, y:-177.8, scale:1.4, duration:0.5, ease:"power2.inOut"}, 52.617);
+      tl.to("#zoom", {x:0, y:0, scale:1.0, duration:0.5, ease:"power2.inOut"}, 63.64);
+      tl.to("#zoom", {x:0, y:-821.5, scale:1.55, duration:0.5, ease:"power2.inOut"}, 64.383);
+      tl.to("#zoom", {x:0, y:0, scale:1.0, duration:0.5, ease:"power2.inOut"}, 69.467);
+      tl.to("#zoom", {x:-274.6, y:-584.6, scale:1.5, duration:0.5, ease:"power2.inOut"}, 70.467);
+      tl.to("#zoom", {x:0, y:0, scale:1.0, duration:0.5, ease:"power2.inOut"}, 71.391);
+      tl.to("#zoom", {x:-274.6, y:-35.4, scale:1.5, duration:0.5, ease:"power2.inOut"}, 74.867);
+      tl.to("#zoom", {x:-220.3, y:-449.2, scale:1.4, duration:0.5, ease:"power2.inOut"}, 77.7);
+      tl.to("#zoom", {x:0, y:-755.4, scale:1.5, duration:0.5, ease:"power2.inOut"}, 78.45);
+      tl.to("#zoom", {x:-274.6, y:-960.0, scale:1.5, duration:0.5, ease:"power2.inOut"}, 81.523);
+      tl.to("#zoom", {x:-220.3, y:-212.3, scale:1.4, duration:0.5, ease:"power2.inOut"}, 82.167);
+      tl.to("#zoom", {x:0, y:0, scale:1.0, duration:0.5, ease:"power2.inOut"}, 83.75);
+      tl.to("#zoom", {x:-328.9, y:-1152.0, scale:1.6, duration:0.5, ease:"power2.inOut"}, 86.827);
+      tl.to("#zoom", {x:0, y:0, scale:1.0, duration:0.5, ease:"power2.inOut"}, 88.117);
+      tl.to("#zoom", {x:-99.3, y:-960.0, scale:1.5, duration:0.5, ease:"power2.inOut"}, 89.783);
+      tl.to("#zoom", {x:-57.7, y:-561.5, scale:1.5, duration:0.5, ease:"power2.inOut"}, 92.067);
+      tl.to("#zoom", {x:-648.0, y:-657.2, scale:1.6, duration:0.5, ease:"power2.inOut"}, 93.567);
+      tl.to("#zoom", {x:0, y:0, scale:1.0, duration:0.5, ease:"power2.inOut"}, 94.358);
+      tl.to("#zoom", {x:-220.3, y:-212.3, scale:1.4, duration:0.5, ease:"power2.inOut"}, 95.65);
+      tl.to("#zoom", {x:0, y:-380.0, scale:1.3, duration:0.5, ease:"power2.inOut"}, 101.533);
+      tl.fromTo("#flash", {opacity:0}, {opacity:0.55, duration:0.06, immediateRender:false}, 0.02).to("#flash", {opacity:0, duration:0.25}, 0.08);
+      tl.fromTo("#flash", {opacity:0}, {opacity:0.5, duration:0.06, immediateRender:false}, 3.433).to("#flash", {opacity:0, duration:0.3}, 3.493);
+      tl.fromTo("#ring0", {opacity:0, scale:1.6}, {opacity:1, scale:1, duration:0.3, ease:"back.out(2)"}, 0.1);
+      tl.fromTo("#ring0", {boxShadow:"0 0 0 0 rgba(215,180,106,.55)"}, {boxShadow:"0 0 0 26px rgba(215,180,106,0)", duration:1.1, repeat:0, ease:"sine.out"}, 0.7);
+      tl.fromTo("#ring0t", {opacity:0, y:10}, {opacity:1, y:0, duration:0.3, ease:"power3.out"}, 0.15);
+      tl.fromTo("#ring1", {opacity:0, scale:1.6}, {opacity:1, scale:1, duration:0.3, ease:"back.out(2)"}, 1.667);
+      tl.fromTo("#ring1", {boxShadow:"0 0 0 0 rgba(215,180,106,.55)"}, {boxShadow:"0 0 0 26px rgba(215,180,106,0)", duration:1.1, repeat:0, ease:"sine.out"}, 2.267);
+      tl.fromTo("#ring1t", {opacity:0, y:10}, {opacity:1, y:0, duration:0.3, ease:"power3.out"}, 1.717);
+      tl.fromTo("#ring2", {opacity:0, scale:1.6}, {opacity:1, scale:1, duration:0.3, ease:"back.out(2)"}, 2.333);
+      tl.fromTo("#ring2", {boxShadow:"0 0 0 0 rgba(215,180,106,.55)"}, {boxShadow:"0 0 0 26px rgba(215,180,106,0)", duration:1.1, repeat:0, ease:"sine.out"}, 2.933);
+      tl.fromTo("#ring2t", {opacity:0, y:10}, {opacity:1, y:0, duration:0.3, ease:"power3.out"}, 2.383);
+      tl.fromTo("#ring4", {opacity:0, scale:1.6}, {opacity:1, scale:1, duration:0.3, ease:"back.out(2)"}, 5.783);
+      tl.fromTo("#ring4", {boxShadow:"0 0 0 0 rgba(215,180,106,.55)"}, {boxShadow:"0 0 0 26px rgba(215,180,106,0)", duration:1.1, repeat:0, ease:"sine.out"}, 6.133);
+      tl.fromTo("#ring4t", {opacity:0, y:10}, {opacity:1, y:0, duration:0.3, ease:"power3.out"}, 5.833);
+      tl.fromTo("#ring6", {opacity:0, scale:1.6}, {opacity:1, scale:1, duration:0.3, ease:"back.out(2)"}, 8.2);
+      tl.fromTo("#ring6", {boxShadow:"0 0 0 0 rgba(215,180,106,.55)"}, {boxShadow:"0 0 0 26px rgba(215,180,106,0)", duration:1.1, repeat:0, ease:"sine.out"}, 8.55);
+      tl.fromTo("#ring6t", {opacity:0, y:10}, {opacity:1, y:0, duration:0.3, ease:"power3.out"}, 8.25);
+      tl.fromTo("#ring8", {opacity:0, scale:1.6}, {opacity:1, scale:1, duration:0.3, ease:"back.out(2)"}, 10.2);
+      tl.fromTo("#ring8", {boxShadow:"0 0 0 0 rgba(215,180,106,.55)"}, {boxShadow:"0 0 0 26px rgba(215,180,106,0)", duration:1.1, repeat:0, ease:"sine.out"}, 10.55);
+      tl.fromTo("#ring8t", {opacity:0, y:10}, {opacity:1, y:0, duration:0.3, ease:"power3.out"}, 10.25);
+      tl.fromTo("#ring9", {opacity:0, scale:1.6}, {opacity:1, scale:1, duration:0.3, ease:"back.out(2)"}, 10.867);
+      tl.fromTo("#ring9", {boxShadow:"0 0 0 0 rgba(215,180,106,.55)"}, {boxShadow:"0 0 0 26px rgba(215,180,106,0)", duration:1.1, repeat:2, ease:"sine.out"}, 11.217);
+      tl.fromTo("#ring9t", {opacity:0, y:10}, {opacity:1, y:0, duration:0.3, ease:"power3.out"}, 10.917);
+      tl.fromTo("#ring11", {opacity:0, scale:1.6}, {opacity:1, scale:1, duration:0.3, ease:"back.out(2)"}, 17.337);
+      tl.fromTo("#ring11", {boxShadow:"0 0 0 0 rgba(215,180,106,.55)"}, {boxShadow:"0 0 0 26px rgba(215,180,106,0)", duration:1.1, repeat:0, ease:"sine.out"}, 17.687);
+      tl.fromTo("#ring11t", {opacity:0, y:10}, {opacity:1, y:0, duration:0.3, ease:"power3.out"}, 17.387);
+      tl.fromTo("#ring13", {opacity:0, scale:1.6}, {opacity:1, scale:1, duration:0.3, ease:"back.out(2)"}, 19.1);
+      tl.fromTo("#ring13", {boxShadow:"0 0 0 0 rgba(215,180,106,.55)"}, {boxShadow:"0 0 0 26px rgba(215,180,106,0)", duration:1.1, repeat:0, ease:"sine.out"}, 19.45);
+      tl.fromTo("#ring13t", {opacity:0, y:10}, {opacity:1, y:0, duration:0.3, ease:"power3.out"}, 19.15);
+      tl.fromTo("#ring15", {opacity:0, scale:1.6}, {opacity:1, scale:1, duration:0.3, ease:"back.out(2)"}, 20.583);
+      tl.fromTo("#ring15", {boxShadow:"0 0 0 0 rgba(215,180,106,.55)"}, {boxShadow:"0 0 0 26px rgba(215,180,106,0)", duration:1.1, repeat:3, ease:"sine.out"}, 20.933);
+      tl.fromTo("#ring15t", {opacity:0, y:10}, {opacity:1, y:0, duration:0.3, ease:"power3.out"}, 20.633);
+      tl.fromTo("#ring16", {opacity:0, scale:1.6}, {opacity:1, scale:1, duration:0.3, ease:"back.out(2)"}, 24.883);
+      tl.fromTo("#ring16", {boxShadow:"0 0 0 0 rgba(215,180,106,.55)"}, {boxShadow:"0 0 0 26px rgba(215,180,106,0)", duration:1.1, repeat:0, ease:"sine.out"}, 25.233);
+      tl.fromTo("#ring16t", {opacity:0, y:10}, {opacity:1, y:0, duration:0.3, ease:"power3.out"}, 24.933);
+      tl.fromTo("#ring17", {opacity:0, scale:1.6}, {opacity:1, scale:1, duration:0.3, ease:"back.out(2)"}, 25.883);
+      tl.fromTo("#ring17", {boxShadow:"0 0 0 0 rgba(215,180,106,.55)"}, {boxShadow:"0 0 0 26px rgba(215,180,106,0)", duration:1.1, repeat:0, ease:"sine.out"}, 26.233);
+      tl.fromTo("#ring17t", {opacity:0, y:10}, {opacity:1, y:0, duration:0.3, ease:"power3.out"}, 25.933);
+      tl.fromTo("#ring18", {opacity:0, scale:1.6}, {opacity:1, scale:1, duration:0.3, ease:"back.out(2)"}, 27.633);
+      tl.fromTo("#ring18", {boxShadow:"0 0 0 0 rgba(215,180,106,.55)"}, {boxShadow:"0 0 0 26px rgba(215,180,106,0)", duration:1.1, repeat:1, ease:"sine.out"}, 27.983);
+      tl.fromTo("#ring18t", {opacity:0, y:10}, {opacity:1, y:0, duration:0.3, ease:"power3.out"}, 27.683);
+      tl.fromTo("#ring19", {opacity:0, scale:1.6}, {opacity:1, scale:1, duration:0.3, ease:"back.out(2)"}, 29.717);
+      tl.fromTo("#ring19", {boxShadow:"0 0 0 0 rgba(215,180,106,.55)"}, {boxShadow:"0 0 0 26px rgba(215,180,106,0)", duration:1.1, repeat:0, ease:"sine.out"}, 30.067);
+      tl.fromTo("#ring19t", {opacity:0, y:10}, {opacity:1, y:0, duration:0.3, ease:"power3.out"}, 29.767);
+      tl.fromTo("#ring20", {opacity:0, scale:1.6}, {opacity:1, scale:1, duration:0.3, ease:"back.out(2)"}, 30.883);
+      tl.fromTo("#ring20", {boxShadow:"0 0 0 0 rgba(215,180,106,.55)"}, {boxShadow:"0 0 0 26px rgba(215,180,106,0)", duration:1.1, repeat:3, ease:"sine.out"}, 31.233);
+      tl.fromTo("#ring20t", {opacity:0, y:10}, {opacity:1, y:0, duration:0.3, ease:"power3.out"}, 30.933);
+      tl.fromTo("#ring21", {opacity:0, scale:1.6}, {opacity:1, scale:1, duration:0.3, ease:"back.out(2)"}, 35.483);
+      tl.fromTo("#ring21", {boxShadow:"0 0 0 0 rgba(215,180,106,.55)"}, {boxShadow:"0 0 0 26px rgba(215,180,106,0)", duration:1.1, repeat:1, ease:"sine.out"}, 35.833);
+      tl.fromTo("#ring21t", {opacity:0, y:10}, {opacity:1, y:0, duration:0.3, ease:"power3.out"}, 35.533);
+      tl.fromTo("#ring22", {opacity:0, scale:1.6}, {opacity:1, scale:1, duration:0.3, ease:"back.out(2)"}, 37.917);
+      tl.fromTo("#ring22", {boxShadow:"0 0 0 0 rgba(215,180,106,.55)"}, {boxShadow:"0 0 0 26px rgba(215,180,106,0)", duration:1.1, repeat:0, ease:"sine.out"}, 38.267);
+      tl.fromTo("#ring22t", {opacity:0, y:10}, {opacity:1, y:0, duration:0.3, ease:"power3.out"}, 37.967);
+      tl.fromTo("#ring23", {opacity:0, scale:1.6}, {opacity:1, scale:1, duration:0.3, ease:"back.out(2)"}, 39.25);
+      tl.fromTo("#ring23", {boxShadow:"0 0 0 0 rgba(215,180,106,.55)"}, {boxShadow:"0 0 0 26px rgba(215,180,106,0)", duration:1.1, repeat:1, ease:"sine.out"}, 39.6);
+      tl.fromTo("#ring23t", {opacity:0, y:10}, {opacity:1, y:0, duration:0.3, ease:"power3.out"}, 39.3);
+      tl.fromTo("#ring24", {opacity:0, scale:1.6}, {opacity:1, scale:1, duration:0.3, ease:"back.out(2)"}, 41.933);
+      tl.fromTo("#ring24", {boxShadow:"0 0 0 0 rgba(215,180,106,.55)"}, {boxShadow:"0 0 0 26px rgba(215,180,106,0)", duration:1.1, repeat:1, ease:"sine.out"}, 42.283);
+      tl.fromTo("#ring24t", {opacity:0, y:10}, {opacity:1, y:0, duration:0.3, ease:"power3.out"}, 41.983);
+      tl.fromTo("#ring25", {opacity:0, scale:1.6}, {opacity:1, scale:1, duration:0.3, ease:"back.out(2)"}, 44.1);
+      tl.fromTo("#ring25", {boxShadow:"0 0 0 0 rgba(215,180,106,.55)"}, {boxShadow:"0 0 0 26px rgba(215,180,106,0)", duration:1.1, repeat:1, ease:"sine.out"}, 44.45);
+      tl.fromTo("#ring25t", {opacity:0, y:10}, {opacity:1, y:0, duration:0.3, ease:"power3.out"}, 44.15);
+      tl.fromTo("#ring27", {opacity:0, scale:1.6}, {opacity:1, scale:1, duration:0.3, ease:"back.out(2)"}, 49.55);
+      tl.fromTo("#ring27", {boxShadow:"0 0 0 0 rgba(215,180,106,.55)"}, {boxShadow:"0 0 0 26px rgba(215,180,106,0)", duration:1.1, repeat:2, ease:"sine.out"}, 49.9);
+      tl.fromTo("#ring27t", {opacity:0, y:10}, {opacity:1, y:0, duration:0.3, ease:"power3.out"}, 49.6);
+      tl.fromTo("#ring28", {opacity:0, scale:1.6}, {opacity:1, scale:1, duration:0.3, ease:"back.out(2)"}, 52.967);
+      tl.fromTo("#ring28", {boxShadow:"0 0 0 0 rgba(215,180,106,.55)"}, {boxShadow:"0 0 0 26px rgba(215,180,106,0)", duration:1.1, repeat:9, ease:"sine.out"}, 53.317);
+      tl.fromTo("#ring28t", {opacity:0, y:10}, {opacity:1, y:0, duration:0.3, ease:"power3.out"}, 53.017);
+      tl.fromTo("#ring30", {opacity:0, scale:1.6}, {opacity:1, scale:1, duration:0.3, ease:"back.out(2)"}, 64.733);
+      tl.fromTo("#ring30", {boxShadow:"0 0 0 0 rgba(215,180,106,.55)"}, {boxShadow:"0 0 0 26px rgba(215,180,106,0)", duration:1.1, repeat:3, ease:"sine.out"}, 65.083);
+      tl.fromTo("#ring30t", {opacity:0, y:10}, {opacity:1, y:0, duration:0.3, ease:"power3.out"}, 64.783);
+      tl.fromTo("#ring32", {opacity:0, scale:1.6}, {opacity:1, scale:1, duration:0.3, ease:"back.out(2)"}, 70.817);
+      tl.fromTo("#ring32", {boxShadow:"0 0 0 0 rgba(215,180,106,.55)"}, {boxShadow:"0 0 0 26px rgba(215,180,106,0)", duration:1.1, repeat:0, ease:"sine.out"}, 71.167);
+      tl.fromTo("#ring32t", {opacity:0, y:10}, {opacity:1, y:0, duration:0.3, ease:"power3.out"}, 70.867);
+      tl.fromTo("#ring34", {opacity:0, scale:1.6}, {opacity:1, scale:1, duration:0.3, ease:"back.out(2)"}, 75.217);
+      tl.fromTo("#ring34", {boxShadow:"0 0 0 0 rgba(215,180,106,.55)"}, {boxShadow:"0 0 0 26px rgba(215,180,106,0)", duration:1.1, repeat:1, ease:"sine.out"}, 75.567);
+      tl.fromTo("#ring34t", {opacity:0, y:10}, {opacity:1, y:0, duration:0.3, ease:"power3.out"}, 75.267);
+      tl.fromTo("#ring35", {opacity:0, scale:1.6}, {opacity:1, scale:1, duration:0.3, ease:"back.out(2)"}, 78.05);
+      tl.fromTo("#ring35", {boxShadow:"0 0 0 0 rgba(215,180,106,.55)"}, {boxShadow:"0 0 0 26px rgba(215,180,106,0)", duration:1.1, repeat:0, ease:"sine.out"}, 78.4);
+      tl.fromTo("#ring35t", {opacity:0, y:10}, {opacity:1, y:0, duration:0.3, ease:"power3.out"}, 78.1);
+      tl.fromTo("#ring36", {opacity:0, scale:1.6}, {opacity:1, scale:1, duration:0.3, ease:"back.out(2)"}, 78.8);
+      tl.fromTo("#ring36", {boxShadow:"0 0 0 0 rgba(215,180,106,.55)"}, {boxShadow:"0 0 0 26px rgba(215,180,106,0)", duration:1.1, repeat:2, ease:"sine.out"}, 79.15);
+      tl.fromTo("#ring36t", {opacity:0, y:10}, {opacity:1, y:0, duration:0.3, ease:"power3.out"}, 78.85);
+      tl.fromTo("#ring38", {opacity:0, scale:1.6}, {opacity:1, scale:1, duration:0.3, ease:"back.out(2)"}, 82.517);
+      tl.fromTo("#ring38", {boxShadow:"0 0 0 0 rgba(215,180,106,.55)"}, {boxShadow:"0 0 0 26px rgba(215,180,106,0)", duration:1.1, repeat:0, ease:"sine.out"}, 82.867);
+      tl.fromTo("#ring38t", {opacity:0, y:10}, {opacity:1, y:0, duration:0.3, ease:"power3.out"}, 82.567);
+      tl.fromTo("#ring40", {opacity:0, scale:1.6}, {opacity:1, scale:1, duration:0.3, ease:"back.out(2)"}, 87.177);
+      tl.fromTo("#ring40", {boxShadow:"0 0 0 0 rgba(215,180,106,.55)"}, {boxShadow:"0 0 0 26px rgba(215,180,106,0)", duration:1.1, repeat:0, ease:"sine.out"}, 87.527);
+      tl.fromTo("#ring40t", {opacity:0, y:10}, {opacity:1, y:0, duration:0.3, ease:"power3.out"}, 87.227);
+      tl.fromTo("#ring42", {opacity:0, scale:1.6}, {opacity:1, scale:1, duration:0.3, ease:"back.out(2)"}, 90.133);
+      tl.fromTo("#ring42", {boxShadow:"0 0 0 0 rgba(215,180,106,.55)"}, {boxShadow:"0 0 0 26px rgba(215,180,106,0)", duration:1.1, repeat:1, ease:"sine.out"}, 90.483);
+      tl.fromTo("#ring42t", {opacity:0, y:10}, {opacity:1, y:0, duration:0.3, ease:"power3.out"}, 90.183);
+      tl.fromTo("#ring43", {opacity:0, scale:1.6}, {opacity:1, scale:1, duration:0.3, ease:"back.out(2)"}, 92.417);
+      tl.fromTo("#ring43", {boxShadow:"0 0 0 0 rgba(215,180,106,.55)"}, {boxShadow:"0 0 0 26px rgba(215,180,106,0)", duration:1.1, repeat:0, ease:"sine.out"}, 92.767);
+      tl.fromTo("#ring43t", {opacity:0, y:10}, {opacity:1, y:0, duration:0.3, ease:"power3.out"}, 92.467);
+      tl.fromTo("#ring44", {opacity:0, scale:1.6}, {opacity:1, scale:1, duration:0.3, ease:"back.out(2)"}, 93.917);
+      tl.fromTo("#ring44", {boxShadow:"0 0 0 0 rgba(215,180,106,.55)"}, {boxShadow:"0 0 0 26px rgba(215,180,106,0)", duration:1.1, repeat:0, ease:"sine.out"}, 94.267);
+      tl.fromTo("#ring44t", {opacity:0, y:10}, {opacity:1, y:0, duration:0.3, ease:"power3.out"}, 93.967);
+      tl.fromTo("#ring46", {opacity:0, scale:1.6}, {opacity:1, scale:1, duration:0.3, ease:"back.out(2)"}, 96.0);
+      tl.fromTo("#ring46", {boxShadow:"0 0 0 0 rgba(215,180,106,.55)"}, {boxShadow:"0 0 0 26px rgba(215,180,106,0)", duration:1.1, repeat:4, ease:"sine.out"}, 96.35);
+      tl.fromTo("#ring46t", {opacity:0, y:10}, {opacity:1, y:0, duration:0.3, ease:"power3.out"}, 96.05);
+      tl.fromTo("#chip0", {opacity:0, y:-14}, {opacity:1, y:0, duration:0.35, ease:"power3.out"}, 0.0);
+      tl.fromTo("#chip1", {opacity:0, y:-14}, {opacity:1, y:0, duration:0.35, ease:"power3.out"}, 3.433);
+      tl.fromTo("#chip2", {opacity:0, y:-14}, {opacity:1, y:0, duration:0.35, ease:"power3.out"}, 14.15);
+      tl.fromTo("#chip3", {opacity:0, y:-14}, {opacity:1, y:0, duration:0.35, ease:"power3.out"}, 24.367);
+      tl.fromTo("#chip4", {opacity:0, y:-14}, {opacity:1, y:0, duration:0.35, ease:"power3.out"}, 31.064);
+      tl.fromTo("#chip5", {opacity:0, y:-14}, {opacity:1, y:0, duration:0.35, ease:"power3.out"}, 48.587);
+      tl.fromTo("#chip6", {opacity:0, y:-14}, {opacity:1, y:0, duration:0.35, ease:"power3.out"}, 74.343);
+      tl.fromTo("#chip7", {opacity:0, y:-14}, {opacity:1, y:0, duration:0.35, ease:"power3.out"}, 90.777);
+      tl.fromTo("#card0", {opacity:0, y:30, scale:0.97}, {opacity:1, y:0, scale:1, duration:0.4, ease:"power3.out"}, 0.05);
+      tl.fromTo("#card0 i", {opacity:0, x:-10}, {opacity:1, x:0, duration:0.4, ease:"power2.out"}, 0.3);
+      tl.to("#card0", {opacity:0, y:-10, duration:0.25, ease:"power2.in"}, 2.733);
+      tl.fromTo("#card1", {opacity:0, y:30, scale:0.97}, {opacity:1, y:0, scale:1, duration:0.4, ease:"power3.out"}, 11.617);
+      tl.fromTo("#card1 i", {opacity:0, x:-10}, {opacity:1, x:0, duration:0.4, ease:"power2.out"}, 11.867);
+      tl.to("#card1", {opacity:0, y:-10, duration:0.25, ease:"power2.in"}, 13.783);
+      tl.fromTo("#card2", {opacity:0, y:30, scale:0.97}, {opacity:1, y:0, scale:1, duration:0.4, ease:"power3.out"}, 43.75);
+      tl.fromTo("#card2 i", {opacity:0, x:-10}, {opacity:1, x:0, duration:0.4, ease:"power2.out"}, 44.0);
+      tl.to("#card2", {opacity:0, y:-10, duration:0.25, ease:"power2.in"}, 46.25);
+      tl.fromTo("#card3", {opacity:0, y:30, scale:0.97}, {opacity:1, y:0, scale:1, duration:0.4, ease:"power3.out"}, 97.093);
+      tl.fromTo("#card3 i", {opacity:0, x:-10}, {opacity:1, x:0, duration:0.4, ease:"power2.out"}, 97.343);
+      tl.fromTo("#ex0", {opacity:0, y:12}, {opacity:1, y:0, duration:0.3, ease:"power3.out"}, 35.133);
+      tl.to("#ex0", {opacity:0, duration:0.2}, 39.147);
+      tl.fromTo("#ex1", {opacity:0, y:12}, {opacity:1, y:0, duration:0.3, ease:"power3.out"}, 41.583);
+      tl.to("#ex1", {opacity:0, duration:0.2}, 46.3);
+      tl.fromTo("#ex2", {opacity:0, y:12}, {opacity:1, y:0, duration:0.3, ease:"power3.out"}, 53.887);
+      tl.to("#ex2", {opacity:0, duration:0.2}, 63.76);
+      tl.fromTo("#ex3", {opacity:0, y:12}, {opacity:1, y:0, duration:0.3, ease:"power3.out"}, 95.65);
+      tl.to("#ex3", {opacity:0, duration:0.2}, 101.25);
+      tl.fromTo("#ff7", {opacity:0}, {opacity:1, duration:0.2}, 16.1667);
+      tl.fromTo("#ff24", {opacity:0}, {opacity:1, duration:0.2}, 46.5333);
+      tl.fromTo("#ff26", {opacity:0}, {opacity:1, duration:0.2}, 53.5667);
+      tl.fromTo("#ff28", {opacity:0}, {opacity:1, duration:0.2}, 58.5);
+      tl.fromTo("#ff30", {opacity:0}, {opacity:1, duration:0.2}, 69.4667);
+      tl.fromTo("#ff32", {opacity:0}, {opacity:1, duration:0.2}, 71.3667);
+      tl.fromTo("#ff38", {opacity:0}, {opacity:1, duration:0.2}, 86.1);
+      tl.fromTo("#cap0", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 0.0);
+      tl.fromTo("#cap1", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 1.567);
+      tl.fromTo("#cap2", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 2.233);
+      tl.fromTo("#cap3", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 3.433);
+      tl.fromTo("#cap4", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 4.45);
+      tl.fromTo("#cap5", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 5.817);
+      tl.fromTo("#cap6", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 6.35);
+      tl.fromTo("#cap7", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 7.7);
+      tl.fromTo("#cap8", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 9.733);
+      tl.fromTo("#cap9", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 11.5);
+      tl.fromTo("#cap10", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 12.6);
+      tl.fromTo("#cap11", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 14.167);
+      tl.fromTo("#cap12", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 14.783);
+      tl.fromTo("#cap13", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 15.667);
+      tl.fromTo("#cap14", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 17.867);
+      tl.fromTo("#cap15", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 19.833);
+      tl.fromTo("#cap16", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 20.95);
+      tl.fromTo("#cap17", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 21.833);
+      tl.fromTo("#cap18", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 22.933);
+      tl.fromTo("#cap19", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 24.367);
+      tl.fromTo("#cap20", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 25.417);
+      tl.fromTo("#cap21", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 26.8);
+      tl.fromTo("#cap22", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 28.35);
+      tl.fromTo("#cap23", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 29.833);
+      tl.fromTo("#cap24", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 31.067);
+      tl.fromTo("#cap25", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 33.367);
+      tl.fromTo("#cap26", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 34.45);
+      tl.fromTo("#cap27", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 35.717);
+      tl.fromTo("#cap28", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 36.967);
+      tl.fromTo("#cap29", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 39.6);
+      tl.fromTo("#cap30", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 40.25);
+      tl.fromTo("#cap31", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 41.983);
+      tl.fromTo("#cap32", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 43.25);
+      tl.fromTo("#cap33", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 44.683);
+      tl.fromTo("#cap34", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 45.183);
+      tl.fromTo("#cap35", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 48.6);
+      tl.fromTo("#cap36", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 49.3);
+      tl.fromTo("#cap37", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 49.933);
+      tl.fromTo("#cap38", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 51.883);
+      tl.fromTo("#cap39", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 54.7);
+      tl.fromTo("#cap40", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 64.067);
+      tl.fromTo("#cap41", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 65.033);
+      tl.fromTo("#cap42", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 66.85);
+      tl.fromTo("#cap43", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 68.067);
+      tl.fromTo("#cap44", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 70.467);
+      tl.fromTo("#cap45", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 74.333);
+      tl.fromTo("#cap46", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 75.083);
+      tl.fromTo("#cap47", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 75.983);
+      tl.fromTo("#cap48", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 76.133);
+      tl.fromTo("#cap49", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 77.75);
+      tl.fromTo("#cap50", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 78.317);
+      tl.fromTo("#cap51", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 79.2);
+      tl.fromTo("#cap52", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 80.383);
+      tl.fromTo("#cap53", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 81.7);
+      tl.fromTo("#cap54", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 83.917);
+      tl.fromTo("#cap55", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 84.45);
+      tl.fromTo("#cap56", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 85.15);
+      tl.fromTo("#cap57", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 87.0);
+      tl.fromTo("#cap58", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 88.217);
+      tl.fromTo("#cap59", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 89.033);
+      tl.fromTo("#cap60", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 90.767);
+      tl.fromTo("#cap61", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 91.933);
+      tl.fromTo("#cap62", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 92.733);
+      tl.fromTo("#cap63", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 93.817);
+      tl.fromTo("#cap64", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 95.117);
+      tl.fromTo("#cap65", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 97.1);
+      tl.fromTo("#cap66", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 98.433);
+      tl.fromTo("#cap67", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 99.383);
+      tl.fromTo("#cap68", {opacity:0, y:6}, {opacity:1, y:0, duration:0.12, ease:"power1.out"}, 100.8);
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>
