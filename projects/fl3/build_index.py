@@ -47,9 +47,9 @@ CHIPS = [(0.0, "Verify Business · SSM individu"), (M(0.0), "01 · Sedia screens
 CARDS = [(0.05, HE - 0.05, "TUTORIAL", 'Personal → <i>Business</i> account?', "md"),
          (M(58.98), M(66.66), "TIP", 'Alamat <i>sama</i> macam SSM', ""),
          (M(95.6), M(99.7), "COMPANY WEBSITE", 'Isi <i>email</i> kau', ""),
-         (M(171.0), M(177.5), "PENTING", 'Buang kod <i>(dalam kurungan)</i>', "md"),
+         (M(171.0), M(177.5), "PENTING", 'Buang kod <i>(dalam kurungan)</i>', "md hi"),
          (M(190.18), M(193.68), "TUNGGU", 'Approve <i>5–10 minit</i>', ""),
-         (M(221.96), END, "SELESAI", 'Akaun <i>Verified</i> ✓', "")]
+         (M(221.96), END, "SELESAI", 'Akaun <i>Verified</i> ✓', "hi")]
 EX = [(117.7, 124.0, "Pilih: Not applicable"), (171.0, 178.0, "Contoh: 12 digit (kod) → 12 digit sahaja")]
 EX = [(M(a), M(b), t) for a, b, t in EX]
 
@@ -200,13 +200,14 @@ out = f'''<!doctype html>
       .card .ttl {{ color:#fff; font-family:"Playfair Display", serif; font-weight:700; font-size:74px; line-height:1.05; }}
       .card.md .ttl {{ font-size:62px; }}
       .card.sm {{ top:1150px; }}
+      .card.hi {{ top:340px; }}
       .card.sm .ttl {{ font-family:"Inter", sans-serif; font-weight:700; font-size:40px; }}
       .card .ttl i {{ display:inline-block; color:var(--gold); font-style:italic; font-weight:600; }}
       .card.sm .ttl i {{ font-style:normal; font-weight:800; }}
       .ex {{ position:absolute; left:50%; top:1390px; transform:translateX(-50%); z-index:13; white-space:nowrap; padding:12px 22px;
         border-radius:14px; background:var(--glass); border:1px solid rgba(215,180,106,.6); color:#fff; font-weight:700; font-size:30px; }}
       .cap {{ position:absolute; left:0; right:0; z-index:15; text-align:center; white-space:nowrap; }}
-      .cap span {{ display:inline-block; padding:10px 24px 12px; border-radius:14px; background:rgba(10,10,12,.66);
+      .cap span {{ display:inline-block; padding:10px 24px 12px; border-radius:14px; background:rgba(10,10,12,.8);
         color:#fff; font-weight:800; font-size:46px; letter-spacing:.2px; }}
     </style>
   </head>
