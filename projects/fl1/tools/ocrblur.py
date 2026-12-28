@@ -4,7 +4,7 @@ import cv2, re, sys, subprocess, numpy as np, pytesseract
 IN, OUT = sys.argv[1], sys.argv[2]
 PAT = re.compile(r'cik|legacy|gmail|@|\.com$|signed|mlnhassan|muhaimin.*@', re.I)
 RANGES = [(78.0, 116.5), (183.0, 193.0)]
-FIXED = [(0.0, 8.9, (0, 88, 288, 486)), (8.9, 11.2, (0, 88, 46, 486)), (183.0, 192.6, (0, 518, 288, 44))]          # own-video thumbnail grid (faces) on the profile page
+FIXED = [(0.0, 9.45, (0, 88, 288, 486)), (9.45, 11.2, (0, 88, 14, 486)), (183.0, 192.6, (0, 518, 288, 44))]          # own-video thumbnail grid (faces) on the profile page
 cap = cv2.VideoCapture(IN); fps = cap.get(5); W, H = int(cap.get(3)), int(cap.get(4)); N = int(cap.get(7))
 hits = {}
 for a, b in RANGES:

@@ -1008,7 +1008,7 @@
 "segend": true
 },
 {
-"text": "bagian",
+"text": "bahagian",
 "raw": "Bagian",
 "start": 55.733,
 "end": 55.967,
@@ -1793,8 +1793,8 @@
 {
 "text": "pastikan",
 "raw": "pastikan",
-"start": 131.067,
-"end": 131.967,
+"start": 131.133,
+"end": 132.033,
 "seg": 49,
 "segstart": true,
 "segend": true
@@ -1802,8 +1802,8 @@
 {
 "text": "pilih",
 "raw": "pilih",
-"start": 131.967,
-"end": 133.0,
+"start": 132.033,
+"end": 133.067,
 "seg": 49,
 "segstart": true,
 "segend": false
@@ -1811,8 +1811,8 @@
 {
 "text": "sesi",
 "raw": "sesi",
-"start": 133.0,
-"end": 133.917,
+"start": 133.067,
+"end": 133.983,
 "seg": 49,
 "segstart": false,
 "segend": true
@@ -1820,8 +1820,8 @@
 {
 "text": "terdekat",
 "raw": "terdekat",
-"start": 133.917,
-"end": 135.65,
+"start": 133.983,
+"end": 135.717,
 "seg": 49,
 "segstart": true,
 "segend": true
@@ -1829,8 +1829,8 @@
 {
 "text": "tekan",
 "raw": "tekan",
-"start": 136.667,
-"end": 137.567,
+"start": 136.733,
+"end": 137.633,
 "seg": 51,
 "segstart": false,
 "segend": false
@@ -1838,8 +1838,8 @@
 {
 "text": "Add",
 "raw": "add",
-"start": 137.567,
-"end": 137.783,
+"start": 137.633,
+"end": 137.85,
 "seg": 51,
 "segstart": false,
 "segend": true
@@ -1847,8 +1847,8 @@
 {
 "text": "ok",
 "raw": "ok,",
-"start": 137.783,
-"end": 138.583,
+"start": 137.85,
+"end": 138.65,
 "seg": 51,
 "segstart": true,
 "segend": false
@@ -1856,8 +1856,8 @@
 {
 "text": "website",
 "raw": "website",
-"start": 138.6,
-"end": 138.967,
+"start": 138.667,
+"end": 139.033,
 "seg": 51,
 "segstart": false,
 "segend": true
@@ -1865,8 +1865,8 @@
 {
 "text": "ok",
 "raw": "ok,",
-"start": 138.967,
-"end": 139.317,
+"start": 139.033,
+"end": 139.383,
 "seg": 51,
 "segstart": true,
 "segend": false
@@ -1874,8 +1874,8 @@
 {
 "text": "sama",
 "raw": "sama",
-"start": 139.417,
-"end": 139.6,
+"start": 139.483,
+"end": 139.667,
 "seg": 51,
 "segstart": false,
 "segend": false
@@ -1883,8 +1883,8 @@
 {
 "text": "juga",
 "raw": "juga",
-"start": 139.6,
-"end": 140.117,
+"start": 139.667,
+"end": 140.183,
 "seg": 51,
 "segstart": false,
 "segend": true
@@ -1892,8 +1892,8 @@
 {
 "text": "dekat",
 "raw": "dekat",
-"start": 140.117,
-"end": 140.25,
+"start": 140.183,
+"end": 140.317,
 "seg": 51,
 "segstart": true,
 "segend": false
@@ -1901,8 +1901,8 @@
 {
 "text": "website",
 "raw": "website",
-"start": 140.25,
-"end": 140.983,
+"start": 140.317,
+"end": 141.05,
 "seg": 51,
 "segstart": false,
 "segend": false
@@ -1910,8 +1910,8 @@
 {
 "text": "URL",
 "raw": "url",
-"start": 140.983,
-"end": 141.717,
+"start": 141.05,
+"end": 141.783,
 "seg": 51,
 "segstart": false,
 "segend": false
@@ -1919,8 +1919,8 @@
 {
 "text": "ni",
 "raw": "ni",
-"start": 141.717,
-"end": 141.85,
+"start": 141.783,
+"end": 141.917,
 "seg": 51,
 "segstart": false,
 "segend": true
@@ -1928,8 +1928,8 @@
 {
 "text": "masukkan",
 "raw": "masukkan",
-"start": 142.3,
-"end": 142.933,
+"start": 142.367,
+"end": 143.0,
 "seg": 53,
 "segstart": true,
 "segend": true
@@ -1937,8 +1937,8 @@
 {
 "text": "kita",
 "raw": "kita",
-"start": 142.933,
-"end": 143.367,
+"start": 143.0,
+"end": 143.433,
 "seg": 53,
 "segstart": true,
 "segend": false
@@ -1946,8 +1946,8 @@
 {
 "text": "punya",
 "raw": "punya",
-"start": 143.367,
-"end": 143.683,
+"start": 143.433,
+"end": 143.75,
 "seg": 53,
 "segstart": false,
 "segend": false
@@ -1955,8 +1955,8 @@
 {
 "text": "link",
 "raw": "link",
-"start": 143.683,
-"end": 144.033,
+"start": 143.75,
+"end": 144.1,
 "seg": 53,
 "segstart": false,
 "segend": true
@@ -1964,8 +1964,8 @@
 {
 "text": "webinar",
 "raw": "webinar,",
-"start": 144.033,
-"end": 144.517,
+"start": 144.1,
+"end": 144.583,
 "seg": 53,
 "segstart": true,
 "segend": true
@@ -1973,8 +1973,8 @@
 {
 "text": "lepas",
 "raw": "lepas",
-"start": 145.033,
-"end": 145.483,
+"start": 145.1,
+"end": 145.55,
 "seg": 55,
 "segstart": false,
 "segend": false
@@ -1982,8 +1982,8 @@
 {
 "text": "tu",
 "raw": "tu",
-"start": 145.483,
-"end": 145.667,
+"start": 145.55,
+"end": 145.733,
 "seg": 55,
 "segstart": false,
 "segend": false
@@ -1991,8 +1991,8 @@
 {
 "text": "button",
 "raw": "button",
-"start": 145.667,
-"end": 145.867,
+"start": 145.733,
+"end": 145.933,
 "seg": 55,
 "segstart": false,
 "segend": false
@@ -2000,8 +2000,8 @@
 {
 "text": "text",
 "raw": "text",
-"start": 145.867,
-"end": 146.15,
+"start": 145.933,
+"end": 146.217,
 "seg": 55,
 "segstart": false,
 "segend": true
@@ -2009,8 +2009,8 @@
 {
 "text": "ni",
 "raw": "ni,",
-"start": 146.15,
-"end": 146.317,
+"start": 146.217,
+"end": 146.383,
 "seg": 55,
 "segstart": true,
 "segend": false
@@ -2018,8 +2018,8 @@
 {
 "text": "sekali",
 "raw": "sekali",
-"start": 146.35,
-"end": 147.017,
+"start": 146.417,
+"end": 147.083,
 "seg": 55,
 "segstart": false,
 "segend": false
@@ -2027,8 +2027,8 @@
 {
 "text": "lagi",
 "raw": "lagi",
-"start": 147.017,
-"end": 147.267,
+"start": 147.083,
+"end": 147.333,
 "seg": 55,
 "segstart": false,
 "segend": false
@@ -2036,8 +2036,8 @@
 {
 "text": "buat",
 "raw": "buat",
-"start": 147.267,
-"end": 147.5,
+"start": 147.333,
+"end": 147.567,
 "seg": 55,
 "segstart": false,
 "segend": true
@@ -2045,8 +2045,8 @@
 {
 "text": "tajuk",
 "raw": "tajuk",
-"start": 147.5,
-"end": 147.767,
+"start": 147.567,
+"end": 147.833,
 "seg": 55,
 "segstart": true,
 "segend": false
@@ -2054,8 +2054,8 @@
 {
 "text": "yang",
 "raw": "yang",
-"start": 147.767,
-"end": 147.85,
+"start": 147.833,
+"end": 147.917,
 "seg": 55,
 "segstart": false,
 "segend": false
@@ -2063,8 +2063,8 @@
 {
 "text": "sama",
 "raw": "sama,",
-"start": 147.85,
-"end": 148.033,
+"start": 147.917,
+"end": 148.1,
 "seg": 55,
 "segstart": false,
 "segend": false
@@ -2072,8 +2072,8 @@
 {
 "text": "pilih",
 "raw": "pilih",
-"start": 148.183,
-"end": 149.25,
+"start": 148.25,
+"end": 149.317,
 "seg": 55,
 "segstart": false,
 "segend": true
@@ -2081,8 +2081,8 @@
 {
 "text": "special",
 "raw": "special",
-"start": 149.25,
-"end": 150.5,
+"start": 149.317,
+"end": 150.567,
 "seg": 55,
 "segstart": true,
 "segend": true
@@ -2090,8 +2090,8 @@
 {
 "text": "sesi",
 "raw": "sesi",
-"start": 150.5,
-"end": 151.533,
+"start": 150.567,
+"end": 151.6,
 "seg": 55,
 "segstart": true,
 "segend": true
@@ -2099,8 +2099,8 @@
 {
 "text": "ok",
 "raw": "Ok,",
-"start": 157.2,
-"end": 157.383,
+"start": 157.433,
+"end": 157.617,
 "seg": 57,
 "segstart": true,
 "segend": false
@@ -2108,8 +2108,8 @@
 {
 "text": "lepas",
 "raw": "lepas",
-"start": 157.467,
-"end": 157.65,
+"start": 157.7,
+"end": 157.883,
 "seg": 57,
 "segstart": false,
 "segend": false
@@ -2117,8 +2117,8 @@
 {
 "text": "dah",
 "raw": "dah",
-"start": 157.65,
-"end": 157.817,
+"start": 157.883,
+"end": 158.05,
 "seg": 57,
 "segstart": false,
 "segend": false
@@ -2126,8 +2126,8 @@
 {
 "text": "siap",
 "raw": "siap",
-"start": 157.817,
-"end": 158.017,
+"start": 158.05,
+"end": 158.25,
 "seg": 57,
 "segstart": false,
 "segend": false
@@ -2135,8 +2135,8 @@
 {
 "text": "ni",
 "raw": "ni",
-"start": 158.017,
-"end": 158.117,
+"start": 158.25,
+"end": 158.35,
 "seg": 57,
 "segstart": false,
 "segend": true
@@ -2144,8 +2144,8 @@
 {
 "text": "kita",
 "raw": "Kita",
-"start": 158.117,
-"end": 158.717,
+"start": 158.35,
+"end": 158.95,
 "seg": 57,
 "segstart": true,
 "segend": false
@@ -2153,8 +2153,8 @@
 {
 "text": "submit",
 "raw": "submit",
-"start": 158.717,
-"end": 159.067,
+"start": 158.95,
+"end": 159.3,
 "seg": 57,
 "segstart": false,
 "segend": true
@@ -2162,8 +2162,8 @@
 {
 "text": "dah",
 "raw": "Pada",
-"start": 160.4,
-"end": 161.0,
+"start": 160.633,
+"end": 161.233,
 "seg": 59,
 "segstart": true,
 "segend": false
@@ -2171,8 +2171,8 @@
 {
 "text": "submit",
 "raw": "submit",
-"start": 161.0,
-"end": 161.3,
+"start": 161.233,
+"end": 161.533,
 "seg": 59,
 "segstart": false,
 "segend": true
@@ -2180,8 +2180,8 @@
 {
 "text": "kat",
 "raw": "Kat",
-"start": 161.3,
-"end": 161.633,
+"start": 161.533,
+"end": 161.867,
 "seg": 59,
 "segstart": true,
 "segend": false
@@ -2189,8 +2189,8 @@
 {
 "text": "mana",
 "raw": "mana",
-"start": 161.633,
-"end": 161.783,
+"start": 161.867,
+"end": 162.017,
 "seg": 59,
 "segstart": false,
 "segend": false
@@ -2198,8 +2198,8 @@
 {
 "text": "nak",
 "raw": "nak",
-"start": 161.783,
-"end": 161.933,
+"start": 162.017,
+"end": 162.167,
 "seg": 59,
 "segstart": false,
 "segend": false
@@ -2207,8 +2207,8 @@
 {
 "text": "check",
 "raw": "check",
-"start": 161.933,
-"end": 162.15,
+"start": 162.167,
+"end": 162.383,
 "seg": 59,
 "segstart": false,
 "segend": true
@@ -2216,8 +2216,8 @@
 {
 "text": "In",
 "raw": "In",
-"start": 162.15,
-"end": 162.517,
+"start": 162.383,
+"end": 162.75,
 "seg": 59,
 "segstart": true,
 "segend": false
@@ -2225,8 +2225,8 @@
 {
 "text": "Review",
 "raw": "review",
-"start": 162.517,
-"end": 163.117,
+"start": 162.75,
+"end": 163.35,
 "seg": 59,
 "segstart": false,
 "segend": false
@@ -2234,8 +2234,8 @@
 {
 "text": "ni",
 "raw": "ni",
-"start": 163.117,
-"end": 163.35,
+"start": 163.35,
+"end": 163.583,
 "seg": 59,
 "segstart": false,
 "segend": true
@@ -2243,8 +2243,8 @@
 {
 "text": "kita",
 "raw": "Kita",
-"start": 163.35,
-"end": 163.517,
+"start": 163.583,
+"end": 163.75,
 "seg": 59,
 "segstart": true,
 "segend": false
@@ -2252,8 +2252,8 @@
 {
 "text": "tunggu",
 "raw": "tunggu",
-"start": 163.517,
-"end": 163.733,
+"start": 163.75,
+"end": 163.967,
 "seg": 59,
 "segstart": false,
 "segend": false
@@ -2261,8 +2261,8 @@
 {
 "text": "dia",
 "raw": "dia",
-"start": 163.733,
-"end": 163.833,
+"start": 163.967,
+"end": 164.067,
 "seg": 59,
 "segstart": false,
 "segend": false
@@ -2270,8 +2270,8 @@
 {
 "text": "jadi",
 "raw": "jadi",
-"start": 163.833,
-"end": 163.983,
+"start": 164.067,
+"end": 164.217,
 "seg": 59,
 "segstart": false,
 "segend": false
@@ -2279,8 +2279,8 @@
 {
 "text": "approve",
 "raw": "approve",
-"start": 163.983,
-"end": 164.25,
+"start": 164.217,
+"end": 164.483,
 "seg": 59,
 "segstart": false,
 "segend": true
@@ -2288,8 +2288,8 @@
 {
 "text": "barulah",
 "raw": "Barulah",
-"start": 164.967,
-"end": 165.567,
+"start": 165.2,
+"end": 165.8,
 "seg": 59,
 "segstart": true,
 "segend": true
@@ -2297,8 +2297,8 @@
 {
 "text": "set",
 "raw": "Setakan",
-"start": 165.567,
-"end": 166.617,
+"start": 165.8,
+"end": 166.85,
 "seg": 59,
 "segstart": true,
 "segend": false
@@ -2306,8 +2306,8 @@
 {
 "text": "dekat",
 "raw": "dekat",
-"start": 166.617,
-"end": 166.95,
+"start": 166.85,
+"end": 167.183,
 "seg": 59,
 "segstart": false,
 "segend": true
@@ -2315,8 +2315,8 @@
 {
 "text": "TikTok",
 "raw": "TikTok",
-"start": 167.8,
-"end": 168.4,
+"start": 168.033,
+"end": 168.633,
 "seg": 61,
 "segstart": true,
 "segend": false
@@ -2324,26 +2324,17 @@
 {
 "text": "Studio",
 "raw": "studio",
-"start": 168.4,
-"end": 168.783,
+"start": 168.633,
+"end": 169.017,
 "seg": 61,
 "segstart": false,
 "segend": true
 },
 {
 "text": "untuk",
-"raw": "untuk",
-"start": 169.267,
-"end": 169.467,
-"seg": 63,
-"segstart": false,
-"segend": true
-},
-{
-"text": "untuk",
 "raw": "Untuk",
-"start": 169.467,
-"end": 169.733,
+"start": 169.5,
+"end": 169.767,
 "seg": 63,
 "segstart": true,
 "segend": false
@@ -2351,8 +2342,8 @@
 {
 "text": "bagi",
 "raw": "bagi",
-"start": 169.733,
-"end": 170.517,
+"start": 169.767,
+"end": 170.55,
 "seg": 63,
 "segstart": false,
 "segend": false
@@ -2360,8 +2351,8 @@
 {
 "text": "setiap",
 "raw": "setiap",
-"start": 170.517,
-"end": 170.7,
+"start": 170.55,
+"end": 170.733,
 "seg": 63,
 "segstart": false,
 "segend": false
@@ -2369,8 +2360,8 @@
 {
 "text": "kali",
 "raw": "kali",
-"start": 170.7,
-"end": 170.767,
+"start": 170.733,
+"end": 170.8,
 "seg": 63,
 "segstart": false,
 "segend": false
@@ -2378,8 +2369,8 @@
 {
 "text": "kita",
 "raw": "kita",
-"start": 170.767,
-"end": 170.95,
+"start": 170.8,
+"end": 170.983,
 "seg": 63,
 "segstart": false,
 "segend": false
@@ -2387,8 +2378,8 @@
 {
 "text": "live",
 "raw": "live",
-"start": 170.95,
-"end": 171.233,
+"start": 170.983,
+"end": 171.267,
 "seg": 63,
 "segstart": false,
 "segend": false
@@ -2396,8 +2387,8 @@
 {
 "text": "audience",
 "raw": "audience",
-"start": 171.233,
-"end": 172.383,
+"start": 171.267,
+"end": 172.417,
 "seg": 63,
 "segstart": false,
 "segend": false
@@ -2405,8 +2396,8 @@
 {
 "text": "nampak",
 "raw": "nampak",
-"start": 172.383,
-"end": 173.2,
+"start": 172.417,
+"end": 173.233,
 "seg": 63,
 "segstart": false,
 "segend": false
@@ -2414,8 +2405,8 @@
 {
 "text": "kita",
 "raw": "kita",
-"start": 173.2,
-"end": 173.367,
+"start": 173.233,
+"end": 173.4,
 "seg": 63,
 "segstart": false,
 "segend": false
@@ -2423,8 +2414,8 @@
 {
 "text": "punya",
 "raw": "punya",
-"start": 173.367,
-"end": 173.617,
+"start": 173.4,
+"end": 173.65,
 "seg": 63,
 "segstart": false,
 "segend": false
@@ -2432,8 +2423,8 @@
 {
 "text": "form",
 "raw": "form.",
-"start": 173.617,
-"end": 174.233,
+"start": 173.65,
+"end": 174.267,
 "seg": 63,
 "segstart": false,
 "segend": true

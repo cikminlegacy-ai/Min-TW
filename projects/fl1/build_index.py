@@ -15,25 +15,26 @@ def M(t):                                        # source second -> output secon
     nxt = min((s for s in BODY if s["a_in"] > t), key=lambda s: s["a_in"], default=None)
     return round(nxt["t"], 3) if nxt else cuts["total"]
 SX, SY, OX = 886 / 288, 1920 / 624, 97          # source px -> canvas px (talk.mp4 = screen 886x1920 at x=97)
-CX, CY = 540, 860                                # where a zoom target is brought to
+CX, CY = 540, 800                                # where a zoom target is brought to
 
 # ---------------- camera keyframes: (out_t, src_x, src_y, scale, label)  label "" = no ring
 H = [s["t"] for s in SEGS[:HOOKN]]
-CAMK = [(H[0], 272, 55, 2.2, "Tekan ☰"), (H[1], 118, 258, 1.9, "Business Suite"), (H[2], 50, 370, 1.9, "Get leads")]
-BK = [(1.1, 144, 312, 1.0, ""), (8.3, 272, 55, 2.2, "Tekan ☰ (kanan atas)"), (9.5, 118, 258, 1.9, "Business Suite"),
-      (12.0, 50, 370, 1.9, "Get leads"), (14.2, 144, 312, 1.0, ""), (17.9, 261, 49, 2.2, "Tekan +"), (23.0, 144, 312, 1.0, ""),
-      (24.4, 135, 153, 1.8, "Form name"), (36.7, 132, 380, 1.6, "Language → Melayu"), (42.6, 144, 570, 1.9, "Next"),
-      (43.8, 131, 200, 1.8, "Purpose statement"), (63.3, 144, 300, 1.3, ""), (71.0, 200, 380, 1.7, "Tick Name je"),
-      (76.6, 196, 558, 2.0, "Done"), (77.6, 144, 312, 1.0, ""), (79.9, 145, 194, 1.8, "Registered address"),
-      (84.9, 145, 240, 1.4, ""), (115.4, 146, 440, 1.4, "Uploaded by"), (119.0, 146, 563, 1.8, "Pilih URL"),
-      (121.3, 144, 312, 1.0, ""), (123.5, 145, 194, 1.8, "Link text"), (156.0, 145, 122, 1.6, ""),
-      (158.3, 145, 216, 1.9, "URL"), (159.8, 144, 312, 1.0, ""), (189.7, 101, 285, 2.0, "Link webinar kau"),
-      (213.0, 144, 312, 1.0, ""), (214.6, 145, 214, 1.8, "Paste dalam URL"), (221.6, 145, 302, 2.0, "Next"),
-      (222.8, 144, 312, 1.0, ""), (230.0, 145, 154, 1.8, "Headline"), (237.3, 144, 312, 1.0, ""),
-      (249.0, 145, 194, 1.8, "Description"), (254.6, 41, 313, 2.1, "+ Add"), (258.9, 145, 281, 1.7, "View website"),
-      (261.7, 145, 213, 1.7, "Website URL"), (268.3, 145, 175, 1.8, "Button text"), (276.4, 144, 312, 1.0, ""),
-      (304.4, 145, 574, 1.9, "Submit"), (305.2, 191, 391, 2.0, "Confirm"), (306.7, 144, 312, 1.0, ""),
-      (309.3, 54, 245, 2.0, "In review"), (314.5, 144, 312, 1.0, ""), (321.2, 144, 300, 1.15, "")]
+CAMK = [(H[0], 272, 55, 1.6, "Tekan ☰"), (H[1], 118, 258, 1.55, "Business Suite"), (H[2], 50, 370, 1.6, "Get leads")]
+BK = [(1.1, 144, 312, 1.0, ""), (8.3, 272, 55, 1.6, "Tekan ☰ (kanan atas)"), (9.6, 118, 258, 1.55, "Business Suite"),
+      (12.6, 50, 370, 1.6, "Get leads"), (14.2, 144, 312, 1.0, ""), (17.9, 265, 50, 1.6, "Tekan +"), (23.0, 144, 312, 1.0, ""),
+      (24.4, 143, 154, 1.5, "Form name"), (36.7, 143, 245, 1.45, "Language"), (39.4, 110, 444, 1.45, "Malay (Malaysia)"),
+      (41.0, 145, 573, 1.55, "Next"), (43.8, 135, 196, 1.5, "Purpose statement"), (63.3, 144, 300, 1.2, ""),
+      (71.0, 230, 241, 1.5, "Tick Name je"), (72.6, 230, 381, 1.5, "Tick Name je"), (74.9, 213, 560, 1.6, "Done"),
+      (75.7, 144, 312, 1.0, ""), (79.9, 145, 193, 1.5, "Registered address"), (84.9, 145, 240, 1.3, ""),
+      (115.4, 144, 330, 1.3, ""), (116.3, 144, 346, 1.45, "Uploaded by"), (118.3, 150, 563, 1.55, "Pilih URL"),
+      (120.2, 144, 312, 1.0, ""), (123.5, 143, 194, 1.5, "Link text"), (156.0, 145, 122, 1.4, ""),
+      (158.3, 143, 216, 1.55, "URL"), (159.8, 144, 312, 1.0, ""), (193.6, 100, 285, 1.6, "Link webinar kau"),
+      (213.0, 144, 312, 1.0, ""), (216.0, 145, 216, 1.5, "Paste dalam URL"), (218.2, 144, 312, 1.0, ""),
+      (230.0, 142, 152, 1.5, "Headline"), (237.3, 144, 312, 1.0, ""), (249.0, 136, 193, 1.5, "Description"),
+      (254.6, 40, 228, 1.6, "+ Add"), (257.3, 141, 280, 1.5, "View website"), (259.0, 143, 212, 1.5, "Website URL"),
+      (264.7, 143, 231, 1.5, "Website URL"), (268.3, 140, 193, 1.5, "Button text"), (276.4, 144, 312, 1.0, ""),
+      (304.4, 185, 389, 1.6, "Confirm"), (306.7, 144, 312, 1.0, ""), (309.3, 50, 244, 1.6, "In review"),
+      (314.5, 144, 312, 1.0, ""), (321.2, 144, 300, 1.1, "")]
 CAMK += [(M(t), x, y, s, lab) for t, x, y, s, lab in BK]
 CAMK.sort(key=lambda k: k[0])
 def place(x, y, s):                              # translate so the target sits at (CX,CY), clamped to the frame
@@ -102,7 +103,7 @@ for n, (t, x, y, s, lab) in enumerate(CAMK):
     if lab:
         b = CAMK[n + 1][0] if n + 1 < len(CAMK) else END
         if b - t < 0.5: continue
-        r = 74 if s >= 1.9 else 92
+        r = 70
         rid = f"ring{n}"; rings.append((rid, t))
         lt = ry + r + 22 if ry < 1150 else ry - r - 92
         body.append(f'<div class="ring clip" id="{rid}" data-start="{round(t + 0.35, 3)}" data-duration="{round(b - t - 0.35, 3)}" data-track-index="7" style="left:{rx - r}px; top:{ry - r}px; width:{2 * r}px; height:{2 * r}px"></div>')
@@ -161,6 +162,7 @@ music = []; t0 = 0.0; k = 0
 while t0 < END:                                  # loop the track to cover the whole tutorial
     d = round(min(MUS - 0.5, END - t0), 3)
     music.append(f'<audio id="music{k}" class="clip" data-start="{round(t0, 3)}" data-duration="{d}" data-track-index="{2 + k}" src="assets/music/lucky-acoustic.mp3" data-volume="1" data-fade-in="{0.6 if k else 0}" data-fade-out="{1.2}" data-automation="{lane}"></audio>')
+    if t0 + d >= END - 0.01: break
     t0 += d - 1.0; k += 1
 NL = "\n      "
 out = f'''<!doctype html>
@@ -194,13 +196,13 @@ out = f'''<!doctype html>
       .chip .ic {{ width:14px; height:14px; border-radius:50%; background:var(--gold); box-shadow:0 0 0 4px rgba(215,180,106,.22); }}
       .ff {{ position:absolute; right:48px; top:290px; z-index:12; padding:8px 18px; border-radius:12px; background:rgba(10,10,12,.7);
         border:1px solid var(--line); color:#fff; font-weight:700; font-size:28px; }}
-      .card {{ position:absolute; left:50%; top:820px; transform:translateX(-50%); z-index:13; text-align:center; white-space:nowrap;
+      .card {{ position:absolute; left:50%; top:1130px; transform:translateX(-50%); z-index:13; text-align:center; white-space:nowrap;
         padding:26px 52px 30px; border-radius:26px; background:var(--glass); border:1px solid var(--line);
         backdrop-filter:blur(16px); -webkit-backdrop-filter:blur(16px); box-shadow:0 24px 60px rgba(0,0,0,.35); }}
       .card .lab {{ color:var(--gold); font-weight:700; font-size:28px; letter-spacing:7px; margin-bottom:6px; }}
       .card .ttl {{ color:#fff; font-family:"Playfair Display", serif; font-weight:700; font-size:74px; line-height:1.05; }}
       .card.md .ttl {{ font-size:62px; }}
-      .card.sm {{ top:1020px; }}
+      .card.sm {{ top:1150px; }}
       .card.sm .ttl {{ font-family:"Inter", sans-serif; font-weight:700; font-size:40px; }}
       .card .ttl i {{ display:inline-block; color:var(--gold); font-style:italic; font-weight:600; }}
       .card.sm .ttl i {{ font-style:normal; font-weight:800; }}
