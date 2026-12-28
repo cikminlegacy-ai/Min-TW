@@ -1,0 +1,238 @@
+#!/usr/bin/env python3
+"""FL3 — Tutorial verify business account (SSM individu) + cek status (two recordings joined) (TikTok screen recording, team training). Funnel 3, TQ1 house style:
+top step chip, serif cards with gold italic, glass pills, one-line B/W captions — plus a tutorial camera:
+every function that is named gets a zoom (centred, clamped) + gold ring + label. Fast-forward stretches get a badge.
+Overlay times are written in SOURCE seconds and mapped to output time through cuts.json.
+Run: python3 build_index.py   (needs cuts.json, words.json, assets/video/talk.mp4)"""
+import json, html, re, subprocess
+
+cuts = json.load(open("cuts.json")); SEGS = cuts["segments"]; TAIL = 1.6; END = round(cuts["total"] + TAIL, 3)
+HOOKN = 1                                        # first segment is the cold-open copy
+BODY = SEGS[HOOKN:]
+def M(t):                                        # source second -> output second (body)
+    for s in BODY:
+        if s["a_in"] - 1e-6 <= t <= s["a_out"] + 1e-6: return round(s["t"] + (t - s["a_in"]) / s["speed"], 3)
+    nxt = min((s for s in BODY if s["a_in"] > t), key=lambda s: s["a_in"], default=None)
+    return round(nxt["t"], 3) if nxt else cuts["total"]
+SX, SY, OX = 870 / 384, 1920 / 848, 105         # source px -> canvas px (talk.mp4 = screen 870x1920 at x=105)
+CX, CY = 540, 800                                # where a zoom target is brought to
+
+# ---------------- camera keyframes: (out_t, src_x, src_y, scale, label)  label "" = no ring
+H = [s["t"] for s in SEGS[:HOOKN]]
+HE = SEGS[HOOKN]["t"]
+CAMK = [(H[0], 164, 225, 1.7, "Personal account"), (H[0] + 1.55, 271, 352, 1.7, "Verify")]
+Z = (192, 424, 1.0, "")
+BK = [(0.0, *Z), (1.0, 192, 470, 1.35, "Screenshot SSM"), (6.3, *Z), (21.0, *Z), (25.4, 362, 74, 1.6, "Tekan ☰"), (27.5, 150, 401, 1.55, "Business Suite"),
+      (29.25, *Z), (30.3, 271, 352, 1.6, "Verify"), (33.4, 164, 225, 1.6, "Personal account"), (38.8, 271, 352, 1.6, "Tekan Verify"), (41.2, *Z),
+      (43.0, 193, 264, 1.5, "Address"), (45.3, *Z), (49.2, 193, 264, 1.5, "Malaysia ✓"), (55.2, 193, 319, 1.5, "Kuala Lumpur"), (59.0, *Z),
+      (60.0, 193, 262, 1.45, "Alamat ikut SSM"), (95.0, *Z), (96.5, 193, 262, 1.45, "Company website = email"), (118.5, *Z),
+      (120.0, 193, 646, 1.5, "Industry"), (122.3, *Z), (123.5, 193, 646, 1.5, "Not applicable ✓"), (129.0, 193, 797, 1.6, "Next"),
+      (130.3, 177, 309, 1.4, "Business verification"), (135.6, 330, 309, 1.3, "Slide ke kanan →"), (137.75, 193, 298, 1.5, "Business Licence ✓"),
+      (140.3, 193, 768, 1.55, "Upload documents"), (145.5, 200, 775, 1.6, "Choose image"), (147.25, *Z), (153.0, 331, 74, 1.6, "Confirm (1/1)"),
+      (158.75, *Z), (162.6, 193, 493, 1.4, "Company name ✓"), (166.9, 193, 606, 1.45, "No. pendaftaran"), (173.0, 193, 262, 1.45, "Buang kod (…)"),
+      (178.0, 193, 422, 1.6, "Submit"), (179.25, 193, 345, 1.4, "Under Review"), (181.2, *Z), (186.0, 270, 791, 1.6, "Inbox"), (187.2, *Z),
+      (203.3, *Z), (208.5, 362, 74, 1.6, "Tekan ☰"), (210.75, 158, 402, 1.55, "Business Suite"), (213.5, *Z),
+      (214.5, 200, 226, 1.7, "Verified Business Account ✓"), (219.5, *Z), (222.6, 150, 606, 1.5, "Verified date"), (228.1, *Z)]
+CAMK += [(M(t), x, y, s, lab) for t, x, y, s, lab in BK]
+CAMK.sort(key=lambda k: k[0])
+def place(x, y, s):                              # translate so the target sits at (CX,CY), clamped to the frame
+    X, Y = OX + x * SX, y * SY
+    tx = min(0, max(1080 - 1080 * s, CX - X * s)); ty = min(0, max(1920 - 1920 * s, CY - Y * s))
+    return round(tx, 1), round(ty, 1), round(X * s + tx), round(Y * s + ty)
+
+# ---------------- chips / cards / example pills (source seconds unless noted)
+CHIPS = [(0.0, "Verify Business · SSM individu"), (M(0.0), "01 · Sedia screenshot SSM"), (M(20.56), "02 · Business Suite → Verify"),
+         (M(43.12), "03 · Basic info: alamat & email"), (M(117.7), "04 · Industry: Not applicable"), (M(130.42), "05 · Upload Business Licence"),
+         (M(162.34), "06 · Semak & Submit"), (M(181.2), "07 · Cek status verify")]
+CARDS = [(0.05, HE - 0.05, "TUTORIAL", 'Personal → <i>Business</i> account?', "md"),
+         (M(58.98), M(66.66), "TIP", 'Alamat <i>sama</i> macam SSM', ""),
+         (M(95.6), M(99.7), "COMPANY WEBSITE", 'Isi <i>email</i> kau', ""),
+         (M(171.0), M(177.5), "PENTING", 'Buang kod <i>(dalam kurungan)</i>', "md"),
+         (M(190.18), M(193.68), "TUNGGU", 'Approve <i>5–10 minit</i>', ""),
+         (M(221.96), END, "SELESAI", 'Akaun <i>Verified</i> ✓', "")]
+EX = [(117.7, 124.0, "Pilih: Not applicable"), (171.0, 178.0, "Contoh: 12 digit (kod) → 12 digit sahaja")]
+EX = [(M(a), M(b), t) for a, b, t in EX]
+
+# ---------------- captions: 3-5 words, one line, B/W (rules.md §12)
+words = json.load(open("words.json")); MAXC = 30
+def L(ws): return len(" ".join(x["text"] for x in ws))
+phr, cur = [], []
+for w in words:
+    if cur and (w["start"] - cur[-1]["end"] > 0.45 or w["seg"] != cur[-1]["seg"] and w["start"] - cur[-1]["end"] > 0.05): phr.append(cur); cur = []
+    cur.append(w)
+    if re.search(r"[.?!,]$", w["raw"]) or w.get("segend"): phr.append(cur); cur = []
+if cur: phr.append(cur)
+g = []
+for p in phr:
+    if g and (len(p) < 3 or len(g[-1]) < 3) and len(g[-1]) + len(p) <= 5 and L(g[-1] + p) <= MAXC and p[0]["start"] - g[-1][-1]["end"] < 0.4: g[-1] = g[-1] + p
+    else: g.append(p)
+chunks = []
+for p in g:
+    k = 1
+    while True:
+        n = len(p); size = [n // k + (1 if i < n % k else 0) for i in range(k)]; parts, i0 = [], 0
+        for sz in size: parts.append(p[i0:i0 + sz]); i0 += sz
+        if all(len(x) <= 5 and L(x) <= MAXC for x in parts) or k >= n: break
+        k += 1
+    chunks += parts
+CAP = []
+for i, c in enumerate(chunks):
+    a = c[0]["start"]; nxt = chunks[i + 1][0]["start"] if i + 1 < len(chunks) else END
+    t_ = " ".join(x["text"] for x in c); t_ = t_[:1].upper() + t_[1:]
+    CAP.append((round(a, 3), round(max(min(nxt, c[-1]["end"] + 0.5), a + 0.4), 3), t_))
+
+# ---------------- emit
+body, js, cam = [], [], []
+def ring_at(t):                                  # active ring (screen y) at output time t
+    cur = None
+    for k in CAMK:
+        if k[0] <= t + 0.01: cur = k
+    if not cur or not cur[4]: return None
+    return place(cur[1], cur[2], cur[3])[3]
+prev = None; rings = []
+for n, (t, x, y, s, lab) in enumerate(CAMK):
+    tx, ty, rx, ry = place(x, y, s)
+    if prev is None: cam.append(f'tl.set("#zoom", {{x:{tx}, y:{ty}, scale:{s}}}, 0);')
+    elif (tx, ty, s) != prev: cam.append(f'tl.to("#zoom", {{x:{tx}, y:{ty}, scale:{s}, duration:{0.15 if t < SEGS[HOOKN]["t"] else 0.5}, ease:"power2.inOut"}}, {round(t, 3)});')
+    prev = (tx, ty, s)
+    if lab:
+        b = CAMK[n + 1][0] if n + 1 < len(CAMK) else END
+        dl = 0.1 if t < SEGS[HOOKN]["t"] else 0.35
+        if b - t < dl + 0.3: continue
+        r = 70
+        rid = f"ring{n}"; rings.append((rid, t))
+        lt = ry + r + 22 if ry < 1150 else ry - r - 92
+        body.append(f'<div class="ring clip" id="{rid}" data-start="{round(t + dl, 3)}" data-duration="{round(b - t - dl, 3)}" data-track-index="7" style="left:{rx - r}px; top:{ry - r}px; width:{2 * r}px; height:{2 * r}px"></div>')
+        body.append(f'<div class="tag clip" id="{rid}t" data-start="{round(t + dl + 0.05, 3)}" data-duration="{round(b - t - dl - 0.05, 3)}" data-track-index="7" style="top:{lt}px; left:{min(max(rx, 210), 870)}px">{html.escape(lab)}</div>')
+        js.append(f'tl.fromTo("#{rid}", {{opacity:0, scale:1.6}}, {{opacity:1, scale:1, duration:0.3, ease:"back.out(2)"}}, {round(t + dl, 3)});')
+        js.append(f'tl.fromTo("#{rid}", {{boxShadow:"0 0 0 0 rgba(215,180,106,.55)"}}, {{boxShadow:"0 0 0 26px rgba(215,180,106,0)", duration:1.1, repeat:{max(0, int((b - t - 0.8) / 1.1))}, ease:"sine.out"}}, {round(t + 0.7, 3)});')
+        js.append(f'tl.fromTo("#{rid}t", {{opacity:0, y:10}}, {{opacity:1, y:0, duration:0.3, ease:"power3.out"}}, {round(t + dl + 0.05, 3)});')
+for n, (a, lab) in enumerate(CHIPS):
+    b = CHIPS[n + 1][0] if n + 1 < len(CHIPS) else END
+    body.append(f'<div class="chip clip" id="chip{n}" data-start="{round(a, 3)}" data-duration="{round(b - a, 3)}" data-track-index="8"><span class="ic"></span>{html.escape(lab)}</div>')
+    js.append(f'tl.fromTo("#chip{n}", {{opacity:0, y:-14}}, {{opacity:1, y:0, duration:0.35, ease:"power3.out"}}, {round(a, 3)});')
+for n, (a, b, lab, ttl, cls) in enumerate(CARDS):
+    a, b = round(a, 3), round(b, 3)
+    body.append(f'<div class="card clip {cls}" id="card{n}" data-start="{a}" data-duration="{round(b - a, 3)}" data-track-index="9"><div class="lab">{lab}</div><div class="ttl">{ttl}</div></div>')
+    js.append(f'tl.fromTo("#card{n}", {{opacity:0, y:30, scale:0.97}}, {{opacity:1, y:0, scale:1, duration:0.4, ease:"power3.out"}}, {a});')
+    js.append(f'tl.fromTo("#card{n} i", {{opacity:0, x:-10}}, {{opacity:1, x:0, duration:0.4, ease:"power2.out"}}, {round(a + 0.25, 3)});')
+    if b < END: js.append(f'tl.to("#card{n}", {{opacity:0, y:-10, duration:0.25, ease:"power2.in"}}, {round(b - 0.25, 3)});')
+for n, (a, b, txt) in enumerate(EX):
+    body.append(f'<div class="ex clip" id="ex{n}" data-start="{a}" data-duration="{round(b - a, 3)}" data-track-index="10">{html.escape(txt)}</div>')
+    js.append(f'tl.fromTo("#ex{n}", {{opacity:0, y:12}}, {{opacity:1, y:0, duration:0.3, ease:"power3.out"}}, {a});')
+    js.append(f'tl.to("#ex{n}", {{opacity:0, duration:0.2}}, {round(b - 0.2, 3)});')
+for n, s in enumerate(SEGS):                     # fast-forward badge
+    if s["speed"] >= 2.5 and s["dur"] >= 0.9:
+        body.append(f'<div class="ff clip" id="ff{n}" data-start="{s["t"]}" data-duration="{s["dur"]}" data-track-index="6">⏩ {s["speed"]:g}×</div>')
+        js.append(f'tl.fromTo("#ff{n}", {{opacity:0}}, {{opacity:1, duration:0.2}}, {s["t"]});')
+for n, (a, b, txt) in enumerate(CAP):
+    low = [ring_at(a)] + [place(k[1], k[2], k[3])[3] for k in CAMK if a <= k[0] + 0.4 <= b and k[4]]
+    top = 1190 if any(r_ and r_ > 1250 for r_ in low) else 1470
+    if any(e[0] - 0.1 <= a <= e[1] for e in EX) and top == 1470: top = 1490
+    body.append(f'<div class="cap clip" id="cap{n}" data-start="{a}" data-duration="{round(b - a, 3)}" data-track-index="11" style="top:{top}px"><span>{html.escape(txt)}</span></div>')
+    js.append(f'tl.fromTo("#cap{n}", {{opacity:0, y:6}}, {{opacity:1, y:0, duration:0.12, ease:"power1.out"}}, {a});')
+fx = [f'tl.fromTo("#flash", {{opacity:0}}, {{opacity:0.55, duration:0.06, immediateRender:false}}, {round(H[0] + 0.02, 3)}).to("#flash", {{opacity:0, duration:0.25}}, {round(H[0] + 0.08, 3)});',
+      f'tl.fromTo("#flash", {{opacity:0}}, {{opacity:0.5, duration:0.06, immediateRender:false}}, {round(SEGS[HOOKN]["t"], 3)}).to("#flash", {{opacity:0, duration:0.3}}, {round(SEGS[HOOKN]["t"] + 0.06, 3)});']
+
+# ---------------- audio (mood: yakin — acoustic, clicks, soft whoosh)
+AUD = []
+def sfx(i, t, f, d, v): AUD.append(f'<audio id="sfx-{i}" class="clip" data-start="{round(t, 3)}" data-duration="{d}" data-track-index="{20 + len(AUD)}" src="assets/sfx/{f}.mp3" data-volume="{v}"></audio>')
+sfx("hook", 0.0, "whoosh-cinematic", 1.2, 0.13)
+sfx("hook-ping", H[0] + 1.85, "chime", 2.5, 0.12)
+sfx("intro", SEGS[HOOKN]["t"], "whoosh", 0.57, 0.15)
+for n, (a, lab) in enumerate(CHIPS[2:], 2): sfx(f"chip{n}", a, "whoosh-short", 0.57, 0.14)
+for n, (a, b, lab, ttl, cls) in enumerate(CARDS[1:], 1): sfx(f"card{n}", a, "pop", 0.72, 0.13)
+last = -9
+for rid, t in rings:
+    if t - last > 0.6: sfx(rid, t + 0.35, "click-soft", 0.37, 0.3); last = t
+sfx("end", M(221.96), "sparkle", 1.5, 0.12)
+FFS = [(s["t"], s["t"] + s["dur"]) for s in SEGS if s["mute"]]
+pts = [(0, 0.0), (0.3, 0.07)]
+for a, b in FFS:
+    if b - a > 1.5: pts += [(a + 0.05, 0.07), (a + 0.4, 0.16), (b - 0.35, 0.16), (b, 0.07)]
+pts += [(END - 1.2, 0.09), (END, 0.0)]
+pts = sorted(dict(pts).items())
+lane = json.dumps({"version": 1, "lanes": [{"target": "volume", "points": [{"t": round(t, 3), "v": v} for t, v in pts]}]}).replace('"', "&quot;")
+MUS = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", "assets/music/lucky-acoustic.mp3"], capture_output=True, text=True).stdout)
+VOICE = round(float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", "assets/video/voice.m4a"], capture_output=True, text=True).stdout), 3)
+music = []; t0 = 0.0; k = 0
+while t0 < END:                                  # loop the track to cover the whole tutorial
+    d = round(min(MUS - 0.5, END - t0), 3)
+    music.append(f'<audio id="music{k}" class="clip" data-start="{round(t0, 3)}" data-duration="{d}" data-track-index="{2 + k}" src="assets/music/lucky-acoustic.mp3" data-volume="1" data-fade-in="{0.6 if k else 0}" data-fade-out="{1.2}" data-automation="{lane}"></audio>')
+    if t0 + d >= END - 0.01: break
+    t0 += d - 1.0; k += 1
+NL = "\n      "
+out = f'''<!doctype html>
+<html lang="ms" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <title>FL3 - Tutorial verify business account (SSM individu)</title>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      @font-face {{ font-family:"Inter"; src:url("assets/fonts/inter.woff2") format("woff2"); font-weight:100 900; }}
+      @font-face {{ font-family:"Playfair Display"; src:url("assets/fonts/playfair.woff2") format("woff2"); font-weight:400 900; }}
+      @font-face {{ font-family:"Playfair Display"; src:url("assets/fonts/playfair-italic.woff2") format("woff2"); font-weight:400 900; font-style:italic; }}
+      :root {{ --glass: rgba(18,18,20,.74); --line: rgba(255,255,255,.14); --gold: #D7B46A; }}
+      * {{ margin:0; padding:0; box-sizing:border-box; }}
+      html, body {{ width:1080px; height:1920px; overflow:hidden; background:#101012; }}
+      #root {{ position:relative; width:1080px; height:1920px; overflow:hidden; font-family:"Inter", sans-serif; }}
+      #cam {{ position:absolute; inset:0; z-index:1; overflow:hidden; }}
+      #zoom {{ position:absolute; left:0; top:0; width:1080px; height:1920px; transform-origin:0 0; }}
+      #zoom video {{ position:absolute; left:0; top:0; width:1080px; height:1920px; }}
+      #flash {{ position:absolute; inset:0; z-index:5; background:#fff; opacity:0; pointer-events:none; }}
+      #topshade {{ position:absolute; left:0; right:0; top:0; height:330px; z-index:3; pointer-events:none;
+        background:linear-gradient(180deg, rgba(0,0,0,.45) 0%, rgba(0,0,0,.18) 60%, rgba(0,0,0,0) 100%); }}
+      .ring {{ position:absolute; z-index:6; border-radius:50%; border:6px solid var(--gold); background:rgba(215,180,106,.10); }}
+      .tag {{ position:absolute; z-index:7; transform:translateX(-50%); white-space:nowrap; padding:12px 22px; border-radius:14px;
+        background:var(--gold); color:#101012; font-weight:800; font-size:34px; box-shadow:0 10px 30px rgba(0,0,0,.35); }}
+      .chip {{ position:absolute; left:50%; top:200px; transform:translateX(-50%); z-index:12; white-space:nowrap;
+        display:flex; align-items:center; gap:12px; padding:13px 26px 13px 18px; border-radius:999px;
+        background:var(--glass); border:1px solid var(--line); color:#fff; font-weight:600; font-size:30px; letter-spacing:.2px;
+        backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px); box-shadow:0 10px 30px rgba(0,0,0,.25); }}
+      .chip .ic {{ width:14px; height:14px; border-radius:50%; background:var(--gold); box-shadow:0 0 0 4px rgba(215,180,106,.22); }}
+      .ff {{ position:absolute; right:48px; top:290px; z-index:12; padding:8px 18px; border-radius:12px; background:rgba(10,10,12,.7);
+        border:1px solid var(--line); color:#fff; font-weight:700; font-size:28px; }}
+      .card {{ position:absolute; left:50%; top:1130px; transform:translateX(-50%); z-index:13; text-align:center; white-space:nowrap;
+        padding:26px 52px 30px; border-radius:26px; background:var(--glass); border:1px solid var(--line);
+        backdrop-filter:blur(16px); -webkit-backdrop-filter:blur(16px); box-shadow:0 24px 60px rgba(0,0,0,.35); }}
+      .card .lab {{ color:var(--gold); font-weight:700; font-size:28px; letter-spacing:7px; margin-bottom:6px; }}
+      .card .ttl {{ color:#fff; font-family:"Playfair Display", serif; font-weight:700; font-size:74px; line-height:1.05; }}
+      .card.md .ttl {{ font-size:62px; }}
+      .card.sm {{ top:1150px; }}
+      .card.sm .ttl {{ font-family:"Inter", sans-serif; font-weight:700; font-size:40px; }}
+      .card .ttl i {{ display:inline-block; color:var(--gold); font-style:italic; font-weight:600; }}
+      .card.sm .ttl i {{ font-style:normal; font-weight:800; }}
+      .ex {{ position:absolute; left:50%; top:1390px; transform:translateX(-50%); z-index:13; white-space:nowrap; padding:12px 22px;
+        border-radius:14px; background:var(--glass); border:1px solid rgba(215,180,106,.6); color:#fff; font-weight:700; font-size:30px; }}
+      .cap {{ position:absolute; left:0; right:0; z-index:15; text-align:center; white-space:nowrap; }}
+      .cap span {{ display:inline-block; padding:10px 24px 12px; border-radius:14px; background:rgba(10,10,12,.66);
+        color:#fff; font-weight:800; font-size:46px; letter-spacing:.2px; }}
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="{END}" data-width="1080" data-height="1920">
+      <div id="cam"><div id="zoom">
+        <video id="talk" class="clip" data-start="0" data-duration="{END}" data-track-index="0" src="assets/video/talk.mp4" muted playsinline></video>
+      </div></div>
+      <div id="topshade" data-layout-ignore></div>
+      <div id="flash" data-layout-ignore></div>
+      {NL.join(body)}
+      <audio id="voice" class="clip" data-start="0" data-duration="{VOICE}" data-track-index="1" src="assets/video/voice.m4a" data-volume="1"></audio>
+      {NL.join(music)}
+      {NL.join(AUD)}
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {{}};
+      const tl = gsap.timeline({{ paused: true }});
+      {NL.join(cam)}
+      {NL.join(fx)}
+      {NL.join(js)}
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>
+'''
+open("index.html", "w").write(out)
+print("end", END, "| captions", len(CAP), "| rings", len(rings), "| sfx", len(AUD), "| music parts", len(music))
+print("max caption chars", max(len(c[2]) for c in CAP))
