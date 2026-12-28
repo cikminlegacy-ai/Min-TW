@@ -1,0 +1,647 @@
+{
+ "total": 174.2333,
+ "frames": 5227,
+ "vmax": 325.8,
+ "segments": [
+  {
+   "t": 0.0,
+   "dur": 1.0667,
+   "frames": 32,
+   "a_in": 8.05,
+   "a_out": 9.32,
+   "speed": 1.2,
+   "mute": 0,
+   "label": "HOOK tekan garis 3"
+  },
+  {
+   "t": 1.0667,
+   "dur": 0.7667,
+   "frames": 23,
+   "a_in": 12.3,
+   "a_out": 13.22,
+   "speed": 1.2,
+   "mute": 0,
+   "label": "HOOK business suit"
+  },
+  {
+   "t": 1.8333,
+   "dur": 0.9,
+   "frames": 27,
+   "a_in": 14.78,
+   "a_out": 15.86,
+   "speed": 1.2,
+   "mute": 0,
+   "label": "HOOK pilih get leads"
+  },
+  {
+   "t": 2.7333,
+   "dur": 0.9667,
+   "frames": 29,
+   "a_in": 1.1,
+   "a_out": 2.25,
+   "speed": 1.2,
+   "mute": 0,
+   "label": "untuk buat"
+  },
+  {
+   "t": 3.7,
+   "dur": 2.9333,
+   "frames": 88,
+   "a_in": 3.75,
+   "a_out": 7.25,
+   "speed": 1.2,
+   "mute": 0,
+   "label": "form untuk pin live"
+  },
+  {
+   "t": 6.6333,
+   "dur": 0.4,
+   "frames": 12,
+   "a_in": 7.25,
+   "a_out": 8.05,
+   "speed": 2,
+   "mute": 1,
+   "label": ""
+  },
+  {
+   "t": 7.0333,
+   "dur": 6.5,
+   "frames": 195,
+   "a_in": 8.05,
+   "a_out": 15.86,
+   "speed": 1.2,
+   "mute": 0,
+   "label": "garis 3 > business suite > get leads"
+  },
+  {
+   "t": 13.5333,
+   "dur": 0.7333,
+   "frames": 22,
+   "a_in": 15.86,
+   "a_out": 17.7,
+   "speed": 2.5,
+   "mute": 1,
+   "label": ""
+  },
+  {
+   "t": 14.2667,
+   "dur": 4.9333,
+   "frames": 148,
+   "a_in": 17.7,
+   "a_out": 23.6,
+   "speed": 1.2,
+   "mute": 0,
+   "label": "tambah +"
+  },
+  {
+   "t": 19.2,
+   "dur": 0.2667,
+   "frames": 8,
+   "a_in": 23.6,
+   "a_out": 24.15,
+   "speed": 2,
+   "mute": 1,
+   "label": ""
+  },
+  {
+   "t": 19.4667,
+   "dur": 2.1333,
+   "frames": 64,
+   "a_in": 24.15,
+   "a_out": 26.7,
+   "speed": 1.2,
+   "mute": 0,
+   "label": "form name"
+  },
+  {
+   "t": 21.6,
+   "dur": 0.4667,
+   "frames": 14,
+   "a_in": 26.7,
+   "a_out": 27.6,
+   "speed": 2,
+   "mute": 1,
+   "label": ""
+  },
+  {
+   "t": 22.0667,
+   "dur": 7.4667,
+   "frames": 224,
+   "a_in": 27.6,
+   "a_out": 36.56,
+   "speed": 1.2,
+   "mute": 0,
+   "label": "affiliate telco"
+  },
+  {
+   "t": 29.5333,
+   "dur": 4.4,
+   "frames": 132,
+   "a_in": 36.56,
+   "a_out": 41.84,
+   "speed": 1.2,
+   "mute": 0,
+   "label": "language melayu"
+  },
+  {
+   "t": 33.9333,
+   "dur": 0.3667,
+   "frames": 11,
+   "a_in": 41.84,
+   "a_out": 42.58,
+   "speed": 2,
+   "mute": 1,
+   "label": ""
+  },
+  {
+   "t": 34.3,
+   "dur": 3.7,
+   "frames": 111,
+   "a_in": 42.58,
+   "a_out": 47.0,
+   "speed": 1.2,
+   "mute": 0,
+   "label": "next, purpose statement"
+  },
+  {
+   "t": 38.0,
+   "dur": 0.8,
+   "frames": 24,
+   "a_in": 47.0,
+   "a_out": 49.4,
+   "speed": 3,
+   "mute": 1,
+   "label": ""
+  },
+  {
+   "t": 38.8,
+   "dur": 2.4,
+   "frames": 72,
+   "a_in": 49.4,
+   "a_out": 52.3,
+   "speed": 1.2,
+   "mute": 0,
+   "label": "sharing percuma"
+  },
+  {
+   "t": 41.2,
+   "dur": 3.6667,
+   "frames": 110,
+   "a_in": 52.3,
+   "a_out": 63.3,
+   "speed": 3,
+   "mute": 1,
+   "label": ""
+  },
+  {
+   "t": 44.8667,
+   "dur": 11.7667,
+   "frames": 353,
+   "a_in": 63.3,
+   "a_out": 77.4,
+   "speed": 1.2,
+   "mute": 0,
+   "label": "personal info name sahaja done"
+  },
+  {
+   "t": 56.6333,
+   "dur": 0.8,
+   "frames": 24,
+   "a_in": 77.4,
+   "a_out": 79.78,
+   "speed": 3,
+   "mute": 1,
+   "label": ""
+  },
+  {
+   "t": 57.4333,
+   "dur": 4.2667,
+   "frames": 128,
+   "a_in": 79.78,
+   "a_out": 84.9,
+   "speed": 1.2,
+   "mute": 0,
+   "label": "registered address email"
+  },
+  {
+   "t": 61.7,
+   "dur": 7.6,
+   "frames": 228,
+   "a_in": 84.9,
+   "a_out": 115.36,
+   "speed": 4,
+   "mute": 1,
+   "label": "typing email + business email"
+  },
+  {
+   "t": 69.3,
+   "dur": 4.9667,
+   "frames": 149,
+   "a_in": 115.36,
+   "a_out": 121.32,
+   "speed": 1.2,
+   "mute": 0,
+   "label": "upload by url"
+  },
+  {
+   "t": 74.2667,
+   "dur": 0.7333,
+   "frames": 22,
+   "a_in": 121.32,
+   "a_out": 123.5,
+   "speed": 3,
+   "mute": 1,
+   "label": ""
+  },
+  {
+   "t": 75.0,
+   "dur": 2.7333,
+   "frames": 82,
+   "a_in": 123.5,
+   "a_out": 126.76,
+   "speed": 1.2,
+   "mute": 0,
+   "label": "link text"
+  },
+  {
+   "t": 77.7333,
+   "dur": 2.0667,
+   "frames": 62,
+   "a_in": 126.76,
+   "a_out": 132.96,
+   "speed": 3,
+   "mute": 1,
+   "label": ""
+  },
+  {
+   "t": 79.8,
+   "dur": 2.7333,
+   "frames": 82,
+   "a_in": 132.96,
+   "a_out": 136.24,
+   "speed": 1.2,
+   "mute": 0,
+   "label": "pilih sesi terdekat"
+  },
+  {
+   "t": 82.5333,
+   "dur": 4.2667,
+   "frames": 128,
+   "a_in": 136.24,
+   "a_out": 153.24,
+   "speed": 4,
+   "mute": 1,
+   "label": ""
+  },
+  {
+   "t": 86.8,
+   "dur": 1.4,
+   "frames": 42,
+   "a_in": 153.24,
+   "a_out": 154.94,
+   "speed": 1.2,
+   "mute": 0,
+   "label": "rumah hijau tu"
+  },
+  {
+   "t": 88.2,
+   "dur": 1.1333,
+   "frames": 34,
+   "a_in": 154.94,
+   "a_out": 158.32,
+   "speed": 3,
+   "mute": 1,
+   "label": ""
+  },
+  {
+   "t": 89.3333,
+   "dur": 1.2333,
+   "frames": 37,
+   "a_in": 158.32,
+   "a_out": 159.78,
+   "speed": 1.2,
+   "mute": 0,
+   "label": "ke URL ni"
+  },
+  {
+   "t": 90.5667,
+   "dur": 1.2333,
+   "frames": 37,
+   "a_in": 159.78,
+   "a_out": 163.5,
+   "speed": 3,
+   "mute": 1,
+   "label": ""
+  },
+  {
+   "t": 91.8,
+   "dur": 4.6333,
+   "frames": 139,
+   "a_in": 163.5,
+   "a_out": 169.06,
+   "speed": 1.2,
+   "mute": 0,
+   "label": "link untuk orang isi"
+  },
+  {
+   "t": 96.4333,
+   "dur": 4.1333,
+   "frames": 124,
+   "a_in": 169.06,
+   "a_out": 189.68,
+   "speed": 5,
+   "mute": 1,
+   "label": "notes search"
+  },
+  {
+   "t": 100.5667,
+   "dur": 4.7,
+   "frames": 141,
+   "a_in": 189.68,
+   "a_out": 195.34,
+   "speed": 1.2,
+   "mute": 0,
+   "label": "ambil link webinar"
+  },
+  {
+   "t": 105.2667,
+   "dur": 0.3,
+   "frames": 9,
+   "a_in": 195.34,
+   "a_out": 195.94,
+   "speed": 2,
+   "mute": 1,
+   "label": ""
+  },
+  {
+   "t": 105.5667,
+   "dur": 1.5333,
+   "frames": 46,
+   "a_in": 195.94,
+   "a_out": 197.78,
+   "speed": 1.2,
+   "mute": 0,
+   "label": "start https"
+  },
+  {
+   "t": 107.1,
+   "dur": 1.1333,
+   "frames": 34,
+   "a_in": 197.78,
+   "a_out": 201.22,
+   "speed": 3,
+   "mute": 1,
+   "label": ""
+  },
+  {
+   "t": 108.2333,
+   "dur": 1.8,
+   "frames": 54,
+   "a_in": 201.22,
+   "a_out": 203.38,
+   "speed": 1.2,
+   "mute": 0,
+   "label": "sampai ID"
+  },
+  {
+   "t": 110.0333,
+   "dur": 0.9333,
+   "frames": 28,
+   "a_in": 203.38,
+   "a_out": 206.14,
+   "speed": 3,
+   "mute": 1,
+   "label": ""
+  },
+  {
+   "t": 110.9667,
+   "dur": 1.1667,
+   "frames": 35,
+   "a_in": 206.14,
+   "a_out": 207.52,
+   "speed": 1.2,
+   "mute": 0,
+   "label": "pastikan https"
+  },
+  {
+   "t": 112.1333,
+   "dur": 2.2333,
+   "frames": 67,
+   "a_in": 207.52,
+   "a_out": 214.2,
+   "speed": 3,
+   "mute": 1,
+   "label": ""
+  },
+  {
+   "t": 114.3667,
+   "dur": 3.2667,
+   "frames": 98,
+   "a_in": 214.2,
+   "a_out": 218.14,
+   "speed": 1.2,
+   "mute": 0,
+   "label": "copy masuk URL"
+  },
+  {
+   "t": 117.6333,
+   "dur": 1.1667,
+   "frames": 35,
+   "a_in": 218.14,
+   "a_out": 221.6,
+   "speed": 3,
+   "mute": 1,
+   "label": ""
+  },
+  {
+   "t": 118.8,
+   "dur": 0.9333,
+   "frames": 28,
+   "a_in": 221.6,
+   "a_out": 222.72,
+   "speed": 1.2,
+   "mute": 0,
+   "label": "kemudian next"
+  },
+  {
+   "t": 119.7333,
+   "dur": 2.4333,
+   "frames": 73,
+   "a_in": 222.72,
+   "a_out": 230.0,
+   "speed": 3,
+   "mute": 1,
+   "label": ""
+  },
+  {
+   "t": 122.1667,
+   "dur": 5.9,
+   "frames": 177,
+   "a_in": 230.0,
+   "a_out": 237.08,
+   "speed": 1.2,
+   "mute": 0,
+   "label": "headline"
+  },
+  {
+   "t": 128.0667,
+   "dur": 3.0,
+   "frames": 90,
+   "a_in": 237.08,
+   "a_out": 249.02,
+   "speed": 4,
+   "mute": 1,
+   "label": ""
+  },
+  {
+   "t": 131.0667,
+   "dur": 4.6,
+   "frames": 138,
+   "a_in": 249.02,
+   "a_out": 254.52,
+   "speed": 1.2,
+   "mute": 0,
+   "label": "description"
+  },
+  {
+   "t": 135.6667,
+   "dur": 1.0,
+   "frames": 30,
+   "a_in": 254.52,
+   "a_out": 257.56,
+   "speed": 3,
+   "mute": 1,
+   "label": ""
+  },
+  {
+   "t": 136.6667,
+   "dur": 5.1667,
+   "frames": 155,
+   "a_in": 257.56,
+   "a_out": 263.78,
+   "speed": 1.2,
+   "mute": 0,
+   "label": "add, website url"
+  },
+  {
+   "t": 141.8333,
+   "dur": 0.4667,
+   "frames": 14,
+   "a_in": 263.78,
+   "a_out": 264.7,
+   "speed": 2,
+   "mute": 1,
+   "label": ""
+  },
+  {
+   "t": 142.3,
+   "dur": 2.2333,
+   "frames": 67,
+   "a_in": 264.7,
+   "a_out": 267.36,
+   "speed": 1.2,
+   "mute": 0,
+   "label": "link webinar"
+  },
+  {
+   "t": 144.5333,
+   "dur": 0.5,
+   "frames": 15,
+   "a_in": 267.36,
+   "a_out": 268.34,
+   "speed": 2,
+   "mute": 1,
+   "label": ""
+  },
+  {
+   "t": 145.0333,
+   "dur": 6.5,
+   "frames": 195,
+   "a_in": 268.34,
+   "a_out": 276.14,
+   "speed": 1.2,
+   "mute": 0,
+   "label": "button text"
+  },
+  {
+   "t": 151.5333,
+   "dur": 5.6667,
+   "frames": 170,
+   "a_in": 276.14,
+   "a_out": 304.4,
+   "speed": 5,
+   "mute": 1,
+   "label": "typing button text + save"
+  },
+  {
+   "t": 157.2,
+   "dur": 1.8667,
+   "frames": 56,
+   "a_in": 304.4,
+   "a_out": 306.64,
+   "speed": 1.2,
+   "mute": 0,
+   "label": "submit"
+  },
+  {
+   "t": 159.0667,
+   "dur": 1.3333,
+   "frames": 40,
+   "a_in": 306.64,
+   "a_out": 309.28,
+   "speed": 2,
+   "mute": 1,
+   "label": ""
+  },
+  {
+   "t": 160.4,
+   "dur": 6.5667,
+   "frames": 197,
+   "a_in": 309.28,
+   "a_out": 317.14,
+   "speed": 1.2,
+   "mute": 0,
+   "label": "in review"
+  },
+  {
+   "t": 166.9667,
+   "dur": 0.8333,
+   "frames": 25,
+   "a_in": 317.14,
+   "a_out": 318.78,
+   "speed": 2,
+   "mute": 1,
+   "label": ""
+  },
+  {
+   "t": 167.8,
+   "dur": 1.0,
+   "frames": 30,
+   "a_in": 318.78,
+   "a_out": 319.96,
+   "speed": 1.2,
+   "mute": 0,
+   "label": "tiktok studio"
+  },
+  {
+   "t": 168.8,
+   "dur": 0.4667,
+   "frames": 14,
+   "a_in": 319.96,
+   "a_out": 320.9,
+   "speed": 2,
+   "mute": 1,
+   "label": ""
+  },
+  {
+   "t": 169.2667,
+   "dur": 4.9667,
+   "frames": 149,
+   "a_in": 320.9,
+   "a_out": 326.86,
+   "speed": 1.2,
+   "mute": 0,
+   "label": "live form"
+  }
+ ]
+}

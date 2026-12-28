@@ -1,0 +1,2441 @@
+[
+{
+"text": "tekan",
+"raw": "Tekan",
+"start": 0.025,
+"end": 0.608,
+"seg": 0,
+"segstart": true,
+"segend": false
+},
+{
+"text": "garis 3",
+"raw": "3",
+"start": 0.608,
+"end": 1.042,
+"seg": 0,
+"segstart": false,
+"segend": false
+},
+{
+"text": "Business",
+"raw": "business",
+"start": 1.1,
+"end": 1.383,
+"seg": 1,
+"segstart": false,
+"segend": false
+},
+{
+"text": "Suite",
+"raw": "suit",
+"start": 1.383,
+"end": 1.817,
+"seg": 1,
+"segstart": false,
+"segend": true
+},
+{
+"text": "pilih",
+"raw": "pilih",
+"start": 1.85,
+"end": 2.333,
+"seg": 2,
+"segstart": false,
+"segend": true
+},
+{
+"text": "Get",
+"raw": "Get",
+"start": 2.333,
+"end": 2.433,
+"seg": 2,
+"segstart": true,
+"segend": false
+},
+{
+"text": "Leads",
+"raw": "leads",
+"start": 2.433,
+"end": 2.7,
+"seg": 2,
+"segstart": false,
+"segend": true
+},
+{
+"text": "untuk",
+"raw": "Untuk",
+"start": 2.767,
+"end": 3.35,
+"seg": 3,
+"segstart": true,
+"segend": false
+},
+{
+"text": "buat",
+"raw": "buat",
+"start": 3.35,
+"end": 3.65,
+"seg": 3,
+"segstart": false,
+"segend": true
+},
+{
+"text": "form",
+"raw": "Form",
+"start": 3.742,
+"end": 4.325,
+"seg": 4,
+"segstart": true,
+"segend": true
+},
+{
+"text": "untuk",
+"raw": "Untuk",
+"start": 4.325,
+"end": 5.142,
+"seg": 4,
+"segstart": true,
+"segend": false
+},
+{
+"text": "masukkan",
+"raw": "masukkan",
+"start": 5.142,
+"end": 5.558,
+"seg": 4,
+"segstart": false,
+"segend": false
+},
+{
+"text": "dekat",
+"raw": "dekat",
+"start": 5.558,
+"end": 5.825,
+"seg": 4,
+"segstart": false,
+"segend": false
+},
+{
+"text": "pin",
+"raw": "pin",
+"start": 5.825,
+"end": 6.108,
+"seg": 4,
+"segstart": false,
+"segend": false
+},
+{
+"text": "live",
+"raw": "live",
+"start": 6.108,
+"end": 6.592,
+"seg": 4,
+"segstart": false,
+"segend": true
+},
+{
+"text": "tekan",
+"raw": "Tekan",
+"start": 7.058,
+"end": 7.642,
+"seg": 6,
+"segstart": true,
+"segend": false
+},
+{
+"text": "garis 3",
+"raw": "3",
+"start": 7.642,
+"end": 8.075,
+"seg": 6,
+"segstart": false,
+"segend": false
+},
+{
+"text": "belah",
+"raw": "Belah",
+"start": 8.075,
+"end": 8.325,
+"seg": 6,
+"segstart": true,
+"segend": false
+},
+{
+"text": "atas",
+"raw": "atas",
+"start": 8.325,
+"end": 8.525,
+"seg": 6,
+"segstart": false,
+"segend": false
+},
+{
+"text": "ni",
+"raw": "ni",
+"start": 8.525,
+"end": 8.608,
+"seg": 6,
+"segstart": false,
+"segend": false
+},
+{
+"text": "hujung",
+"raw": "ujung",
+"start": 8.608,
+"end": 8.892,
+"seg": 6,
+"segstart": false,
+"segend": false
+},
+{
+"text": "screen",
+"raw": "screen",
+"start": 8.892,
+"end": 9.075,
+"seg": 6,
+"segstart": false,
+"segend": false
+},
+{
+"text": "kanan",
+"raw": "kanan",
+"start": 9.075,
+"end": 9.558,
+"seg": 6,
+"segstart": false,
+"segend": true
+},
+{
+"text": "kemudian",
+"raw": "Kemudian",
+"start": 9.558,
+"end": 10.408,
+"seg": 6,
+"segstart": true,
+"segend": false
+},
+{
+"text": "tekan",
+"raw": "tekan",
+"start": 10.408,
+"end": 10.608,
+"seg": 6,
+"segstart": false,
+"segend": false
+},
+{
+"text": "Business",
+"raw": "business",
+"start": 10.608,
+"end": 10.892,
+"seg": 6,
+"segstart": false,
+"segend": false
+},
+{
+"text": "Suite",
+"raw": "suit",
+"start": 10.892,
+"end": 11.325,
+"seg": 6,
+"segstart": false,
+"segend": true
+},
+{
+"text": "lepas",
+"raw": "Lepas",
+"start": 11.992,
+"end": 12.575,
+"seg": 6,
+"segstart": true,
+"segend": false
+},
+{
+"text": "tu",
+"raw": "tu",
+"start": 12.575,
+"end": 12.658,
+"seg": 6,
+"segstart": false,
+"segend": false
+},
+{
+"text": "pilih",
+"raw": "pilih",
+"start": 12.658,
+"end": 13.142,
+"seg": 6,
+"segstart": false,
+"segend": true
+},
+{
+"text": "Get",
+"raw": "Get",
+"start": 13.142,
+"end": 13.242,
+"seg": 6,
+"segstart": true,
+"segend": false
+},
+{
+"text": "Leads",
+"raw": "leads",
+"start": 13.242,
+"end": 13.508,
+"seg": 6,
+"segstart": false,
+"segend": true
+},
+{
+"text": "nampak",
+"raw": "Nampak",
+"start": 14.283,
+"end": 14.867,
+"seg": 8,
+"segstart": true,
+"segend": false
+},
+{
+"text": "tak",
+"raw": "tak",
+"start": 14.867,
+"end": 14.967,
+"seg": 8,
+"segstart": false,
+"segend": false
+},
+{
+"text": "perkataan",
+"raw": "perkataan",
+"start": 14.967,
+"end": 15.267,
+"seg": 8,
+"segstart": false,
+"segend": true
+},
+{
+"text": "hujung",
+"raw": "Ujung",
+"start": 15.267,
+"end": 16.117,
+"seg": 8,
+"segstart": true,
+"segend": false
+},
+{
+"text": "belah",
+"raw": "belah",
+"start": 16.117,
+"end": 16.5,
+"seg": 8,
+"segstart": false,
+"segend": true
+},
+{
+"text": "kanan",
+"raw": "Kanan",
+"start": 16.5,
+"end": 17.267,
+"seg": 8,
+"segstart": true,
+"segend": false
+},
+{
+"text": "screen",
+"raw": "screen",
+"start": 17.267,
+"end": 17.4,
+"seg": 8,
+"segstart": false,
+"segend": false
+},
+{
+"text": "kita",
+"raw": "kita",
+"start": 17.4,
+"end": 17.617,
+"seg": 8,
+"segstart": false,
+"segend": false
+},
+{
+"text": "ni",
+"raw": "ni",
+"start": 17.617,
+"end": 17.767,
+"seg": 8,
+"segstart": false,
+"segend": false
+},
+{
+"text": "ada",
+"raw": "ada",
+"start": 17.767,
+"end": 17.867,
+"seg": 8,
+"segstart": false,
+"segend": false
+},
+{
+"text": "tambah",
+"raw": "tambah",
+"start": 17.867,
+"end": 18.2,
+"seg": 8,
+"segstart": false,
+"segend": false
+},
+{
+"text": "ni",
+"raw": "ni",
+"start": 18.2,
+"end": 18.25,
+"seg": 8,
+"segstart": false,
+"segend": true
+},
+{
+"text": "baru",
+"raw": "Baru",
+"start": 18.25,
+"end": 18.667,
+"seg": 8,
+"segstart": true,
+"segend": false
+},
+{
+"text": "jadi",
+"raw": "jadi",
+"start": 18.667,
+"end": 18.767,
+"seg": 8,
+"segstart": false,
+"segend": false
+},
+{
+"text": "macam",
+"raw": "macam",
+"start": 18.767,
+"end": 18.95,
+"seg": 8,
+"segstart": false,
+"segend": false
+},
+{
+"text": "ni",
+"raw": "ni",
+"start": 18.95,
+"end": 19.133,
+"seg": 8,
+"segstart": false,
+"segend": true
+},
+{
+"text": "lepas",
+"raw": "Lepas",
+"start": 19.467,
+"end": 19.758,
+"seg": 10,
+"segstart": true,
+"segend": false
+},
+{
+"text": "tu",
+"raw": "tu",
+"start": 19.758,
+"end": 19.842,
+"seg": 10,
+"segstart": false,
+"segend": false
+},
+{
+"text": "namakan",
+"raw": "namakan",
+"start": 19.842,
+"end": 20.275,
+"seg": 10,
+"segstart": false,
+"segend": true
+},
+{
+"text": "form",
+"raw": "Form",
+"start": 20.275,
+"end": 21.108,
+"seg": 10,
+"segstart": true,
+"segend": false
+},
+{
+"text": "name",
+"raw": "name",
+"start": 21.108,
+"end": 21.325,
+"seg": 10,
+"segstart": false,
+"segend": false
+},
+{
+"text": "kita",
+"raw": "kita",
+"start": 21.325,
+"end": 21.575,
+"seg": 10,
+"segstart": false,
+"segend": true
+},
+{
+"text": "mudahnya",
+"raw": "Mudahnya",
+"start": 22.083,
+"end": 22.667,
+"seg": 12,
+"segstart": true,
+"segend": false
+},
+{
+"text": "nak",
+"raw": "nak",
+"start": 22.667,
+"end": 22.983,
+"seg": 12,
+"segstart": false,
+"segend": false
+},
+{
+"text": "bagi",
+"raw": "bagi",
+"start": 22.983,
+"end": 23.4,
+"seg": 12,
+"segstart": false,
+"segend": false
+},
+{
+"text": "nampak",
+"raw": "nampak",
+"start": 23.4,
+"end": 23.75,
+"seg": 12,
+"segstart": false,
+"segend": true
+},
+{
+"text": "audience",
+"raw": "Audience",
+"start": 23.75,
+"end": 24.517,
+"seg": 12,
+"segstart": true,
+"segend": false
+},
+{
+"text": "kita",
+"raw": "kita",
+"start": 24.517,
+"end": 24.833,
+"seg": 12,
+"segstart": false,
+"segend": false
+},
+{
+"text": "faham",
+"raw": "faham",
+"start": 24.833,
+"end": 25.533,
+"seg": 12,
+"segstart": false,
+"segend": true
+},
+{
+"text": "Affiliate",
+"raw": "Affiliate",
+"start": 25.533,
+"end": 26.05,
+"seg": 12,
+"segstart": true,
+"segend": false
+},
+{
+"text": "telco",
+"raw": "telco",
+"start": 26.05,
+"end": 26.267,
+"seg": 12,
+"segstart": false,
+"segend": false
+},
+{
+"text": "lah",
+"raw": "lah",
+"start": 26.267,
+"end": 26.483,
+"seg": 12,
+"segstart": false,
+"segend": true
+},
+{
+"text": "Affiliate",
+"raw": "Affiliate",
+"start": 26.483,
+"end": 28.017,
+"seg": 12,
+"segstart": true,
+"segend": true
+},
+{
+"text": "Telco",
+"raw": "Telco",
+"start": 28.017,
+"end": 29.533,
+"seg": 12,
+"segstart": true,
+"segend": true
+},
+{
+"text": "itu",
+"raw": "Itu",
+"start": 29.533,
+"end": 30.05,
+"seg": 13,
+"segstart": true,
+"segend": false
+},
+{
+"text": "dekat",
+"raw": "dekat",
+"start": 30.05,
+"end": 30.967,
+"seg": 13,
+"segstart": false,
+"segend": false
+},
+{
+"text": "bahagian",
+"raw": "bahagian",
+"start": 30.967,
+"end": 31.25,
+"seg": 13,
+"segstart": false,
+"segend": false
+},
+{
+"text": "Language",
+"raw": "language",
+"start": 31.25,
+"end": 31.5,
+"seg": 13,
+"segstart": false,
+"segend": true
+},
+{
+"text": "jadikan",
+"raw": "Jadikan",
+"start": 31.5,
+"end": 31.933,
+"seg": 13,
+"segstart": true,
+"segend": false
+},
+{
+"text": "bahasa",
+"raw": "bahasa",
+"start": 31.933,
+"end": 32.633,
+"seg": 13,
+"segstart": false,
+"segend": false
+},
+{
+"text": "Melayu",
+"raw": "Melayu",
+"start": 32.633,
+"end": 33.267,
+"seg": 13,
+"segstart": false,
+"segend": true
+},
+{
+"text": "Melayu",
+"raw": "Melayu",
+"start": 33.267,
+"end": 33.933,
+"seg": 13,
+"segstart": true,
+"segend": true
+},
+{
+"text": "pergi",
+"raw": "Pergi",
+"start": 34.3,
+"end": 34.85,
+"seg": 15,
+"segstart": true,
+"segend": false
+},
+{
+"text": "ke",
+"raw": "ke",
+"start": 34.85,
+"end": 35.05,
+"seg": 15,
+"segstart": false,
+"segend": false
+},
+{
+"text": "next",
+"raw": "next",
+"start": 35.05,
+"end": 35.35,
+"seg": 15,
+"segstart": false,
+"segend": true
+},
+{
+"text": "Purpose",
+"raw": "Purpose",
+"start": 35.35,
+"end": 36.533,
+"seg": 15,
+"segstart": true,
+"segend": false
+},
+{
+"text": "Statement",
+"raw": "statement",
+"start": 36.533,
+"end": 36.75,
+"seg": 15,
+"segstart": false,
+"segend": false
+},
+{
+"text": "pun",
+"raw": "pun",
+"start": 36.75,
+"end": 37.017,
+"seg": 15,
+"segstart": false,
+"segend": false
+},
+{
+"text": "boleh",
+"raw": "boleh",
+"start": 37.017,
+"end": 37.633,
+"seg": 15,
+"segstart": false,
+"segend": false
+},
+{
+"text": "nak",
+"raw": "nak",
+"start": 37.633,
+"end": 37.8,
+"seg": 15,
+"segstart": false,
+"segend": false
+},
+{
+"text": "buat",
+"raw": "buat",
+"start": 37.8,
+"end": 37.983,
+"seg": 15,
+"segstart": false,
+"segend": true
+},
+{
+"text": "ni",
+"raw": "Ni",
+"start": 38.8,
+"end": 39.067,
+"seg": 17,
+"segstart": true,
+"segend": false
+},
+{
+"text": "pun",
+"raw": "pun",
+"start": 39.067,
+"end": 39.217,
+"seg": 17,
+"segstart": false,
+"segend": false
+},
+{
+"text": "boleh",
+"raw": "boleh",
+"start": 39.217,
+"end": 39.433,
+"seg": 17,
+"segstart": false,
+"segend": true
+},
+{
+"text": "sharing",
+"raw": "Sharing",
+"start": 39.433,
+"end": 40.017,
+"seg": 17,
+"segstart": true,
+"segend": false
+},
+{
+"text": "percuma",
+"raw": "percuma",
+"start": 40.017,
+"end": 41.217,
+"seg": 17,
+"segstart": false,
+"segend": true
+},
+{
+"text": "kemudian",
+"raw": "Kemudian",
+"start": 44.883,
+"end": 45.55,
+"seg": 19,
+"segstart": true,
+"segend": false
+},
+{
+"text": "dekat",
+"raw": "dekat",
+"start": 45.55,
+"end": 45.733,
+"seg": 19,
+"segstart": false,
+"segend": false
+},
+{
+"text": "bahagian",
+"raw": "bahagian",
+"start": 45.733,
+"end": 46.15,
+"seg": 19,
+"segstart": false,
+"segend": false
+},
+{
+"text": "Personal",
+"raw": "personal",
+"start": 46.15,
+"end": 46.383,
+"seg": 19,
+"segstart": false,
+"segend": false
+},
+{
+"text": "Information",
+"raw": "information",
+"start": 46.383,
+"end": 46.767,
+"seg": 19,
+"segstart": false,
+"segend": true
+},
+{
+"text": "jadi",
+"raw": "Jadi",
+"start": 46.767,
+"end": 47.967,
+"seg": 19,
+"segstart": true,
+"segend": true
+},
+{
+"text": "tukar",
+"raw": "Tukar",
+"start": 47.967,
+"end": 48.833,
+"seg": 19,
+"segstart": true,
+"segend": false
+},
+{
+"text": "kepada",
+"raw": "kepada",
+"start": 48.833,
+"end": 49.017,
+"seg": 19,
+"segstart": false,
+"segend": false
+},
+{
+"text": "name",
+"raw": "name",
+"start": 49.017,
+"end": 49.367,
+"seg": 19,
+"segstart": false,
+"segend": false
+},
+{
+"text": "sahaja",
+"raw": "sahaja",
+"start": 49.367,
+"end": 49.633,
+"seg": 19,
+"segstart": false,
+"segend": true
+},
+{
+"text": "sebab",
+"raw": "Sebab",
+"start": 49.633,
+"end": 49.867,
+"seg": 19,
+"segstart": true,
+"segend": false
+},
+{
+"text": "nanti",
+"raw": "nanti",
+"start": 49.867,
+"end": 50.217,
+"seg": 19,
+"segstart": false,
+"segend": false
+},
+{
+"text": "kalau",
+"raw": "kalau",
+"start": 50.217,
+"end": 50.367,
+"seg": 19,
+"segstart": false,
+"segend": true
+},
+{
+"text": "tick",
+"raw": "Tick",
+"start": 50.367,
+"end": 51.65,
+"seg": 19,
+"segstart": true,
+"segend": false
+},
+{
+"text": "banyak-banyak",
+"raw": "-banyak",
+"start": 51.65,
+"end": 52.033,
+"seg": 19,
+"segstart": false,
+"segend": false
+},
+{
+"text": "nanti",
+"raw": "Nanti",
+"start": 52.033,
+"end": 52.3,
+"seg": 19,
+"segstart": true,
+"segend": false
+},
+{
+"text": "orang",
+"raw": "orang",
+"start": 52.3,
+"end": 52.483,
+"seg": 19,
+"segstart": false,
+"segend": true
+},
+{
+"text": "orang",
+"raw": "Orang",
+"start": 52.483,
+"end": 53.3,
+"seg": 19,
+"segstart": true,
+"segend": true
+},
+{
+"text": "malas",
+"raw": "Malas",
+"start": 53.3,
+"end": 54.05,
+"seg": 19,
+"segstart": true,
+"segend": false
+},
+{
+"text": "kan",
+"raw": "kan",
+"start": 54.05,
+"end": 54.183,
+"seg": 19,
+"segstart": false,
+"segend": true
+},
+{
+"text": "so",
+"raw": "So",
+"start": 54.183,
+"end": 54.533,
+"seg": 19,
+"segstart": true,
+"segend": true
+},
+{
+"text": "pilih",
+"raw": "Pilih",
+"start": 54.533,
+"end": 55.3,
+"seg": 19,
+"segstart": true,
+"segend": false
+},
+{
+"text": "bahagian",
+"raw": "bagian",
+"start": 55.3,
+"end": 55.55,
+"seg": 19,
+"segstart": false,
+"segend": false
+},
+{
+"text": "tick",
+"raw": "tip",
+"start": 55.55,
+"end": 55.733,
+"seg": 19,
+"segstart": false,
+"segend": true
+},
+{
+"text": "bagian",
+"raw": "Bagian",
+"start": 55.733,
+"end": 55.967,
+"seg": 19,
+"segstart": true,
+"segend": false
+},
+{
+"text": "name",
+"raw": "name",
+"start": 55.967,
+"end": 56.133,
+"seg": 19,
+"segstart": false,
+"segend": false
+},
+{
+"text": "je",
+"raw": "je",
+"start": 56.133,
+"end": 56.283,
+"seg": 19,
+"segstart": false,
+"segend": true
+},
+{
+"text": "done",
+"raw": "Done",
+"start": 56.283,
+"end": 56.617,
+"seg": 19,
+"segstart": true,
+"segend": true
+},
+{
+"text": "dekat",
+"raw": "Dekat",
+"start": 57.433,
+"end": 57.783,
+"seg": 21,
+"segstart": true,
+"segend": false
+},
+{
+"text": "bahagian",
+"raw": "bagian",
+"start": 57.783,
+"end": 58.033,
+"seg": 21,
+"segstart": false,
+"segend": false
+},
+{
+"text": "Registered",
+"raw": "register",
+"start": 58.033,
+"end": 58.35,
+"seg": 21,
+"segstart": false,
+"segend": false
+},
+{
+"text": "Address",
+"raw": "address",
+"start": 58.35,
+"end": 58.767,
+"seg": 21,
+"segstart": false,
+"segend": false
+},
+{
+"text": "ni",
+"raw": "ni",
+"start": 58.767,
+"end": 58.95,
+"seg": 21,
+"segstart": false,
+"segend": true
+},
+{
+"text": "masukkan",
+"raw": "Masukkan",
+"start": 58.95,
+"end": 59.433,
+"seg": 21,
+"segstart": true,
+"segend": false
+},
+{
+"text": "email",
+"raw": "email",
+"start": 59.433,
+"end": 59.767,
+"seg": 21,
+"segstart": false,
+"segend": false
+},
+{
+"text": "kita",
+"raw": "kita",
+"start": 59.767,
+"end": 60.2,
+"seg": 21,
+"segstart": false,
+"segend": true
+},
+{
+"text": "ok",
+"raw": "Ok",
+"start": 60.2,
+"end": 60.967,
+"seg": 21,
+"segstart": true,
+"segend": true
+},
+{
+"text": "email",
+"raw": "Email",
+"start": 60.967,
+"end": 61.2,
+"seg": 21,
+"segstart": true,
+"segend": false
+},
+{
+"text": "masing-masing",
+"raw": "-masing",
+"start": 61.2,
+"end": 61.7,
+"seg": 21,
+"segstart": false,
+"segend": false
+},
+{
+"text": "ok",
+"raw": "Ok,",
+"start": 69.3,
+"end": 69.867,
+"seg": 23,
+"segstart": true,
+"segend": false
+},
+{
+"text": "kemudian",
+"raw": "kemudian",
+"start": 69.867,
+"end": 70.433,
+"seg": 23,
+"segstart": false,
+"segend": true
+},
+{
+"text": "dekat",
+"raw": "Dekat",
+"start": 70.433,
+"end": 71.133,
+"seg": 23,
+"segstart": true,
+"segend": false
+},
+{
+"text": "bahagian",
+"raw": "bahagian",
+"start": 71.133,
+"end": 71.717,
+"seg": 23,
+"segstart": false,
+"segend": true
+},
+{
+"text": "Uploaded",
+"raw": "Upload",
+"start": 71.717,
+"end": 72.7,
+"seg": 23,
+"segstart": true,
+"segend": false
+},
+{
+"text": "by",
+"raw": "by",
+"start": 72.7,
+"end": 72.833,
+"seg": 23,
+"segstart": false,
+"segend": false
+},
+{
+"text": "ni",
+"raw": "ni",
+"start": 72.833,
+"end": 73.033,
+"seg": 23,
+"segstart": false,
+"segend": true
+},
+{
+"text": "pilih",
+"raw": "Pilih",
+"start": 73.033,
+"end": 73.683,
+"seg": 23,
+"segstart": true,
+"segend": false
+},
+{
+"text": "URL",
+"raw": "url",
+"start": 73.683,
+"end": 74.267,
+"seg": 23,
+"segstart": false,
+"segend": true
+},
+{
+"text": "lepas",
+"raw": "Lepas",
+"start": 75.0,
+"end": 75.5,
+"seg": 25,
+"segstart": true,
+"segend": false
+},
+{
+"text": "tu",
+"raw": "tu",
+"start": 75.5,
+"end": 75.583,
+"seg": 25,
+"segstart": false,
+"segend": false
+},
+{
+"text": "namakan",
+"raw": "namakan",
+"start": 75.583,
+"end": 75.983,
+"seg": 25,
+"segstart": false,
+"segend": false
+},
+{
+"text": "link",
+"raw": "link",
+"start": 75.983,
+"end": 76.3,
+"seg": 25,
+"segstart": false,
+"segend": false
+},
+{
+"text": "text",
+"raw": "text",
+"start": 76.3,
+"end": 76.55,
+"seg": 25,
+"segstart": false,
+"segend": false
+},
+{
+"text": "siap-siap",
+"raw": "-siap",
+"start": 76.55,
+"end": 77.017,
+"seg": 25,
+"segstart": false,
+"segend": false
+},
+{
+"text": "kan",
+"raw": "Kan",
+"start": 77.017,
+"end": 77.717,
+"seg": 25,
+"segstart": true,
+"segend": true
+},
+{
+"text": "pilih",
+"raw": "Pilih",
+"start": 79.8,
+"end": 80.183,
+"seg": 27,
+"segstart": true,
+"segend": false
+},
+{
+"text": "sesi",
+"raw": "sesi",
+"start": 80.183,
+"end": 80.433,
+"seg": 27,
+"segstart": false,
+"segend": true
+},
+{
+"text": "terdekat",
+"raw": "Terdekat",
+"start": 81.533,
+"end": 82.533,
+"seg": 27,
+"segstart": true,
+"segend": true
+},
+{
+"text": "rumah",
+"raw": "Rumah",
+"start": 86.8,
+"end": 87.75,
+"seg": 29,
+"segstart": true,
+"segend": false
+},
+{
+"text": "hijau",
+"raw": "hijau",
+"start": 87.75,
+"end": 88.05,
+"seg": 29,
+"segstart": false,
+"segend": false
+},
+{
+"text": "tu",
+"raw": "tu",
+"start": 88.05,
+"end": 88.217,
+"seg": 29,
+"segstart": false,
+"segend": true
+},
+{
+"text": "ke",
+"raw": "Ke",
+"start": 89.333,
+"end": 90.0,
+"seg": 31,
+"segstart": true,
+"segend": false
+},
+{
+"text": "URL",
+"raw": "URL",
+"start": 90.0,
+"end": 90.267,
+"seg": 31,
+"segstart": false,
+"segend": false
+},
+{
+"text": "ni",
+"raw": "ni",
+"start": 90.267,
+"end": 90.55,
+"seg": 31,
+"segstart": false,
+"segend": true
+},
+{
+"text": "link",
+"raw": "Link",
+"start": 91.8,
+"end": 93.183,
+"seg": 33,
+"segstart": true,
+"segend": false
+},
+{
+"text": "untuk",
+"raw": "untuk",
+"start": 93.183,
+"end": 93.567,
+"seg": 33,
+"segstart": false,
+"segend": false
+},
+{
+"text": "orang",
+"raw": "orang",
+"start": 93.567,
+"end": 93.817,
+"seg": 33,
+"segstart": false,
+"segend": false
+},
+{
+"text": "isi",
+"raw": "isi",
+"start": 93.817,
+"end": 94.317,
+"seg": 33,
+"segstart": false,
+"segend": true
+},
+{
+"text": "iaitu",
+"raw": "Iaitu",
+"start": 94.317,
+"end": 94.733,
+"seg": 33,
+"segstart": true,
+"segend": false
+},
+{
+"text": "link",
+"raw": "link",
+"start": 94.733,
+"end": 95.133,
+"seg": 33,
+"segstart": false,
+"segend": true
+},
+{
+"text": "ID",
+"raw": "ID",
+"start": 95.133,
+"end": 95.75,
+"seg": 33,
+"segstart": true,
+"segend": false
+},
+{
+"text": "masing-masing",
+"raw": "-masing",
+"start": 95.75,
+"end": 96.433,
+"seg": 33,
+"segstart": false,
+"segend": false
+},
+{
+"text": "ambil",
+"raw": "Ambil",
+"start": 100.567,
+"end": 101.05,
+"seg": 35,
+"segstart": true,
+"segend": false
+},
+{
+"text": "masing-masing",
+"raw": "-masing",
+"start": 101.05,
+"end": 101.467,
+"seg": 35,
+"segstart": false,
+"segend": false
+},
+{
+"text": "webinar",
+"raw": "webinar",
+"start": 101.467,
+"end": 101.667,
+"seg": 35,
+"segstart": false,
+"segend": false
+},
+{
+"text": "punya",
+"raw": "punya",
+"start": 101.667,
+"end": 102.033,
+"seg": 35,
+"segstart": false,
+"segend": true
+},
+{
+"text": "ambil",
+"raw": "Ambil",
+"start": 102.85,
+"end": 103.517,
+"seg": 35,
+"segstart": true,
+"segend": false
+},
+{
+"text": "dekat",
+"raw": "dekat",
+"start": 103.517,
+"end": 103.75,
+"seg": 35,
+"segstart": false,
+"segend": false
+},
+{
+"text": "web",
+"raw": "web",
+"start": 103.75,
+"end": 104.017,
+"seg": 35,
+"segstart": false,
+"segend": true
+},
+{
+"text": "macam",
+"raw": "Macam",
+"start": 104.017,
+"end": 104.45,
+"seg": 35,
+"segstart": true,
+"segend": false
+},
+{
+"text": "ni",
+"raw": "ni",
+"start": 104.45,
+"end": 104.533,
+"seg": 35,
+"segstart": false,
+"segend": false
+},
+{
+"text": "saya",
+"raw": "saya",
+"start": 104.533,
+"end": 104.65,
+"seg": 35,
+"segstart": false,
+"segend": false
+},
+{
+"text": "dah",
+"raw": "dah",
+"start": 104.65,
+"end": 104.817,
+"seg": 35,
+"segstart": false,
+"segend": false
+},
+{
+"text": "save",
+"raw": "save",
+"start": 104.817,
+"end": 104.983,
+"seg": 35,
+"segstart": false,
+"segend": false
+},
+{
+"text": "siap-siap",
+"raw": "-siap",
+"start": 104.983,
+"end": 105.283,
+"seg": 35,
+"segstart": false,
+"segend": false
+},
+{
+"text": "start",
+"raw": "Start",
+"start": 105.567,
+"end": 105.933,
+"seg": 37,
+"segstart": true,
+"segend": false
+},
+{
+"text": "https://",
+"raw": "HTTPS",
+"start": 105.933,
+"end": 107.1,
+"seg": 37,
+"segstart": false,
+"segend": true
+},
+{
+"text": "sampai",
+"raw": "Sampai",
+"start": 108.233,
+"end": 108.9,
+"seg": 39,
+"segstart": true,
+"segend": false
+},
+{
+"text": "ID",
+"raw": "ID",
+"start": 108.9,
+"end": 109.183,
+"seg": 39,
+"segstart": false,
+"segend": false
+},
+{
+"text": "kita",
+"raw": "kita",
+"start": 109.183,
+"end": 109.433,
+"seg": 39,
+"segstart": false,
+"segend": false
+},
+{
+"text": "yang",
+"raw": "yang",
+"start": 109.433,
+"end": 109.583,
+"seg": 39,
+"segstart": false,
+"segend": false
+},
+{
+"text": "belakang",
+"raw": "belakang",
+"start": 109.583,
+"end": 109.917,
+"seg": 39,
+"segstart": false,
+"segend": false
+},
+{
+"text": "ni",
+"raw": "ni",
+"start": 109.917,
+"end": 110.033,
+"seg": 39,
+"segstart": false,
+"segend": true
+},
+{
+"text": "pastikan",
+"raw": "pastikan",
+"start": 110.967,
+"end": 111.3,
+"seg": 41,
+"segstart": true,
+"segend": false
+},
+{
+"text": "ada",
+"raw": "ada",
+"start": 111.3,
+"end": 111.533,
+"seg": 41,
+"segstart": false,
+"segend": false
+},
+{
+"text": "https://",
+"raw": "HTTPS",
+"start": 111.533,
+"end": 112.117,
+"seg": 41,
+"segstart": false,
+"segend": true
+},
+{
+"text": "tu",
+"raw": "tu",
+"start": 114.367,
+"end": 115.2,
+"seg": 43,
+"segstart": true,
+"segend": false
+},
+{
+"text": "copy",
+"raw": "copy",
+"start": 115.2,
+"end": 115.5,
+"seg": 43,
+"segstart": false,
+"segend": true
+},
+{
+"text": "masukkan",
+"raw": "masukkan",
+"start": 115.5,
+"end": 116.15,
+"seg": 43,
+"segstart": true,
+"segend": false
+},
+{
+"text": "dekat",
+"raw": "dekat",
+"start": 116.15,
+"end": 116.483,
+"seg": 43,
+"segstart": false,
+"segend": true
+},
+{
+"text": "kita",
+"raw": "kita",
+"start": 116.483,
+"end": 116.967,
+"seg": 43,
+"segstart": true,
+"segend": false
+},
+{
+"text": "punya",
+"raw": "punya",
+"start": 116.967,
+"end": 117.233,
+"seg": 43,
+"segstart": false,
+"segend": true
+},
+{
+"text": "URL",
+"raw": "URL",
+"start": 117.233,
+"end": 117.65,
+"seg": 43,
+"segstart": true,
+"segend": true
+},
+{
+"text": "kemudian",
+"raw": "kemudian",
+"start": 118.8,
+"end": 119.4,
+"seg": 45,
+"segstart": true,
+"segend": true
+},
+{
+"text": "next",
+"raw": "next",
+"start": 119.4,
+"end": 119.733,
+"seg": 45,
+"segstart": true,
+"segend": true
+},
+{
+"text": "pilih",
+"raw": "pilih",
+"start": 122.167,
+"end": 122.767,
+"seg": 47,
+"segstart": true,
+"segend": true
+},
+{
+"text": "sesi",
+"raw": "sesi",
+"start": 123.35,
+"end": 123.667,
+"seg": 47,
+"segstart": true,
+"segend": true
+},
+{
+"text": "special",
+"raw": "special",
+"start": 124.7,
+"end": 125.3,
+"seg": 47,
+"segstart": true,
+"segend": true
+},
+{
+"text": "anda",
+"raw": "anda",
+"start": 125.3,
+"end": 126.933,
+"seg": 47,
+"segstart": true,
+"segend": false
+},
+{
+"text": "di",
+"raw": "di",
+"start": 126.933,
+"end": 127.617,
+"seg": 47,
+"segstart": false,
+"segend": false
+},
+{
+"text": "sini",
+"raw": "sini",
+"start": 127.617,
+"end": 128.067,
+"seg": 47,
+"segstart": false,
+"segend": true
+},
+{
+"text": "pastikan",
+"raw": "pastikan",
+"start": 131.067,
+"end": 131.967,
+"seg": 49,
+"segstart": true,
+"segend": true
+},
+{
+"text": "pilih",
+"raw": "pilih",
+"start": 131.967,
+"end": 133.0,
+"seg": 49,
+"segstart": true,
+"segend": false
+},
+{
+"text": "sesi",
+"raw": "sesi",
+"start": 133.0,
+"end": 133.917,
+"seg": 49,
+"segstart": false,
+"segend": true
+},
+{
+"text": "terdekat",
+"raw": "terdekat",
+"start": 133.917,
+"end": 135.65,
+"seg": 49,
+"segstart": true,
+"segend": true
+},
+{
+"text": "tekan",
+"raw": "tekan",
+"start": 136.667,
+"end": 137.567,
+"seg": 51,
+"segstart": false,
+"segend": false
+},
+{
+"text": "Add",
+"raw": "add",
+"start": 137.567,
+"end": 137.783,
+"seg": 51,
+"segstart": false,
+"segend": true
+},
+{
+"text": "ok",
+"raw": "ok,",
+"start": 137.783,
+"end": 138.583,
+"seg": 51,
+"segstart": true,
+"segend": false
+},
+{
+"text": "website",
+"raw": "website",
+"start": 138.6,
+"end": 138.967,
+"seg": 51,
+"segstart": false,
+"segend": true
+},
+{
+"text": "ok",
+"raw": "ok,",
+"start": 138.967,
+"end": 139.317,
+"seg": 51,
+"segstart": true,
+"segend": false
+},
+{
+"text": "sama",
+"raw": "sama",
+"start": 139.417,
+"end": 139.6,
+"seg": 51,
+"segstart": false,
+"segend": false
+},
+{
+"text": "juga",
+"raw": "juga",
+"start": 139.6,
+"end": 140.117,
+"seg": 51,
+"segstart": false,
+"segend": true
+},
+{
+"text": "dekat",
+"raw": "dekat",
+"start": 140.117,
+"end": 140.25,
+"seg": 51,
+"segstart": true,
+"segend": false
+},
+{
+"text": "website",
+"raw": "website",
+"start": 140.25,
+"end": 140.983,
+"seg": 51,
+"segstart": false,
+"segend": false
+},
+{
+"text": "URL",
+"raw": "url",
+"start": 140.983,
+"end": 141.717,
+"seg": 51,
+"segstart": false,
+"segend": false
+},
+{
+"text": "ni",
+"raw": "ni",
+"start": 141.717,
+"end": 141.85,
+"seg": 51,
+"segstart": false,
+"segend": true
+},
+{
+"text": "masukkan",
+"raw": "masukkan",
+"start": 142.3,
+"end": 142.933,
+"seg": 53,
+"segstart": true,
+"segend": true
+},
+{
+"text": "kita",
+"raw": "kita",
+"start": 142.933,
+"end": 143.367,
+"seg": 53,
+"segstart": true,
+"segend": false
+},
+{
+"text": "punya",
+"raw": "punya",
+"start": 143.367,
+"end": 143.683,
+"seg": 53,
+"segstart": false,
+"segend": false
+},
+{
+"text": "link",
+"raw": "link",
+"start": 143.683,
+"end": 144.033,
+"seg": 53,
+"segstart": false,
+"segend": true
+},
+{
+"text": "webinar",
+"raw": "webinar,",
+"start": 144.033,
+"end": 144.517,
+"seg": 53,
+"segstart": true,
+"segend": true
+},
+{
+"text": "lepas",
+"raw": "lepas",
+"start": 145.033,
+"end": 145.483,
+"seg": 55,
+"segstart": false,
+"segend": false
+},
+{
+"text": "tu",
+"raw": "tu",
+"start": 145.483,
+"end": 145.667,
+"seg": 55,
+"segstart": false,
+"segend": false
+},
+{
+"text": "button",
+"raw": "button",
+"start": 145.667,
+"end": 145.867,
+"seg": 55,
+"segstart": false,
+"segend": false
+},
+{
+"text": "text",
+"raw": "text",
+"start": 145.867,
+"end": 146.15,
+"seg": 55,
+"segstart": false,
+"segend": true
+},
+{
+"text": "ni",
+"raw": "ni,",
+"start": 146.15,
+"end": 146.317,
+"seg": 55,
+"segstart": true,
+"segend": false
+},
+{
+"text": "sekali",
+"raw": "sekali",
+"start": 146.35,
+"end": 147.017,
+"seg": 55,
+"segstart": false,
+"segend": false
+},
+{
+"text": "lagi",
+"raw": "lagi",
+"start": 147.017,
+"end": 147.267,
+"seg": 55,
+"segstart": false,
+"segend": false
+},
+{
+"text": "buat",
+"raw": "buat",
+"start": 147.267,
+"end": 147.5,
+"seg": 55,
+"segstart": false,
+"segend": true
+},
+{
+"text": "tajuk",
+"raw": "tajuk",
+"start": 147.5,
+"end": 147.767,
+"seg": 55,
+"segstart": true,
+"segend": false
+},
+{
+"text": "yang",
+"raw": "yang",
+"start": 147.767,
+"end": 147.85,
+"seg": 55,
+"segstart": false,
+"segend": false
+},
+{
+"text": "sama",
+"raw": "sama,",
+"start": 147.85,
+"end": 148.033,
+"seg": 55,
+"segstart": false,
+"segend": false
+},
+{
+"text": "pilih",
+"raw": "pilih",
+"start": 148.183,
+"end": 149.25,
+"seg": 55,
+"segstart": false,
+"segend": true
+},
+{
+"text": "special",
+"raw": "special",
+"start": 149.25,
+"end": 150.5,
+"seg": 55,
+"segstart": true,
+"segend": true
+},
+{
+"text": "sesi",
+"raw": "sesi",
+"start": 150.5,
+"end": 151.533,
+"seg": 55,
+"segstart": true,
+"segend": true
+},
+{
+"text": "ok",
+"raw": "Ok,",
+"start": 157.2,
+"end": 157.383,
+"seg": 57,
+"segstart": true,
+"segend": false
+},
+{
+"text": "lepas",
+"raw": "lepas",
+"start": 157.467,
+"end": 157.65,
+"seg": 57,
+"segstart": false,
+"segend": false
+},
+{
+"text": "dah",
+"raw": "dah",
+"start": 157.65,
+"end": 157.817,
+"seg": 57,
+"segstart": false,
+"segend": false
+},
+{
+"text": "siap",
+"raw": "siap",
+"start": 157.817,
+"end": 158.017,
+"seg": 57,
+"segstart": false,
+"segend": false
+},
+{
+"text": "ni",
+"raw": "ni",
+"start": 158.017,
+"end": 158.117,
+"seg": 57,
+"segstart": false,
+"segend": true
+},
+{
+"text": "kita",
+"raw": "Kita",
+"start": 158.117,
+"end": 158.717,
+"seg": 57,
+"segstart": true,
+"segend": false
+},
+{
+"text": "submit",
+"raw": "submit",
+"start": 158.717,
+"end": 159.067,
+"seg": 57,
+"segstart": false,
+"segend": true
+},
+{
+"text": "dah",
+"raw": "Pada",
+"start": 160.4,
+"end": 161.0,
+"seg": 59,
+"segstart": true,
+"segend": false
+},
+{
+"text": "submit",
+"raw": "submit",
+"start": 161.0,
+"end": 161.3,
+"seg": 59,
+"segstart": false,
+"segend": true
+},
+{
+"text": "kat",
+"raw": "Kat",
+"start": 161.3,
+"end": 161.633,
+"seg": 59,
+"segstart": true,
+"segend": false
+},
+{
+"text": "mana",
+"raw": "mana",
+"start": 161.633,
+"end": 161.783,
+"seg": 59,
+"segstart": false,
+"segend": false
+},
+{
+"text": "nak",
+"raw": "nak",
+"start": 161.783,
+"end": 161.933,
+"seg": 59,
+"segstart": false,
+"segend": false
+},
+{
+"text": "check",
+"raw": "check",
+"start": 161.933,
+"end": 162.15,
+"seg": 59,
+"segstart": false,
+"segend": true
+},
+{
+"text": "In",
+"raw": "In",
+"start": 162.15,
+"end": 162.517,
+"seg": 59,
+"segstart": true,
+"segend": false
+},
+{
+"text": "Review",
+"raw": "review",
+"start": 162.517,
+"end": 163.117,
+"seg": 59,
+"segstart": false,
+"segend": false
+},
+{
+"text": "ni",
+"raw": "ni",
+"start": 163.117,
+"end": 163.35,
+"seg": 59,
+"segstart": false,
+"segend": true
+},
+{
+"text": "kita",
+"raw": "Kita",
+"start": 163.35,
+"end": 163.517,
+"seg": 59,
+"segstart": true,
+"segend": false
+},
+{
+"text": "tunggu",
+"raw": "tunggu",
+"start": 163.517,
+"end": 163.733,
+"seg": 59,
+"segstart": false,
+"segend": false
+},
+{
+"text": "dia",
+"raw": "dia",
+"start": 163.733,
+"end": 163.833,
+"seg": 59,
+"segstart": false,
+"segend": false
+},
+{
+"text": "jadi",
+"raw": "jadi",
+"start": 163.833,
+"end": 163.983,
+"seg": 59,
+"segstart": false,
+"segend": false
+},
+{
+"text": "approve",
+"raw": "approve",
+"start": 163.983,
+"end": 164.25,
+"seg": 59,
+"segstart": false,
+"segend": true
+},
+{
+"text": "barulah",
+"raw": "Barulah",
+"start": 164.967,
+"end": 165.567,
+"seg": 59,
+"segstart": true,
+"segend": true
+},
+{
+"text": "set",
+"raw": "Setakan",
+"start": 165.567,
+"end": 166.617,
+"seg": 59,
+"segstart": true,
+"segend": false
+},
+{
+"text": "dekat",
+"raw": "dekat",
+"start": 166.617,
+"end": 166.95,
+"seg": 59,
+"segstart": false,
+"segend": true
+},
+{
+"text": "TikTok",
+"raw": "TikTok",
+"start": 167.8,
+"end": 168.4,
+"seg": 61,
+"segstart": true,
+"segend": false
+},
+{
+"text": "Studio",
+"raw": "studio",
+"start": 168.4,
+"end": 168.783,
+"seg": 61,
+"segstart": false,
+"segend": true
+},
+{
+"text": "untuk",
+"raw": "untuk",
+"start": 169.267,
+"end": 169.467,
+"seg": 63,
+"segstart": false,
+"segend": true
+},
+{
+"text": "untuk",
+"raw": "Untuk",
+"start": 169.467,
+"end": 169.733,
+"seg": 63,
+"segstart": true,
+"segend": false
+},
+{
+"text": "bagi",
+"raw": "bagi",
+"start": 169.733,
+"end": 170.517,
+"seg": 63,
+"segstart": false,
+"segend": false
+},
+{
+"text": "setiap",
+"raw": "setiap",
+"start": 170.517,
+"end": 170.7,
+"seg": 63,
+"segstart": false,
+"segend": false
+},
+{
+"text": "kali",
+"raw": "kali",
+"start": 170.7,
+"end": 170.767,
+"seg": 63,
+"segstart": false,
+"segend": false
+},
+{
+"text": "kita",
+"raw": "kita",
+"start": 170.767,
+"end": 170.95,
+"seg": 63,
+"segstart": false,
+"segend": false
+},
+{
+"text": "live",
+"raw": "live",
+"start": 170.95,
+"end": 171.233,
+"seg": 63,
+"segstart": false,
+"segend": false
+},
+{
+"text": "audience",
+"raw": "audience",
+"start": 171.233,
+"end": 172.383,
+"seg": 63,
+"segstart": false,
+"segend": false
+},
+{
+"text": "nampak",
+"raw": "nampak",
+"start": 172.383,
+"end": 173.2,
+"seg": 63,
+"segstart": false,
+"segend": false
+},
+{
+"text": "kita",
+"raw": "kita",
+"start": 173.2,
+"end": 173.367,
+"seg": 63,
+"segstart": false,
+"segend": false
+},
+{
+"text": "punya",
+"raw": "punya",
+"start": 173.367,
+"end": 173.617,
+"seg": 63,
+"segstart": false,
+"segend": false
+},
+{
+"text": "form",
+"raw": "form.",
+"start": 173.617,
+"end": 174.233,
+"seg": 63,
+"segstart": false,
+"segend": true
+}
+]
