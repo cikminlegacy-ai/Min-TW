@@ -1,6 +1,6 @@
 {
- "total": 174.2333,
- "frames": 5227,
+ "total": 174.2667,
+ "frames": 5228,
  "vmax": 325.8,
  "segments": [
   {
@@ -9,6 +9,7 @@
    "frames": 32,
    "a_in": 8.05,
    "a_out": 9.32,
+   "v_in": 8.05,
    "speed": 1.2,
    "mute": 0,
    "label": "HOOK tekan garis 3"
@@ -19,6 +20,7 @@
    "frames": 23,
    "a_in": 12.3,
    "a_out": 13.22,
+   "v_in": 9.7,
    "speed": 1.2,
    "mute": 0,
    "label": "HOOK business suit"
@@ -29,6 +31,7 @@
    "frames": 27,
    "a_in": 14.78,
    "a_out": 15.86,
+   "v_in": 12.6,
    "speed": 1.2,
    "mute": 0,
    "label": "HOOK pilih get leads"
@@ -39,6 +42,7 @@
    "frames": 29,
    "a_in": 1.1,
    "a_out": 2.25,
+   "v_in": 1.1,
    "speed": 1.2,
    "mute": 0,
    "label": "untuk buat"
@@ -49,6 +53,7 @@
    "frames": 88,
    "a_in": 3.75,
    "a_out": 7.25,
+   "v_in": 3.75,
    "speed": 1.2,
    "mute": 0,
    "label": "form untuk pin live"
@@ -59,6 +64,7 @@
    "frames": 12,
    "a_in": 7.25,
    "a_out": 8.05,
+   "v_in": 7.25,
    "speed": 2,
    "mute": 1,
    "label": ""
@@ -69,6 +75,7 @@
    "frames": 195,
    "a_in": 8.05,
    "a_out": 15.86,
+   "v_in": 8.05,
    "speed": 1.2,
    "mute": 0,
    "label": "garis 3 > business suite > get leads"
@@ -79,6 +86,7 @@
    "frames": 22,
    "a_in": 15.86,
    "a_out": 17.7,
+   "v_in": 15.86,
    "speed": 2.5,
    "mute": 1,
    "label": ""
@@ -89,6 +97,7 @@
    "frames": 148,
    "a_in": 17.7,
    "a_out": 23.6,
+   "v_in": 17.7,
    "speed": 1.2,
    "mute": 0,
    "label": "tambah +"
@@ -99,6 +108,7 @@
    "frames": 8,
    "a_in": 23.6,
    "a_out": 24.15,
+   "v_in": 23.6,
    "speed": 2,
    "mute": 1,
    "label": ""
@@ -109,6 +119,7 @@
    "frames": 64,
    "a_in": 24.15,
    "a_out": 26.7,
+   "v_in": 24.15,
    "speed": 1.2,
    "mute": 0,
    "label": "form name"
@@ -119,6 +130,7 @@
    "frames": 14,
    "a_in": 26.7,
    "a_out": 27.6,
+   "v_in": 26.7,
    "speed": 2,
    "mute": 1,
    "label": ""
@@ -129,6 +141,7 @@
    "frames": 224,
    "a_in": 27.6,
    "a_out": 36.56,
+   "v_in": 27.6,
    "speed": 1.2,
    "mute": 0,
    "label": "affiliate telco"
@@ -139,6 +152,7 @@
    "frames": 132,
    "a_in": 36.56,
    "a_out": 41.84,
+   "v_in": 36.56,
    "speed": 1.2,
    "mute": 0,
    "label": "language melayu"
@@ -149,6 +163,7 @@
    "frames": 11,
    "a_in": 41.84,
    "a_out": 42.58,
+   "v_in": 41.84,
    "speed": 2,
    "mute": 1,
    "label": ""
@@ -159,6 +174,7 @@
    "frames": 111,
    "a_in": 42.58,
    "a_out": 47.0,
+   "v_in": 42.58,
    "speed": 1.2,
    "mute": 0,
    "label": "next, purpose statement"
@@ -169,6 +185,7 @@
    "frames": 24,
    "a_in": 47.0,
    "a_out": 49.4,
+   "v_in": 47.0,
    "speed": 3,
    "mute": 1,
    "label": ""
@@ -179,6 +196,7 @@
    "frames": 72,
    "a_in": 49.4,
    "a_out": 52.3,
+   "v_in": 49.4,
    "speed": 1.2,
    "mute": 0,
    "label": "sharing percuma"
@@ -189,6 +207,7 @@
    "frames": 110,
    "a_in": 52.3,
    "a_out": 63.3,
+   "v_in": 52.3,
    "speed": 3,
    "mute": 1,
    "label": ""
@@ -199,6 +218,7 @@
    "frames": 353,
    "a_in": 63.3,
    "a_out": 77.4,
+   "v_in": 63.3,
    "speed": 1.2,
    "mute": 0,
    "label": "personal info name sahaja done"
@@ -209,6 +229,7 @@
    "frames": 24,
    "a_in": 77.4,
    "a_out": 79.78,
+   "v_in": 77.4,
    "speed": 3,
    "mute": 1,
    "label": ""
@@ -219,6 +240,7 @@
    "frames": 128,
    "a_in": 79.78,
    "a_out": 84.9,
+   "v_in": 79.78,
    "speed": 1.2,
    "mute": 0,
    "label": "registered address email"
@@ -229,6 +251,7 @@
    "frames": 228,
    "a_in": 84.9,
    "a_out": 115.36,
+   "v_in": 84.9,
    "speed": 4,
    "mute": 1,
    "label": "typing email + business email"
@@ -239,6 +262,7 @@
    "frames": 149,
    "a_in": 115.36,
    "a_out": 121.32,
+   "v_in": 115.36,
    "speed": 1.2,
    "mute": 0,
    "label": "upload by url"
@@ -249,6 +273,7 @@
    "frames": 22,
    "a_in": 121.32,
    "a_out": 123.5,
+   "v_in": 121.32,
    "speed": 3,
    "mute": 1,
    "label": ""
@@ -259,6 +284,7 @@
    "frames": 82,
    "a_in": 123.5,
    "a_out": 126.76,
+   "v_in": 123.5,
    "speed": 1.2,
    "mute": 0,
    "label": "link text"
@@ -269,6 +295,7 @@
    "frames": 62,
    "a_in": 126.76,
    "a_out": 132.96,
+   "v_in": 126.76,
    "speed": 3,
    "mute": 1,
    "label": ""
@@ -279,6 +306,7 @@
    "frames": 82,
    "a_in": 132.96,
    "a_out": 136.24,
+   "v_in": 132.96,
    "speed": 1.2,
    "mute": 0,
    "label": "pilih sesi terdekat"
@@ -289,6 +317,7 @@
    "frames": 128,
    "a_in": 136.24,
    "a_out": 153.24,
+   "v_in": 136.24,
    "speed": 4,
    "mute": 1,
    "label": ""
@@ -299,6 +328,7 @@
    "frames": 42,
    "a_in": 153.24,
    "a_out": 154.94,
+   "v_in": 153.24,
    "speed": 1.2,
    "mute": 0,
    "label": "rumah hijau tu"
@@ -309,6 +339,7 @@
    "frames": 34,
    "a_in": 154.94,
    "a_out": 158.32,
+   "v_in": 154.94,
    "speed": 3,
    "mute": 1,
    "label": ""
@@ -319,6 +350,7 @@
    "frames": 37,
    "a_in": 158.32,
    "a_out": 159.78,
+   "v_in": 158.32,
    "speed": 1.2,
    "mute": 0,
    "label": "ke URL ni"
@@ -329,6 +361,7 @@
    "frames": 37,
    "a_in": 159.78,
    "a_out": 163.5,
+   "v_in": 159.78,
    "speed": 3,
    "mute": 1,
    "label": ""
@@ -339,6 +372,7 @@
    "frames": 139,
    "a_in": 163.5,
    "a_out": 169.06,
+   "v_in": 163.5,
    "speed": 1.2,
    "mute": 0,
    "label": "link untuk orang isi"
@@ -349,6 +383,7 @@
    "frames": 124,
    "a_in": 169.06,
    "a_out": 189.68,
+   "v_in": 169.06,
    "speed": 5,
    "mute": 1,
    "label": "notes search"
@@ -359,6 +394,7 @@
    "frames": 141,
    "a_in": 189.68,
    "a_out": 195.34,
+   "v_in": 189.68,
    "speed": 1.2,
    "mute": 0,
    "label": "ambil link webinar"
@@ -369,6 +405,7 @@
    "frames": 9,
    "a_in": 195.34,
    "a_out": 195.94,
+   "v_in": 195.34,
    "speed": 2,
    "mute": 1,
    "label": ""
@@ -379,6 +416,7 @@
    "frames": 46,
    "a_in": 195.94,
    "a_out": 197.78,
+   "v_in": 195.94,
    "speed": 1.2,
    "mute": 0,
    "label": "start https"
@@ -389,6 +427,7 @@
    "frames": 34,
    "a_in": 197.78,
    "a_out": 201.22,
+   "v_in": 197.78,
    "speed": 3,
    "mute": 1,
    "label": ""
@@ -399,6 +438,7 @@
    "frames": 54,
    "a_in": 201.22,
    "a_out": 203.38,
+   "v_in": 201.22,
    "speed": 1.2,
    "mute": 0,
    "label": "sampai ID"
@@ -409,6 +449,7 @@
    "frames": 28,
    "a_in": 203.38,
    "a_out": 206.14,
+   "v_in": 203.38,
    "speed": 3,
    "mute": 1,
    "label": ""
@@ -419,6 +460,7 @@
    "frames": 35,
    "a_in": 206.14,
    "a_out": 207.52,
+   "v_in": 206.14,
    "speed": 1.2,
    "mute": 0,
    "label": "pastikan https"
@@ -429,6 +471,7 @@
    "frames": 67,
    "a_in": 207.52,
    "a_out": 214.2,
+   "v_in": 207.52,
    "speed": 3,
    "mute": 1,
    "label": ""
@@ -439,6 +482,7 @@
    "frames": 98,
    "a_in": 214.2,
    "a_out": 218.14,
+   "v_in": 214.2,
    "speed": 1.2,
    "mute": 0,
    "label": "copy masuk URL"
@@ -449,6 +493,7 @@
    "frames": 35,
    "a_in": 218.14,
    "a_out": 221.6,
+   "v_in": 218.14,
    "speed": 3,
    "mute": 1,
    "label": ""
@@ -459,6 +504,7 @@
    "frames": 28,
    "a_in": 221.6,
    "a_out": 222.72,
+   "v_in": 221.6,
    "speed": 1.2,
    "mute": 0,
    "label": "kemudian next"
@@ -469,176 +515,194 @@
    "frames": 73,
    "a_in": 222.72,
    "a_out": 230.0,
+   "v_in": 222.72,
    "speed": 3,
    "mute": 1,
    "label": ""
   },
   {
    "t": 122.1667,
-   "dur": 5.9,
-   "frames": 177,
+   "dur": 6.0333,
+   "frames": 181,
    "a_in": 230.0,
-   "a_out": 237.08,
+   "a_out": 237.25,
+   "v_in": 230.0,
    "speed": 1.2,
    "mute": 0,
    "label": "headline"
   },
   {
-   "t": 128.0667,
-   "dur": 3.0,
-   "frames": 90,
-   "a_in": 237.08,
+   "t": 128.2,
+   "dur": 2.9333,
+   "frames": 88,
+   "a_in": 237.25,
    "a_out": 249.02,
+   "v_in": 237.25,
    "speed": 4,
    "mute": 1,
    "label": ""
   },
   {
-   "t": 131.0667,
+   "t": 131.1333,
    "dur": 4.6,
    "frames": 138,
    "a_in": 249.02,
    "a_out": 254.52,
+   "v_in": 249.02,
    "speed": 1.2,
    "mute": 0,
    "label": "description"
   },
   {
-   "t": 135.6667,
+   "t": 135.7333,
    "dur": 1.0,
    "frames": 30,
    "a_in": 254.52,
    "a_out": 257.56,
+   "v_in": 254.52,
    "speed": 3,
    "mute": 1,
    "label": ""
   },
   {
-   "t": 136.6667,
+   "t": 136.7333,
    "dur": 5.1667,
    "frames": 155,
    "a_in": 257.56,
    "a_out": 263.78,
+   "v_in": 257.56,
    "speed": 1.2,
    "mute": 0,
    "label": "add, website url"
   },
   {
-   "t": 141.8333,
+   "t": 141.9,
    "dur": 0.4667,
    "frames": 14,
    "a_in": 263.78,
    "a_out": 264.7,
+   "v_in": 263.78,
    "speed": 2,
    "mute": 1,
    "label": ""
   },
   {
-   "t": 142.3,
+   "t": 142.3667,
    "dur": 2.2333,
    "frames": 67,
    "a_in": 264.7,
    "a_out": 267.36,
+   "v_in": 264.7,
    "speed": 1.2,
    "mute": 0,
    "label": "link webinar"
   },
   {
-   "t": 144.5333,
+   "t": 144.6,
    "dur": 0.5,
    "frames": 15,
    "a_in": 267.36,
    "a_out": 268.34,
+   "v_in": 267.36,
    "speed": 2,
    "mute": 1,
    "label": ""
   },
   {
-   "t": 145.0333,
-   "dur": 6.5,
-   "frames": 195,
+   "t": 145.1,
+   "dur": 6.7333,
+   "frames": 202,
    "a_in": 268.34,
-   "a_out": 276.14,
+   "a_out": 276.4,
+   "v_in": 268.34,
    "speed": 1.2,
    "mute": 0,
    "label": "button text"
   },
   {
-   "t": 151.5333,
-   "dur": 5.6667,
-   "frames": 170,
-   "a_in": 276.14,
+   "t": 151.8333,
+   "dur": 5.6,
+   "frames": 168,
+   "a_in": 276.4,
    "a_out": 304.4,
+   "v_in": 276.4,
    "speed": 5,
    "mute": 1,
    "label": "typing button text + save"
   },
   {
-   "t": 157.2,
+   "t": 157.4333,
    "dur": 1.8667,
    "frames": 56,
    "a_in": 304.4,
    "a_out": 306.64,
+   "v_in": 304.4,
    "speed": 1.2,
    "mute": 0,
    "label": "submit"
   },
   {
-   "t": 159.0667,
+   "t": 159.3,
    "dur": 1.3333,
    "frames": 40,
    "a_in": 306.64,
    "a_out": 309.28,
+   "v_in": 306.64,
    "speed": 2,
    "mute": 1,
    "label": ""
   },
   {
-   "t": 160.4,
+   "t": 160.6333,
    "dur": 6.5667,
    "frames": 197,
    "a_in": 309.28,
    "a_out": 317.14,
+   "v_in": 309.28,
    "speed": 1.2,
    "mute": 0,
    "label": "in review"
   },
   {
-   "t": 166.9667,
+   "t": 167.2,
    "dur": 0.8333,
    "frames": 25,
    "a_in": 317.14,
    "a_out": 318.78,
+   "v_in": 317.14,
    "speed": 2,
    "mute": 1,
    "label": ""
   },
   {
-   "t": 167.8,
+   "t": 168.0333,
    "dur": 1.0,
    "frames": 30,
    "a_in": 318.78,
    "a_out": 319.96,
+   "v_in": 318.78,
    "speed": 1.2,
    "mute": 0,
    "label": "tiktok studio"
   },
   {
-   "t": 168.8,
+   "t": 169.0333,
    "dur": 0.4667,
    "frames": 14,
    "a_in": 319.96,
    "a_out": 320.9,
+   "v_in": 319.96,
    "speed": 2,
    "mute": 1,
    "label": ""
   },
   {
-   "t": 169.2667,
-   "dur": 4.9667,
-   "frames": 149,
-   "a_in": 320.9,
+   "t": 169.5,
+   "dur": 4.7667,
+   "frames": 143,
+   "a_in": 321.14,
    "a_out": 326.86,
+   "v_in": 321.14,
    "speed": 1.2,
    "mute": 0,
    "label": "live form"
